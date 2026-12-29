@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>แผนที่ค่าเงินโลก</title>
+<meta name="claude:search" content="Interactive world currency map demo in Thai and English. Search any country to fly the map there. Pick a base currency to see what an amount converts to, and hover the plain blue map for each current rate, then click one of five countries to zoom in for the rate, a converter, country facts and an optional one-year chart. Follows light or dark mode. Also: exchange rate map, FX map, currency converter.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#071a2e);--ink:light-dark(#0a2540,#eef6fc);--mute:light-dark(#4b6078,#a4b9cd);--rule:light-dark(#d5dee7,#21405f);--ctl:light-dark(#fff,#143557);--line:light-dark(#7d93a8,#45678b);
+--sea:light-dark(#cde5f4,#0a2540);--land:light-dark(#a5c1d6,#28476a);--act:light-dark(#5089b1,#5f8fb9);--sel:light-dark(#0b5a91,#8fd3ff);--edge:light-dark(#cde5f4,#0a2540);--link:light-dark(#0868a6,#8fd3ff);--soft:light-dark(#e6f3fb,#0f3050);--up:light-dark(#0868a6,#8fd3ff);--down:light-dark(#c2184b,#ff8fab)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Anuphan,"Noto Sans Thai",system-ui,sans-serif;display:grid;grid-template:auto minmax(0,1fr) auto/minmax(0,1fr) 390px}
+button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--link)}:focus-visible{outline:3px solid var(--down);outline-offset:2px}
+h1,h2,p{margin:0}.up{color:var(--up)}.down{color:var(--down)}small{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding:12px 20px;border-bottom:1px solid var(--rule)}
+.ttl{margin-right:auto}h1{font-weight:300;font-size:30px;line-height:1.1}#asof{font-size:14px;color:var(--mute);min-height:21px;margin-top:4px}
+header select,header input,.seg{background:var(--ctl);border:1px solid var(--line);border-radius:6px;min-height:44px}header select,header input{padding:0 12px}
+header label{display:flex;align-items:center;gap:8px}.find{position:relative}#q{width:230px}#hits{position:absolute;z-index:5;top:calc(100% + 4px);right:0;width:max(100%,300px);max-height:320px;overflow-y:auto;margin:0;padding:4px;list-style:none;background:var(--bg);border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px #0a254033}#hits li{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:44px;padding:6px 10px;border-radius:4px;cursor:pointer}#hits [aria-selected=true]{background:var(--soft)}#hits .no{cursor:default;color:var(--mute)}#q::placeholder{color:var(--mute)}
+.seg{display:flex;overflow:hidden}.seg button{background:none;border:0;min-width:44px;padding:0 10px}.seg [aria-pressed=true]{background:var(--sel);color:light-dark(#fff,#0a2540);font-weight:600}
+@media(max-width:860px){body{display:block;height:auto}header{padding:12px 16px}.ttl{flex:1 1 200px}h1{font-size:27px}.find{flex:1 1 100%;order:3}#q{width:100%}.seg{order:1}header label{order:2}}
+</style></head><body>
+<header><div class="ttl"><h1 data-t="title"></h1><p id="asof"></p></div>
+<label><span data-t="mine"></span> <select id="base"></select></label>
+<div class="find"><input id="q" type="search" data-p="find" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list"><ul id="hits" role="listbox" data-a="find" hidden></ul></div>
+<div class="seg" id="lang" role="group" aria-label="ภาษา / Language"><button data-l="th" lang="th">TH</button><button data-l="en" lang="en">EN</button></div></header>
+<style>
+main{position:relative;background:var(--sea);overflow:hidden}
+#map{display:block;width:100%;height:100%;touch-action:pan-y}
+.c{cursor:pointer;fill:var(--land);stroke:var(--edge);stroke-width:.6;vector-effect:non-scaling-stroke;transition:fill .15s}.c.on{fill:var(--act);cursor:pointer}.c.on:hover,.c.sel{fill:var(--sel)}.c.bloc{fill:color-mix(in srgb,var(--sel) 45%,var(--act))}.c.here{stroke:var(--ink);stroke-width:1.6}
+.c.base{fill:#fff;stroke:light-dark(#0a2540,#0a2540)}
+.tag{cursor:pointer}.tag rect{fill:#fff;stroke:#0a2540;stroke-opacity:.35}.tag line{stroke:var(--ink)}.tag text{fill:#0a2540;font-size:14px;font-weight:600;text-anchor:middle}
+.zoom{position:absolute;right:14px;top:14px;display:grid;gap:6px}.zoom button{background:var(--ctl);border:1px solid var(--line);border-radius:6px;width:44px;height:44px;font-size:20px}
+.credit{position:absolute;right:0;bottom:0;background:var(--bg);font-size:13px;padding:2px 8px;border-top-left-radius:6px}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;border-radius:6px;font-size:14px;line-height:1.35;white-space:nowrap}#tip b{display:block;font-weight:600}#tip[hidden]{display:none}
+#toast{position:absolute;left:50%;top:16px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:6px;opacity:0;transition:opacity .2s;pointer-events:none;width:max-content;max-width:66%}#toast.show{opacity:1}
+@media(max-width:860px){main{height:clamp(270px,76vw,480px);scroll-margin-top:8px}}
+</style>
+<main><svg id="map" role="group" data-a="mapLabel"></svg>
+<div class="zoom"><button id="zin" data-a="zin">+</button><button id="zout" data-a="zout">−</button></div>
+<div class="credit"><span data-t="map"></span>: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a></div><div id="tip" hidden></div><div id="toast" role="status"></div></main>
+<style>
+aside{padding:20px;overflow-y:auto;display:flex;flex-direction:column;gap:18px;border-left:1px solid var(--rule)}aside>*{flex:none}
+h2{font-weight:300;font-size:32px;line-height:1.15}.amt{display:flex;align-items:center;gap:10px;font-weight:500}
+aside input{flex:1;width:100%;min-height:48px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:0 12px;font-size:20px}
+.row{display:grid;grid-template-columns:1fr auto;gap:0 12px;width:100%;text-align:start;background:none;border:0;border-top:1px solid var(--rule);padding:12px 0}.row:hover b{text-decoration:underline}
+.row span{font-weight:600;text-align:end}.row small:last-child{text-align:end}
+.back{align-self:start;background:none;border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 14px}
+.big{font-size:44px;font-weight:300;line-height:1.1}
+summary{cursor:pointer;min-height:44px;padding:10px 0}#hist{border-top:1px solid var(--rule)}
+#chart{width:100%;height:170px;display:block;touch-action:pan-y}#chart text{fill:var(--mute);font-size:13px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0;border-top:1px solid var(--rule);padding-top:14px}dt{color:var(--mute)}dd{margin:0;text-align:end}
+.lnk{background:none;border:0;padding:0;color:var(--link);text-decoration:underline;text-align:end}.box{background:var(--soft);padding:14px;border-radius:6px;display:grid;gap:8px}.box strong{font-size:24px;font-weight:600}
+@media(max-width:860px){aside{border:0}}
+</style>
+<aside id="panel"></aside>
+<style>
+body>footer{grid-column:1/-1;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:2px 22px;align-items:center;padding:4px 20px;font-size:14px;color:var(--mute)}body>footer span:first-child{margin-right:auto}
+body>footer button{background:none;border:0;color:var(--link);text-decoration:underline;min-height:44px;padding:0}
+dialog{border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);max-width:560px;width:calc(100% - 32px);padding:24px}dialog::backdrop{background:#0a2540aa}dialog p,dialog ul{margin:12px 0}dialog ul{padding-left:20px}#fb[hidden]{display:none}dialog h2{font-size:28px}h3{font-size:16px;font-weight:600;margin:18px 0 8px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{background:var(--soft);border:1px solid var(--rule);border-radius:6px;min-height:44px;padding:0 12px}.chips button:hover{border-color:var(--sel)}#udlg form{margin-top:20px}#fb{display:grid;gap:6px;margin-top:12px}#fb .req::after{content:' *';color:var(--down)}#fb label{font-weight:500;margin-top:8px}#fb select,#fb input,#fb textarea{width:100%;min-height:44px;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);font-size:16px}#fb textarea{resize:vertical}.acts{display:flex;gap:10px}.go{background:var(--sel);color:light-dark(#fff,#0a2540);border:0;border-radius:6px;min-height:44px;padding:0 20px;font-weight:600}#fp{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--soft);padding:14px;border-radius:6px;font:14px/1.5 inherit;font-family:inherit;margin:12px 0}
+@media(max-width:860px){body>footer{padding:12px 16px}body>footer span:first-child{flex-basis:100%}}
+</style>
+<footer><span>© 2026 Thanaphon Ruchikanchanarat</span><span><span data-t="rates"></span>: <a href="https://github.com/fawazahmed0/exchange-api" target="_blank" rel="noopener">currency-api</a></span><button id="about" data-t="about"></button><button id="report" data-t="report"></button></footer>
+<dialog id="udlg" aria-labelledby="ut"><h2 id="ut"></h2><div id="ul"></div><form method="dialog"><button class="back" data-t="close"></button></form></dialog>
+<dialog id="fdlg" aria-labelledby="ft"><h2 id="ft" data-t="report"></h2>
+<form id="fb"><label for="fk" class="req" data-t="fKind"></label><select id="fk" required><option value="" data-t="fPick"></option><option value="rate" data-t="fRate"></option><option value="map" data-t="fMap"></option><option value="text" data-t="fText"></option><option value="other" data-t="fOther"></option></select>
+<label for="fm" class="req" data-t="fMsg"></label><textarea id="fm" rows="4" maxlength="1000" required></textarea>
+<label for="fe" data-t="fMail"></label><input id="fe" type="email" autocomplete="email" placeholder="name@example.com">
+<p><small data-t="fAuto"></small></p><div class="acts"><button class="go" data-t="send"></button><button type="button" class="back" id="fc" data-t="close"></button></div></form>
+<div id="fd" hidden><p data-t="fDemo"></p><pre id="fp"></pre><button class="back" id="fz" data-t="close"></button></div></dialog>
+<dialog id="dlg" aria-labelledby="dt"><h2 id="dt" data-t="about"></h2><p data-t="d1"></p><p data-t="d2"></p><p data-t="d3"></p>
+<ul><li><span data-t="rates"></span>: <a href="https://github.com/fawazahmed0/exchange-api" target="_blank" rel="noopener">currency-api</a> (CC0)</li><li><span data-t="map"></span>: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> (public domain)</li><li><span data-t="lib"></span>: <a href="https://d3js.org/" target="_blank" rel="noopener">D3</a>, TopoJSON, world-atlas (ISC)</li><li><span data-t="font"></span>: Anuphan (OFL)</li></ul>
+<form method="dialog"><button class="back" data-t="close"></button></form></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>{
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s), ids=t=>t.split(' ');
+// สกุลที่ใช้ร่วมกันหลายที่: label = ข้อความลิงก์, groups = กลุ่มใน dialog [หัวข้อ, รหัสประเทศ] (ตรวจสอบ ธ.ค. 2026)
+const SHARED={
+ EUR:{label:['ยูโรโซน 21 ประเทศ และอีก 6 แห่ง','21 eurozone countries and 6 others'],groups:[[['สมาชิกยูโรโซน','Eurozone members'],ids('040 056 100 191 196 233 246 250 276 300 372 380 428 440 442 470 528 620 703 705 724')],[['ใช้ยูโรโดยมีข้อตกลงกับ EU','Use the euro by agreement with the EU'],ids('020 492 674 336')],[['ใช้ยูโรโดยไม่มีข้อตกลง','Use the euro without an agreement'],ids('XK 499')]]},
+ USD:{label:['สหรัฐฯ และอีก 14 แห่ง','United States and 14 others'],groups:[[['ประเทศ','Countries'],ids('840 218 222 591 626 584 583 585')],[['ดินแดนของสหรัฐฯ','US territories'],ids('630 316 850 580 016')],[['ดินแดนของสหราชอาณาจักร','UK territories'],ids('092 796')]]}};
+// ข้อความทุกคำ: [ไทย, อังกฤษ]
+const L={title:['แผนที่ค่าเงินโลก','World currency map'],mine:['สกุลเงินที่เลือก','Selected currency'],find:['ค้นหาประเทศ','Find a country'],mapLabel:['แผนที่โลกพร้อมอัตราแลกเปลี่ยน','World map with exchange rates'],zin:['ซูมเข้า','Zoom in'],zout:['ซูมออก','Zoom out'],
+ map:['แผนที่','Map'],rates:['อัตราแลกเปลี่ยน','Rates'],lib:['ไลบรารี','Libraries'],font:['ฟอนต์','Typeface'],about:['เกี่ยวกับข้อมูล','About the data'],close:['ปิด','Close'],
+ report:['แจ้งปัญหา','Report a problem'],fKind:['เรื่องที่พบ','What is it about?'],fPick:['เลือกเรื่อง','Choose one'],fRate:['เรตหรือข้อมูลไม่ถูกต้อง','Wrong rate or information'],fMap:['แผนที่หรือการใช้งานมีปัญหา','Map or something not working'],fText:['คำแปลหรือข้อความ','Wording or translation'],fOther:['อื่นๆ','Something else'],fMsg:['รายละเอียด','Details'],fMail:['อีเมล หากต้องการให้ติดต่อกลับ (ไม่บังคับ)','Email, if you would like a reply (optional)'],send:['ส่ง','Send'],
+ fAuto:['ระบบจะส่งสกุลเงินและประเทศที่ดูอยู่ ภาษา และขนาดหน้าจอไปด้วย','We also send the currency and country you are viewing, your language and screen size.'],fDemo:['นี่คือ demo จึงยังไม่ได้ส่งจริง ในเวอร์ชันจริงเจ้าของเว็บจะได้รับอีเมลหน้าตาแบบนี้','This is a demo, so nothing was sent. In the full version the site owner receives an email like this:'],
+ d1:['เรตในเว็บนี้เป็นเรตกลางเพื่อใช้อ้างอิงเท่านั้น อาจล่าช้าหรือคลาดเคลื่อน และไม่ใช่เรตที่ธนาคารหรือร้านแลกเงินใช้จริง','Rates here are mid-market references only. They may be late or inexact, and are not what a bank or exchange counter will offer you.'],
+ d2:['เว็บนี้ไม่ได้ให้บริการแลกเงิน ไม่ใช่คำแนะนำการลงทุน และไม่เกี่ยวข้องกับธนาคารกลางที่กล่าวถึง','This site does not exchange money or give investment advice, and is not affiliated with the central banks it names.'],
+ d3:['เส้นเขตแดนมาจากชุดข้อมูลแผนที่ ใช้แสดงผลเท่านั้น ไม่ได้แสดงจุดยืนเรื่องดินแดน','Borders come from the map dataset, are for display only, and imply no position on any territory.'],
+ now:['ตอนนี้แลกได้เท่าไร','What your money gets now'],amount:['จำนวนเงิน','Amount'],back:['ดูทั้งโลก','Whole world'],per:['ต่อ','per'],vs:['จากเมื่อวาน','since yesterday'],
+ time:['เวลาที่','Time in '],cap:['เมืองหลวง','Capital'],bank:['ธนาคารกลาง','Central bank'],use:['ใช้สกุลนี้ใน','Used in'],hist:['ดูกราฟย้อนหลัง 1 ปี','Show the past year'],low:['ต่ำสุด','Low'],high:['สูงสุด','High'],
+ isBase:['นี่คือสกุลเงินที่เลือกอยู่','This is your selected currency'],issuer:['ผู้ออกสกุลเงิน','Issued by'],usedBy:['ประเทศและดินแดนที่ใช้',''],nodata:['demo นี้ยังไม่มีเรตของประเทศนี้ เวอร์ชันจริงจะเพิ่มให้','This demo has no rate for this country yet. The full version will.'],norate:['ไม่มีเรตใน demo','No rate in demo'],none:['ไม่พบประเทศที่ค้นหา','No matching country'],load:['กำลังโหลดแผนที่และอัตราแลกเปลี่ยน','Loading the map and rates'],fail:['โหลดข้อมูลไม่สำเร็จ ลองรีเฟรชหน้านี้','Could not load the data. Try refreshing the page.']};
+// box = กรอบซูม [ตะวันตก,ใต้,ตะวันออก,เหนือ], at = จุดปักป้าย, off = ระยะเลื่อนป้าย (px)
+const P={
+ THB:{id:'764',sym:'฿',name:['ไทย','Thailand'],cur:['บาท','Thai baht'],amt:10000,box:[93,5,110,21],at:[101,15],off:[-46,34],cap:['กรุงเทพฯ','Bangkok'],tz:'Asia/Bangkok',bank:['ธนาคารแห่งประเทศไทย','Bank of Thailand'],use:['ไทย','Thailand']},
+ JPY:{id:'392',sym:'¥',name:['ญี่ปุ่น','Japan'],cur:['เยน','Japanese yen'],amt:50000,box:[126,29,148,46],at:[138.5,36.5],off:[14,34],cap:['โตเกียว','Tokyo'],tz:'Asia/Tokyo',bank:['ธนาคารกลางญี่ปุ่น (BOJ)','Bank of Japan'],use:['ญี่ปุ่น','Japan']},
+ KRW:{id:'410',sym:'₩',name:['เกาหลีใต้','South Korea'],cur:['วอน','South Korean won'],amt:500000,box:[122,32,133,40],at:[127.8,36.5],off:[-44,-34],cap:['โซล','Seoul'],tz:'Asia/Seoul',bank:['ธนาคารกลางเกาหลี (BOK)','Bank of Korea'],use:['เกาหลีใต้','South Korea']},
+ USD:{id:'840',sym:'$',name:['สหรัฐฯ','United States'],cur:['ดอลลาร์สหรัฐ','US dollar'],amt:1000,box:[-127,23,-66,50],at:[-98,39],off:[0,0],cap:['วอชิงตัน ดี.ซี.','Washington, D.C.'],tz:'America/New_York',bank:['ธนาคารกลางสหรัฐ (Fed)','Federal Reserve'],use:['สหรัฐฯ และบางประเทศ เช่น เอกวาดอร์','US and others, such as Ecuador']},
+ GBP:{id:'826',sym:'£',name:['สหราชอาณาจักร','United Kingdom'],cur:['ปอนด์','Pound sterling'],amt:1000,box:[-11,49,4,60],at:[-1.8,53],off:[-50,-22],cap:['ลอนดอน','London'],tz:'Europe/London',bank:['ธนาคารกลางอังกฤษ (BoE)','Bank of England'],use:['สหราชอาณาจักร','United Kingdom']},
+ EUR:{id:'250',sym:'€',name:['ฝรั่งเศส','France'],cur:['ยูโร','Euro'],amt:1000,box:[-9,39,20,55],at:[2.5,46.5],off:[-44,44],cap:['ปารีส','Paris'],tz:'Europe/Paris',bank:['ธนาคารกลางยุโรป (ECB)','European Central Bank'],use:['21 ประเทศในยูโรโซน','21 eurozone countries']}};
+const K=Object.keys(P),UPDATED=new Date('2026-12-29T06:43:47Z'); // เวลาที่ชุดข้อมูลเผยแพร่
+let saved;try{saved=localStorage.getItem('lang')}catch{}
+let S={base:'THB',sel:null,place:null,amt:10000,lang:saved||(navigator.language.startsWith('th')?'th':'en')},R,Y,W,N={},t=d3.zoomIdentity,proj,gLand,gTag,zoom;
+const tx=v=>v[S.lang==='en'?1:0], T=k=>tx(L[k]), loc=()=>S.lang==='en'?'en-GB':'th-TH', unitName=k=>S.lang==='en'?k:P[k].cur[0];
+const gmt=(tz,d=new Date())=>new Intl.DateTimeFormat('en-US',{timeZone:tz,timeZoneName:'shortOffset'}).formatToParts(d).find(p=>p.type==='timeZoneName').value;
+const nameOf=id=>N[id]?tx(N[id]):'';
+const curOf=id=>K.find(k=>P[k].id===id||SHARED[k]?.groups.some(g=>g[1].includes(id))), others=()=>K.filter(k=>k!==S.base);
+const n=(v,d)=>v.toLocaleString('en-US',{maximumFractionDigits:d??(v>=1000?0:v>=1?2:4)});
+const day=s=>new Date(s+'T12:00').toLocaleDateString(loc(),{day:'numeric',month:'short',year:'2-digit'});
+const rate=(k,i)=>R[i][k]/R[i][S.base], now=k=>rate(k,R.length-1), chg=k=>(now(k)/(Y[k]/Y[S.base])-1)*100;
+const pct=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(2)+'%', cls=v=>v>=0?'up':'down';
+const unit=k=>1/now(k)<.1?1000:1/now(k)<1?100:1;
+const rateText=k=>`${P[k].sym}${n(unit(k))} = ${P[S.base].sym}${n(unit(k)/now(k))}`;
+
+const tip=$('#tip');
+function size(){
+  const el=$('#map'),w=el.clientWidth,h=el.clientHeight;if(!w||!W)return;
+  proj=d3.geoNaturalEarth1().rotate([-11,0]).fitExtent([[8,8],[w-8,h-8]],{type:'MultiPoint',coordinates:[[-168,60],[-130,72],[190,60],[178,-40],[-70,-55],[100,77]]});
+  const path=d3.geoPath(proj),svg=d3.select(el);svg.selectAll('*').remove();gLand=svg.append('g');gTag=svg.append('g');
+  gLand.selectAll('path').data(W).join('path').attr('d',path).on('click',(e,d)=>N[d.id]&&goTo(d.id))
+   .on('pointermove',(e,d)=>{ // ชี้เมาส์แล้วเห็นชื่อประเทศกับเรต (จอสัมผัสใช้การแตะแทน)
+      if(e.pointerType!=='mouse'||!N[d.id]||e.buttons)return tip.hidden=true;
+      const k=curOf(d.id),[x,y]=d3.pointer(e,el);tip.replaceChildren(Object.assign(document.createElement('b'),{textContent:nameOf(d.id)}),Object.assign(document.createElement('span'),{textContent:!k?T('norate'):k===S.base?k:rateText(k)}));
+      tip.hidden=false;tip.style.left=Math.max(4,Math.min(w-tip.offsetWidth-4,x+14))+'px';tip.style.top=(y+18+tip.offsetHeight>h?y-tip.offsetHeight-10:y+18)+'px'})
+   .on('pointerleave',()=>tip.hidden=true);
+  zoom=d3.zoom().scaleExtent([1,30]).translateExtent([[0,0],[w,h]]).filter(e=>!e.button&&(!e.touches||e.touches.length>1)).on('zoom',e=>{t=e.transform;gLand.attr('transform',t);tags()});
+  svg.call(zoom).on('dblclick.zoom',null);paint();fly(0);
+}
+function paint(){
+  if(!gLand)return;
+  gLand.selectAll('path').attr('class',d=>{const k=curOf(d.id);const p=S.place&&d.id===S.place;return'c'+(!k?(p?' sel':''):k===S.base?' base':k===S.sel?(p?' on sel':' on bloc'):' on')+(p?' here':'')});
+  gTag.selectAll('g').data([S.base],k=>k).join(e=>{const g=e.append('g');g.append('line');g.append('rect').attr('rx',4).attr('height',24).attr('y',-12);g.append('text').attr('dy',5);return g})
+   .attr('class','tag').on('click',(e,k)=>pick(k)).each(function(k){const s=k,w=s.length*7.6+14,g=d3.select(this);this.w=w;g.select('text').text(s);g.select('rect').attr('width',w).attr('x',-w/2)});
+  tags();
+}
+function ring(){
+  const f=W.find(f=>f.id===S.place),b=f&&d3.geoPath(proj).bounds(f),small=b&&Math.max(b[1][0]-b[0][0],b[1][1]-b[0][1])*t.k<22;
+  gTag.selectAll('circle').data(small?[f]:[]).join('circle').attr('r',15).attr('fill','none').attr('stroke','var(--down)').attr('stroke-width',3).attr('transform',`translate(${small?t.apply(d3.geoPath(proj).centroid(f)):[0,0]})`);
+}
+function tags(){
+  ring();
+  const w=$('#map').clientWidth;
+  gTag.selectAll('g').each(function(k){const[x,y]=t.apply(proj(P[k].at)),[a,b]=P[k].off,h=this.w/2+4;let X=x+a;if(x>0&&x<w)X=Math.max(h,Math.min(w-h,X));
+    d3.select(this).attr('transform',`translate(${X},${y+b})`).select('line').attr('x2',x-X).attr('y2',-b)});
+}
+function fly(ms=750){
+  const el=$('#map'),w=el.clientWidth,h=el.clientHeight;let z=d3.zoomIdentity;
+  if(S.place){
+    // 5 ประเทศหลักใช้กรอบที่ตั้งไว้ ประเทศอื่นใช้ขอบเขตของผืนดินที่ใหญ่ที่สุด (ไม่นับดินแดนโพ้นทะเล)
+    const m=K.find(k=>P[k].id===S.place);let x0,x1,y0,y1;
+    if(m){const[a,b,c,d]=P[m].box,q=[[a,b],[a,d],[c,b],[c,d]].map(proj);[x0,x1]=d3.extent(q,p=>p[0]);[y0,y1]=d3.extent(q,p=>p[1])}
+    else{const parts=W.filter(f=>f.id===S.place).flatMap(f=>f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates).map(c=>({type:'Polygon',coordinates:c}));
+      [[x0,y0],[x1,y1]]=d3.geoPath(proj).bounds(d3.greatest(parts,d3.geoArea))}
+    const k=Math.max(1,Math.min(m?12:30,(m?.8:.6)*Math.min(w/(x1-x0),h/(y1-y0))));z=d3.zoomIdentity.translate(w/2-k*(x0+x1)/2,h/2-k*(y0+y1)/2).scale(k)}
+  const s=d3.select(el);(ms&&!matchMedia('(prefers-reduced-motion:reduce)').matches?s.transition().duration(ms):s).call(zoom.transform,z);
+}
+let tm;function toast(s){$('#toast').textContent=s;$('#toast').className='show';clearTimeout(tm);tm=setTimeout(()=>$('#toast').className='',2200)}
+function goTo(id){const k=id&&curOf(id);S.place=id;S.sel=k&&k!==S.base?k:null;paint();panel();fly();
+  // จอเล็ก: แผนที่อยู่เหนือข้อมูล ถ้าเลื่อนลงไปแล้วให้พากลับขึ้นมาเห็นแผนที่ซูม
+  if(id&&innerWidth<=860&&$('main').getBoundingClientRect().top<0)$('main').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+const pick=k=>goTo(k?P[k].id:null);
+const field=()=>`<label class="amt"><input id="amt" inputmode="decimal" value="${n(S.amt)}" aria-label="${T('amount')}">${unitName(S.base)}</label>`;
+function facts(k){
+  const c=P[k],main=S.place===c.id; // main = ประเทศเจ้าของสกุล มีเมืองหลวงและเวลา
+  return`<dl>${main?`<dt>${T('time')}${tx(c.cap)}</dt><dd>${new Date().toLocaleTimeString(loc(),{timeZone:c.tz,hour:'2-digit',minute:'2-digit'})} (${gmt(c.tz)})</dd><dt>${T('cap')}</dt><dd>${tx(c.cap)}</dd>`:''}<dt>${T(main?'bank':'issuer')}</dt><dd>${tx(c.bank)}</dd><dt>${T('use')}</dt><dd>${SHARED[k]?`<button class="lnk" id="use" aria-haspopup="dialog">${tx(SHARED[k].label)}</button>`:tx(c.use)}</dd></dl>`;
+}
+function bindUse(k){
+  if(!SHARED[k])return;
+  $('#use').onclick=()=>{
+    $('#ut').textContent=S.lang==='en'?`Where the ${tx(P[k].cur).replace('Euro','euro')} is used`:`${T('usedBy')}${tx(P[k].cur)}`;
+    $('#ul').innerHTML=SHARED[k].groups.map(([h,l])=>`<h3>${tx(h)} (${l.length})</h3><div class="chips">${l.map(id=>[nameOf(id),id]).sort((a,b)=>a[0].localeCompare(b[0],S.lang)).map(([n,id])=>`<button data-id="${id}">${n}</button>`).join('')}</div>`).join('');
+    $$('#ul button').forEach(b=>b.onclick=()=>{$('#udlg').close();goTo(b.dataset.id)});$('#udlg').showModal();$('#udlg').scrollTop=0};
+}
+function panel(){
+  const p=$('#panel');
+  if(S.place&&!S.sel){
+    const k=curOf(S.place); // k = สกุลหลักที่เลือกอยู่: แสดงแค่ข้อมูลประเทศ เพราะเรตเป็น 1:1
+    p.innerHTML=`<button class="back" id="back">← ${T('back')}</button><div><h2>${nameOf(S.place)}</h2>${k?`<small>${tx(P[k].cur)} (${k})</small>`:''}</div>${k?`<p class="box">${T('isBase')}</p>${facts(k)}`:`<p>${T('nodata')}</p>`}`;
+    $('#back').onclick=()=>pick(null);if(k)bindUse(k);return}
+  if(!S.sel)p.innerHTML=`<h2>${T('now')}</h2>${field()}<div id="rows"></div>`;
+  else{
+    const k=S.sel,c=P[k],r=now(k),v=chg(k),u=unit(k),main=S.place===c.id;
+    p.innerHTML=`<button class="back" id="back">← ${T('back')}</button><div><h2>${main?tx(c.name):nameOf(S.place)}</h2><small>${tx(c.cur)} (${k})</small></div>
+    <div><div class="big">${n(u/r)}</div><div>${unitName(S.base)} ${T('per')} ${n(u)} ${unitName(k)}</div><div>1 ${unitName(S.base)} = ${n(r)} ${unitName(k)}</div><small><b class="${cls(v)}">${pct(v)}</b> ${T('vs')}</small></div>
+    <div class="box">${field()}<div id="conv"></div></div>
+    ${facts(k)}
+    <details id="hist"><summary>${T('hist')}</summary><svg id="chart" role="img" aria-label="${T('hist')}"></svg></details>`;
+    $('#back').onclick=()=>pick(null);bindUse(k);$('#hist').ontoggle=e=>e.target.open&&chart(k,u);
+  }
+  const i=$('#amt');i.oninput=()=>{S.amt=Math.max(0,parseFloat(i.value.replace(/,/g,''))||0);nums()};i.onblur=()=>i.value=n(S.amt);nums();
+}
+function nums(){
+  if(S.sel){$('#conv').innerHTML=`<strong>${n(S.amt*now(S.sel))} ${unitName(S.sel)}</strong>`;return}
+  $('#rows').innerHTML=others().map(k=>{const v=chg(k);return`<button class="row" data-k="${k}"><b>${tx(P[k].name)}</b><span>${n(S.amt*now(k))} ${unitName(k)}</span><small>${n(unit(k))} ${unitName(k)} = ${n(unit(k)/now(k))} ${unitName(S.base)}</small><small><i class="${cls(v)}" style="font-style:normal">${pct(v)}</i> ${T('vs')}</small></button>`}).join('');
+  $$('#rows button').forEach(b=>b.onclick=()=>pick(b.dataset.k));
+}
+function chart(k,u){
+  const s=d3.select('#chart'),w=s.node().clientWidth,h=170,d=R.map((r,i)=>({date:r.date,v:u/rate(k,i)}));s.selectAll('*').remove();
+  const x=d3.scaleLinear([0,d.length-1],[4,w-6]),e=d3.extent(d,q=>q.v),y=d3.scaleLinear(e,[h-46,26]);
+  s.append('path').attr('d',d3.area().x((q,i)=>x(i)).y0(h-24).y1(q=>y(q.v))(d)).attr('fill','var(--up)').attr('opacity',.14);
+  s.append('path').attr('d',d3.line().x((q,i)=>x(i)).y(q=>y(q.v))(d)).attr('fill','none').attr('stroke','var(--up)').attr('stroke-width',2.5);
+  const lab=(X,Y,a,q)=>s.append('text').attr('x',X).attr('y',Y).attr('text-anchor',a).text(q);
+  lab(0,h-6,'start',day(d[0].date));lab(w,h-6,'end',day(d.at(-1).date));
+  const rest=`${T('low')} ${n(e[0])}  ${T('high')} ${n(e[1])}`,top=lab(0,13,'start',rest);
+  const g=s.append('g').attr('display','none');g.append('line').attr('y1',20).attr('y2',h-24).attr('stroke','var(--mute)');const o=g.append('circle').attr('r',5).attr('fill','var(--down)');
+  s.on('pointermove',ev=>{const i=Math.max(0,Math.min(d.length-1,Math.round(x.invert(d3.pointer(ev)[0]))));g.attr('display',null).attr('transform',`translate(${x(i)},0)`);o.attr('cy',y(d[i].v));top.text(`${day(d[i].date)}: ${n(d[i].v)} ${unitName(S.base)}`)}).on('pointerleave',()=>{g.attr('display','none');top.text(rest)});
+}
+function words(){
+  document.documentElement.lang=S.lang;document.title=T('title');
+  $$('[data-t]').forEach(e=>e.textContent=T(e.dataset.t));$$('[data-a]').forEach(e=>e.setAttribute('aria-label',T(e.dataset.a)));$$('[data-p]').forEach(e=>{e.placeholder=T(e.dataset.p);e.setAttribute('aria-label',T(e.dataset.p))});
+  $$('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===S.lang));
+  const o={timeZone:'Asia/Bangkok'},d=UPDATED.toLocaleDateString(loc(),{...o,day:'numeric',month:'long',year:'numeric'}),h=UPDATED.toLocaleTimeString(loc(),{...o,hour:'2-digit',minute:'2-digit'});
+  $('#asof').textContent=S.lang==='en'?`Updated ${d}, ${h} (${gmt('Asia/Bangkok',UPDATED)})`:`ข้อมูลล่าสุดวันที่ ${d} เวลา ${h} น. (${gmt('Asia/Bangkok',UPDATED)})`;
+  $('#base').innerHTML=K.map(k=>`<option value="${k}">${tx(P[k].cur)} (${k})</option>`).join('');$('#base').value=S.base;
+}
+function controls(){
+  $$('#lang button').forEach(b=>b.onclick=()=>{S.lang=b.dataset.l;try{localStorage.setItem('lang',S.lang)}catch{}words();if(R)panel()});
+  // แจ้งปัญหา: demo แสดงตัวอย่างอีเมลเท่านั้น เวอร์ชันจริงส่งผ่านบริการรับฟอร์ม
+  const f=['fk','fm','fe'].map(i=>$('#'+i)),ctx=()=>[S.base,S.place&&nameOf(S.place),S.lang.toUpperCase(),`${innerWidth}×${innerHeight}`].filter(Boolean).join(' · ');
+  if(S.fb)f.forEach((e,i)=>e.value=S.fb[i]);f.forEach(e=>e.oninput=()=>S.fb=f.map(e=>e.value));
+  $('#report').onclick=()=>{$('#fb').hidden=false;$('#fd').hidden=true;$('#fdlg').showModal()};
+  $('#fc').onclick=$('#fz').onclick=()=>$('#fdlg').close();
+  $('#fb').onsubmit=e=>{e.preventDefault();if(!f[1].value.trim()){f[1].value='';f[1].reportValidity();return}
+    $('#fp').textContent=`${T('fKind')}: ${f[0].selectedOptions[0].textContent}\n${T('fMsg')}: ${f[1].value.trim()}\nEmail: ${f[2].value||'-'}\n${ctx()}\n${new Date().toLocaleString(loc())}`;
+    $('#fb').hidden=true;$('#fd').hidden=false;f.forEach(e=>e.value='');S.fb=null};
+  $('#about').onclick=()=>$('#dlg').showModal();
+  $('#base').onchange=e=>{S.base=e.target.value;S.amt=P[S.base].amt;goTo(S.place)};
+  // ค้นหา: พิมพ์แล้วขึ้นรายการ กดหรือ Enter แล้วแผนที่ซูมไปที่ประเทศนั้น
+  const q=$('#q'),box=$('#hits');let hits=[],at=0;
+  const close=()=>{box.hidden=true;q.setAttribute('aria-expanded',false);q.removeAttribute('aria-activedescendant')};
+  const choose=id=>{q.value='';close();q.blur();goTo(id)};
+  const draw=()=>{
+    box.innerHTML=hits.length?hits.map((id,i)=>`<li role="option" id="h${i}" data-id="${id}" aria-selected="${i===at}"><span>${nameOf(id)}</span><small>${curOf(id)||T('norate')}</small></li>`).join(''):`<li class="no">${T('none')}</li>`;
+    box.hidden=false;q.setAttribute('aria-expanded',true);if(hits.length){q.setAttribute('aria-activedescendant','h'+at);$('#h'+at).scrollIntoView({block:'nearest'})}
+    box.querySelectorAll('[data-id]').forEach(li=>li.onclick=()=>choose(li.dataset.id))};
+  box.onmousedown=e=>e.preventDefault(); // ไม่ให้ช่องค้นหาเสีย focus ก่อนกดเลือก
+  const find=()=>{
+    const v=q.value.trim().toLowerCase();at=0;
+    if(!v)hits=K.map(k=>P[k].id);
+    else{const score=id=>{const k=curOf(id),m=K.find(k=>P[k].id===id),a=[...N[id],...(m?P[m].name:[])].map(x=>x.toLowerCase()),c=k?[k,...P[k].cur].map(x=>x.toLowerCase()):[];
+        return a.some(x=>x===v)?0:a.some(x=>x.startsWith(v))?1:a.some(x=>x.includes(v))?2:c.some(x=>x.startsWith(v))?(m?3:4):9};
+      hits=Object.keys(N).map(id=>[score(id),id]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||nameOf(a[1]).localeCompare(nameOf(b[1]),S.lang)).slice(0,30).map(x=>x[1])}
+    draw()};
+  q.oninput=q.onfocus=find;q.onblur=close;
+  q.onkeydown=e=>{
+    if(e.key==='Escape'){e.stopPropagation();q.value='';close()}
+    else if(box.hidden||!hits.length)return;
+    else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();at=(at+(e.key==='ArrowDown'?1:-1)+hits.length)%hits.length;draw()}
+    else if(e.key==='Enter'&&!e.isComposing){e.preventDefault();choose(hits[at])}};
+  $('#zin').onclick=()=>d3.select('#map').transition().call(zoom.scaleBy,1.7);$('#zout').onclick=()=>d3.select('#map').transition().call(zoom.scaleBy,1/1.7);
+  onkeydown=e=>{if(e.key==='Escape'&&S.place&&!document.querySelector('dialog[open]'))pick(null)};
+}
+async function start(d){
+  if(d&&d.base&&d.lang)S={...S,...d};window.claude?.hot?.snapshot?.(()=>S);
+  words();$('#panel').textContent=T('load');
+  try{const[w,r,y,nm]=await Promise.all(['world.json','rates.json','prev.json','names.json'].map(f=>fetch(f).then(x=>x.json())));
+    W=topojson.feature(w,w.objects.countries).features;R=r;Y=y;N=nm;controls();panel();const ro=new ResizeObserver(size);ro.observe($('#map'));
+  }catch(e){console.error(e);$('#panel').textContent=T('fail')}
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start();
+}</script></body></html>

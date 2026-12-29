@@ -67,13 +67,12 @@ export class WorldMap {
   /** class ของแต่ละประเทศ สีบอกแค่ว่าใช้สกุลอะไร ไม่ได้บอกว่าค่าเงินขึ้นหรือลง */
   protected readonly classOf = computed(() => {
     const selected = this.state.selected();
-    const data = this.state.data();
-    const currency = selected ? data?.countries[selected].currency : undefined;
+    const currency = selected ? this.state.currencyOf(selected) : undefined;
     return (id: string): string => {
       const relation = this.state.relation(id);
       if (relation === 'base') return 'base';
       if (id === selected) return `${relation} sel`;
-      const sameCurrency = currency && data?.countries[id].currency === currency;
+      const sameCurrency = currency && this.state.currencyOf(id) === currency;
       return relation === 'rate' && sameCurrency ? 'rate bloc' : relation;
     };
   });
@@ -88,7 +87,7 @@ export class WorldMap {
     const country = hover && this.state.data()?.countries[hover.id];
     if (!country) return undefined;
     const { width, height } = this.box();
-    const { currency } = country;
+    const currency = this.state.currencyOf(hover.id);
     const relation = this.state.relation(hover.id);
     const text =
       relation === 'base'
@@ -158,7 +157,7 @@ export class WorldMap {
   }
 
   protected select(id: string): void {
-    this.state.selected.set(id);
+    this.state.select(id);
   }
 
   protected zoomBy(factor: number): void {

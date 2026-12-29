@@ -18,14 +18,14 @@ afterEach(() => vi.unstubAllGlobals());
 
 describe('ความสัมพันธ์กับสกุลที่เลือก', () => {
   it('ประเทศที่ใช้สกุลเดียวกับที่เลือก แม้ไม่ใช่ประเทศหลักของสกุล', () => {
-    expect(relationOf(data.countries['DE'], 'EUR', { THB: {} })).toBe('base');
-    expect(relationOf(data.countries['TH'], 'THB', { EUR: {} })).toBe('base');
+    expect(relationOf(data.countries['DE'].currency, 'EUR', { THB: {} })).toBe('base');
+    expect(relationOf(data.countries['TH'].currency, 'THB', { EUR: {} })).toBe('base');
   });
 
   it('มีเรต ไม่มีเรต และไม่มีสกุลเงิน', () => {
-    expect(relationOf(data.countries['TH'], 'EUR', { THB: {} })).toBe('rate');
-    expect(relationOf(data.countries['TH'], 'EUR', {})).toBe('none');
-    expect(relationOf(data.countries['AQ'], 'EUR', { THB: {} })).toBe('none');
+    expect(relationOf(data.countries['TH'].currency, 'EUR', { THB: {} })).toBe('rate');
+    expect(relationOf(data.countries['TH'].currency, 'EUR', {})).toBe('none');
+    expect(relationOf(data.countries['AQ'].currency, 'EUR', { THB: {} })).toBe('none');
   });
 
   it('รายชื่อประเทศที่ใช้สกุลเดียวกัน', () => {

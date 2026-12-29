@@ -6,6 +6,16 @@ export function formatNumber(value: number): string {
   return value.toLocaleString('en-US', { maximumFractionDigits });
 }
 
+/** ตัวเลขในช่องจำนวนเงิน: ใส่ลูกน้ำให้ แต่ไม่ปัดเลขที่ผู้ใช้พิมพ์ */
+export const formatInput = (value: number): string =>
+  value.toLocaleString('en-US', { maximumFractionDigits: 8 });
+
+/** ช่องว่าง ตัวอักษร หรือค่าติดลบ นับเป็น 0 */
+export function parseAmount(text: string): number {
+  const value = Number.parseFloat(text.replace(/[,\s]/g, ''));
+  return Number.isFinite(value) && value > 0 ? value : 0;
+}
+
 /** เช่น +0.30% หรือ −0.35% (ใช้เครื่องหมายลบจริง) ค่าที่ปัดแล้วเป็นศูนย์ไม่มีเครื่องหมาย */
 export function formatPercent(value: number): string {
   const text = Math.abs(value).toFixed(2);

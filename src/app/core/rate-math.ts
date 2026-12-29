@@ -74,3 +74,23 @@ export function displayUnit(rate: number): 1 | 100 | 1000 {
 
 /** ราคาของ displayUnit หน่วย เป็นเงินสกุลหลัก */
 export const unitPrice = (rate: number): number => displayUnit(rate) * invert(rate);
+
+/** จำนวนเงินเริ่มต้นตาม demo */
+const START_AMOUNTS: Readonly<Record<string, number>> = {
+  THB: 10_000,
+  JPY: 50_000,
+  KRW: 500_000,
+  USD: 1000,
+  GBP: 1000,
+  EUR: 1000,
+};
+
+/** สกุลอื่นใช้เลขกลมที่มีค่าราว 300 ดอลลาร์ จะได้ไม่เริ่มที่ 1,000 เรียลอิหร่านซึ่งแทบไม่มีค่า */
+export function startAmount(currency: string, usdRate: number | undefined): number {
+  if (START_AMOUNTS[currency]) return START_AMOUNTS[currency];
+  if (!usdRate) return 1000;
+  const raw = 300 / usdRate;
+  const power = 10 ** Math.floor(Math.log10(raw));
+  const lead = raw / power;
+  return (lead < 2.2 ? 1 : lead < 7 ? 5 : 10) * power;
+}

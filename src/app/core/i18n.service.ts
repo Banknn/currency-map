@@ -51,13 +51,27 @@ export class I18nService {
     });
   }
 
-  /** เวลาในเขตเวลาของผู้ใช้ */
-  time(at: number): { time: string; zone: string } {
-    const zone = new Intl.DateTimeFormat('en-US', { timeZoneName: 'shortOffset' })
+  /** เช่น 26 ธ.ค. ใส่ปีด้วยเมื่อช่วงเวลาข้ามปี */
+  shortDate(date: string, withYear = false): string {
+    return new Date(`${date}T00:00:00Z`).toLocaleDateString(this.locale(), {
+      timeZone: 'UTC',
+      day: 'numeric',
+      month: 'short',
+      ...(withYear && { year: '2-digit' }),
+    });
+  }
+
+  /** เวลาและ offset ถ้าไม่ระบุเขตเวลาจะใช้ของผู้ใช้ offset คำนวณตามวันนั้นจริง จึงถูกแม้มีเวลาออมแสง */
+  time(at: number, timeZone?: string): { time: string; zone: string } {
+    const zone = new Intl.DateTimeFormat('en-US', { timeZone, timeZoneName: 'shortOffset' })
       .formatToParts(at)
       .find((p) => p.type === 'timeZoneName');
     return {
-      time: new Date(at).toLocaleTimeString(this.locale(), { hour: '2-digit', minute: '2-digit' }),
+      time: new Date(at).toLocaleTimeString(this.locale(), {
+        timeZone,
+        hour: '2-digit',
+        minute: '2-digit',
+      }),
       zone: zone?.value ?? '',
     };
   }

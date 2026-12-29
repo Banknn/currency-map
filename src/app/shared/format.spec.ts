@@ -1,4 +1,4 @@
-import { formatNumber, formatPercent } from './format';
+import { formatInput, formatNumber, formatPercent, parseAmount } from './format';
 
 describe('formatNumber', () => {
   it.each([
@@ -19,4 +19,22 @@ describe('formatPercent', () => {
     [0, '0.00%'],
     [-0.001, '0.00%'],
   ])('%d → %s', (value, text) => expect(formatPercent(value)).toBe(text));
+});
+
+describe('ช่องจำนวนเงิน', () => {
+  it.each([
+    ['', 0],
+    ['   ', 0],
+    ['0', 0],
+    ['abc', 0],
+    ['-5', 0],
+    ['1,234.56', 1234.56],
+    ['.5', 0.5],
+    ['10 000', 10000],
+  ])('"%s" → %d', (text, value) => expect(parseAmount(text)).toBe(value));
+
+  it('ใส่ลูกน้ำโดยไม่ปัดเลขที่พิมพ์', () => {
+    expect(formatInput(1234.56)).toBe('1,234.56');
+    expect(formatInput(0)).toBe('0');
+  });
 });

@@ -109,7 +109,7 @@ export class Search {
     this.query.set('');
     this.open.set(false);
     this.box().nativeElement.blur();
-    this.state.selected.set(id);
+    this.state.select(id);
   }
 
   private move(step: number): void {

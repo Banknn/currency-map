@@ -7,6 +7,7 @@ import {
   invert,
   isSinceYesterday,
   latestDate,
+  startAmount,
   unitPrice,
 } from './rate-math';
 
@@ -118,5 +119,14 @@ describe('หน่วยที่อ่านง่าย', () => {
     expect(displayUnit(1.01)).toBe(100);
     expect(displayUnit(10)).toBe(100);
     expect(displayUnit(10.1)).toBe(1000);
+  });
+});
+
+describe('จำนวนเงินเริ่มต้น', () => {
+  it('ใช้ค่าของ demo และเลขกลมสำหรับสกุลอื่น', () => {
+    expect(startAmount('THB', 0.0294)).toBe(10_000);
+    expect(startAmount('IRR', 4.9506e-7)).toBe(500_000_000);
+    expect(startAmount('KWD', 3.2126)).toBe(100);
+    expect(startAmount('IRR', undefined)).toBe(1000);
   });
 });

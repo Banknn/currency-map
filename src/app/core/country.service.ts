@@ -47,13 +47,13 @@ export interface CountryData {
 export type RateRelation = 'base' | 'rate' | 'none';
 
 export function relationOf(
-  country: Country,
+  currency: string | undefined,
   base: string,
   quotes: Readonly<Record<string, unknown>>,
 ): RateRelation {
-  if (!country.currency) return 'none';
-  if (country.currency === base) return 'base';
-  return country.currency in quotes ? 'rate' : 'none';
+  if (!currency) return 'none';
+  if (currency === base) return 'base';
+  return currency in quotes ? 'rate' : 'none';
 }
 
 /** ประเทศที่ใช้สกุลนี้เป็นสกุลหลัก */

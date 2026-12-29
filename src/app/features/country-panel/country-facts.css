@@ -1,0 +1,17 @@
+dl {
+  display: grid;
+  grid-template-columns: fit-content(50%) minmax(0, 1fr);
+  gap: 6px 16px;
+  margin: 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+}
+
+dt {
+  color: var(--mute);
+}
+
+dd {
+  margin: 0;
+  text-align: end;
+}

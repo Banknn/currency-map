@@ -1,0 +1,32 @@
+:host {
+  display: grid;
+  gap: 18px;
+}
+
+.back {
+  justify-self: start;
+}
+
+.big {
+  font-size: 44px;
+  font-weight: 300;
+  line-height: 1.1;
+}
+
+.older {
+  display: block;
+}
+
+.box {
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  border-radius: 6px;
+  background: var(--soft);
+}
+
+output {
+  font-size: 24px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}

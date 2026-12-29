@@ -8,6 +8,8 @@ export type NameText = readonly [string | null, string];
 export interface Country {
   name: Text;
   short?: Text;
+  /** ชื่ออื่นที่คนใช้เรียก ใช้ค้นหาเท่านั้น */
+  alias?: readonly string[];
   /** สกุลหลัก ไม่มีค่าเมื่อไม่มีสกุลเงิน เช่น แอนตาร์กติกา */
   currency?: string;
   /** สกุลอื่นที่ใช้ได้ตามกฎหมาย */
@@ -26,8 +28,14 @@ export interface Currency {
   /** ประเทศหลักของสกุล */
   home: string;
   bank?: NameText;
-  label?: Text;
-  groups?: readonly { name: Text; ids: readonly string[] }[];
+  /** มีเฉพาะสกุลที่ต้องแยกกลุ่มใน dialog คือ EUR และ USD */
+  groups?: readonly CurrencyGroup[];
+}
+
+export interface CurrencyGroup {
+  /** ไม่มีชื่อเมื่อมีกลุ่มเดียว */
+  name?: Text;
+  ids: readonly string[];
 }
 
 export interface CountryData {
@@ -51,6 +59,30 @@ export function relationOf(
 /** ประเทศที่ใช้สกุลนี้เป็นสกุลหลัก */
 export function usersOf(data: CountryData, currency: string): string[] {
   return Object.keys(data.countries).filter((id) => data.countries[id].currency === currency);
+}
+
+/** รายชื่อประเทศใน dialog "ใช้สกุลนี้ใน" */
+export function currencyGroups(data: CountryData, currency: string): readonly CurrencyGroup[] {
+  return data.currencies[currency].groups ?? [{ ids: usersOf(data, currency) }];
+}
+
+/** ข้อความลิงก์ "ใช้สกุลนี้ใน" จำนวนนับจากรายชื่อจริงเสมอ */
+export function usageLabel(data: CountryData, currency: string): Text {
+  const groups = currencyGroups(data, currency);
+  const total = groups.reduce((sum, g) => sum + g.ids.length, 0);
+  if (currency === 'EUR') {
+    const members = groups[0].ids.length;
+    const others = total - members;
+    return [
+      `ยูโรโซน ${members} ประเทศ และอีก ${others} แห่ง`,
+      `${members} eurozone countries and ${others} others`,
+    ];
+  }
+  const home = data.countries[data.currencies[currency].home];
+  const [th, en] = home.short ?? home.name;
+  const others = total - 1;
+  if (others < 1) return [th, en];
+  return [`${th} และอีก ${others} แห่ง`, `${en} and ${others} other${others > 1 ? 's' : ''}`];
 }
 
 @Injectable({ providedIn: 'root' })

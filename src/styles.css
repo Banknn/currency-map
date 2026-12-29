@@ -90,8 +90,66 @@ select {
   }
 }
 
-a {
+a,
+.link {
   color: var(--link);
+}
+
+h2 {
+  margin: 0;
+  font-weight: 300;
+  font-size: 32px;
+  line-height: 1.15;
+}
+
+/* หัวข้อรับ focus จากโค้ดเท่านั้น ไม่ใช่ปุ่ม จึงไม่ต้องมีกรอบ */
+h2:focus {
+  outline: none;
+}
+
+p {
+  margin: 0;
+}
+
+small {
+  color: var(--mute);
+  font-size: 13px;
+}
+
+.btn {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: none;
+}
+
+/* ปุ่มที่หน้าตาเหมือนลิงก์ พื้นที่กดสูง 44px แต่ไม่ดันบรรทัดให้ห่าง */
+.link {
+  min-height: 44px;
+  margin-block: -10px;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: end;
+  text-decoration: underline;
+}
+
+.up {
+  color: var(--up);
+}
+
+.down {
+  color: var(--down);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 :focus-visible {

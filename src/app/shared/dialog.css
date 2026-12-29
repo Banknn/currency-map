@@ -1,0 +1,25 @@
+dialog {
+  width: calc(100% - 32px);
+  max-width: 560px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+dialog::backdrop {
+  background: #0a2540aa;
+}
+
+/* padding อยู่ชั้นใน เพื่อแยกการกดฉากหลังออกจากการกดขอบใน dialog */
+.body {
+  display: grid;
+  justify-items: start;
+  gap: 18px;
+  padding: 24px;
+}
+
+h2 {
+  font-size: 28px;
+}

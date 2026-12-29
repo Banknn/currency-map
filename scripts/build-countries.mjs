@@ -19,6 +19,9 @@ const problems = [];
 const review = { capital: [], capitalTh: [], tz: [], bank: [], currency: [], longitude: [] };
 
 // ---------- แผนที่: ใช้รหัส alpha-2 ทั้งเว็บ และเก็บรูปทุกประเทศไว้ครบ ----------
+world.objects.countries.geometries = world.objects.countries.geometries.filter(
+  (g) => !O.OFF_MAP.includes(iso.numericToAlpha2(g.id)),
+);
 const onMap = new Set();
 for (const g of world.objects.countries.geometries) {
   const id = g.properties.name === 'Kosovo' ? 'XK' : g.id && iso.numericToAlpha2(g.id);

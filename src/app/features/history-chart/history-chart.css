@@ -1,0 +1,52 @@
+:host {
+  display: block;
+  border-top: 1px solid var(--rule);
+}
+
+summary {
+  min-height: 44px;
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+svg {
+  display: block;
+  width: 100%;
+  touch-action: pan-y;
+}
+
+.line {
+  fill: none;
+  stroke: var(--up);
+  stroke-width: 2.5;
+}
+
+.area {
+  fill: var(--up);
+  opacity: 0.14;
+}
+
+line {
+  stroke: var(--mute);
+}
+
+circle {
+  fill: var(--down);
+}
+
+text {
+  fill: var(--mute);
+  font-size: 13px;
+  white-space: pre;
+}
+
+.end {
+  text-anchor: end;
+}
+
+.failed {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}

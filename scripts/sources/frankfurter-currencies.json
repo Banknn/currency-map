@@ -1,0 +1,1005 @@
+{
+  "fetched": "2026-12-29",
+  "currencies": [
+    {
+      "code": "AAVE",
+      "name": "Aave",
+      "type": "crypto"
+    },
+    {
+      "code": "ADA",
+      "name": "Cardano",
+      "type": "crypto"
+    },
+    {
+      "code": "AED",
+      "name": "United Arab Emirates Dirham",
+      "type": "currency"
+    },
+    {
+      "code": "AFN",
+      "name": "Afghan Afghani",
+      "type": "currency"
+    },
+    {
+      "code": "ALGO",
+      "name": "Algorand",
+      "type": "crypto"
+    },
+    {
+      "code": "ALL",
+      "name": "Albanian Lek",
+      "type": "currency"
+    },
+    {
+      "code": "AMD",
+      "name": "Armenian Dram",
+      "type": "currency"
+    },
+    {
+      "code": "ANG",
+      "name": "Netherlands Antillean Guilder",
+      "type": "currency"
+    },
+    {
+      "code": "AOA",
+      "name": "Angolan Kwanza",
+      "type": "currency"
+    },
+    {
+      "code": "APT",
+      "name": "Aptos",
+      "type": "crypto"
+    },
+    {
+      "code": "ARB",
+      "name": "Arbitrum",
+      "type": "crypto"
+    },
+    {
+      "code": "ARS",
+      "name": "Argentine Peso",
+      "type": "currency"
+    },
+    {
+      "code": "ATOM",
+      "name": "Cosmos",
+      "type": "crypto"
+    },
+    {
+      "code": "AUD",
+      "name": "Australian Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "AVAX",
+      "name": "Avalanche",
+      "type": "crypto"
+    },
+    {
+      "code": "AWG",
+      "name": "Aruban Florin",
+      "type": "currency"
+    },
+    {
+      "code": "AXS",
+      "name": "Axie Infinity",
+      "type": "crypto"
+    },
+    {
+      "code": "AZN",
+      "name": "Azerbaijani Manat",
+      "type": "currency"
+    },
+    {
+      "code": "BAM",
+      "name": "Bosnia and Herzegovina Convertible Mark",
+      "type": "currency"
+    },
+    {
+      "code": "BBD",
+      "name": "Barbadian Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "BCH",
+      "name": "Bitcoin Cash",
+      "type": "crypto"
+    },
+    {
+      "code": "BDT",
+      "name": "Bangladeshi Taka",
+      "type": "currency"
+    },
+    {
+      "code": "BHD",
+      "name": "Bahraini Dinar",
+      "type": "currency"
+    },
+    {
+      "code": "BIF",
+      "name": "Burundian Franc",
+      "type": "currency"
+    },
+    {
+      "code": "BMD",
+      "name": "Bermudian Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "BND",
+      "name": "Brunei Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "BOB",
+      "name": "Bolivian Boliviano",
+      "type": "currency"
+    },
+    {
+      "code": "BRL",
+      "name": "Brazilian Real",
+      "type": "currency"
+    },
+    {
+      "code": "BSD",
+      "name": "Bahamian Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "BTC",
+      "name": "Bitcoin",
+      "type": "crypto"
+    },
+    {
+      "code": "BTN",
+      "name": "Bhutanese Ngultrum",
+      "type": "currency"
+    },
+    {
+      "code": "BWP",
+      "name": "Botswana Pula",
+      "type": "currency"
+    },
+    {
+      "code": "BYN",
+      "name": "Belarusian Ruble",
+      "type": "currency"
+    },
+    {
+      "code": "BZD",
+      "name": "Belize Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "CAD",
+      "name": "Canadian Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "CDF",
+      "name": "Congolese Franc",
+      "type": "currency"
+    },
+    {
+      "code": "CHF",
+      "name": "Swiss Franc",
+      "type": "currency"
+    },
+    {
+      "code": "CHZ",
+      "name": "Chiliz",
+      "type": "crypto"
+    },
+    {
+      "code": "CLP",
+      "name": "Chilean Peso",
+      "type": "currency"
+    },
+    {
+      "code": "CMD",
+      "name": "COMESA Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "CNH",
+      "name": "Chinese Renminbi Yuan Offshore",
+      "type": "currency"
+    },
+    {
+      "code": "CNY",
+      "name": "Chinese Renminbi Yuan",
+      "type": "currency"
+    },
+    {
+      "code": "COP",
+      "name": "Colombian Peso",
+      "type": "currency"
+    },
+    {
+      "code": "CRC",
+      "name": "Costa Rican Colón",
+      "type": "currency"
+    },
+    {
+      "code": "CRV",
+      "name": "Curve DAO",
+      "type": "crypto"
+    },
+    {
+      "code": "CUP",
+      "name": "Cuban Peso",
+      "type": "currency"
+    },
+    {
+      "code": "CVE",
+      "name": "Cape Verdean Escudo",
+      "type": "currency"
+    },
+    {
+      "code": "CZK",
+      "name": "Czech Koruna",
+      "type": "currency"
+    },
+    {
+      "code": "DJF",
+      "name": "Djiboutian Franc",
+      "type": "currency"
+    },
+    {
+      "code": "DKK",
+      "name": "Danish Krone",
+      "type": "currency"
+    },
+    {
+      "code": "DOP",
+      "name": "Dominican Peso",
+      "type": "currency"
+    },
+    {
+      "code": "DOT",
+      "name": "Polkadot",
+      "type": "crypto"
+    },
+    {
+      "code": "DZD",
+      "name": "Algerian Dinar",
+      "type": "currency"
+    },
+    {
+      "code": "EGP",
+      "name": "Egyptian Pound",
+      "type": "currency"
+    },
+    {
+      "code": "ENA",
+      "name": "Ethena",
+      "type": "crypto"
+    },
+    {
+      "code": "ERN",
+      "name": "Eritrean Nakfa",
+      "type": "currency"
+    },
+    {
+      "code": "ETB",
+      "name": "Ethiopian Birr",
+      "type": "currency"
+    },
+    {
+      "code": "ETC",
+      "name": "Ethereum Classic",
+      "type": "crypto"
+    },
+    {
+      "code": "ETH",
+      "name": "Ethereum",
+      "type": "crypto"
+    },
+    {
+      "code": "EUR",
+      "name": "Euro",
+      "type": "currency"
+    },
+    {
+      "code": "FIL",
+      "name": "Filecoin",
+      "type": "crypto"
+    },
+    {
+      "code": "FJD",
+      "name": "Fijian Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "FKP",
+      "name": "Falkland Pound",
+      "type": "currency"
+    },
+    {
+      "code": "GBP",
+      "name": "British Pound",
+      "type": "currency"
+    },
+    {
+      "code": "GEL",
+      "name": "Georgian Lari",
+      "type": "currency"
+    },
+    {
+      "code": "GGP",
+      "name": "Guernsey Pound",
+      "type": "currency"
+    },
+    {
+      "code": "GHS",
+      "name": "Ghanaian Cedi",
+      "type": "currency"
+    },
+    {
+      "code": "GIP",
+      "name": "Gibraltar Pound",
+      "type": "currency"
+    },
+    {
+      "code": "GMD",
+      "name": "Gambian Dalasi",
+      "type": "currency"
+    },
+    {
+      "code": "GNF",
+      "name": "Guinean Franc",
+      "type": "currency"
+    },
+    {
+      "code": "GTQ",
+      "name": "Guatemalan Quetzal",
+      "type": "currency"
+    },
+    {
+      "code": "GYD",
+      "name": "Guyanese Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "HBAR",
+      "name": "Hedera",
+      "type": "crypto"
+    },
+    {
+      "code": "HKD",
+      "name": "Hong Kong Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "HNL",
+      "name": "Honduran Lempira",
+      "type": "currency"
+    },
+    {
+      "code": "HTG",
+      "name": "Haitian Gourde",
+      "type": "currency"
+    },
+    {
+      "code": "HUF",
+      "name": "Hungarian Forint",
+      "type": "currency"
+    },
+    {
+      "code": "ICP",
+      "name": "Internet Computer",
+      "type": "crypto"
+    },
+    {
+      "code": "IDR",
+      "name": "Indonesian Rupiah",
+      "type": "currency"
+    },
+    {
+      "code": "ILS",
+      "name": "Israeli New Shekel",
+      "type": "currency"
+    },
+    {
+      "code": "IMP",
+      "name": "Isle of Man Pound",
+      "type": "currency"
+    },
+    {
+      "code": "INR",
+      "name": "Indian Rupee",
+      "type": "currency"
+    },
+    {
+      "code": "IQD",
+      "name": "Iraqi Dinar",
+      "type": "currency"
+    },
+    {
+      "code": "IRR",
+      "name": "Iranian Rial",
+      "type": "currency"
+    },
+    {
+      "code": "ISK",
+      "name": "Icelandic Króna",
+      "type": "currency"
+    },
+    {
+      "code": "JEP",
+      "name": "Jersey Pound",
+      "type": "currency"
+    },
+    {
+      "code": "JMD",
+      "name": "Jamaican Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "JOD",
+      "name": "Jordanian Dinar",
+      "type": "currency"
+    },
+    {
+      "code": "JPY",
+      "name": "Japanese Yen",
+      "type": "currency"
+    },
+    {
+      "code": "KES",
+      "name": "Kenyan Shilling",
+      "type": "currency"
+    },
+    {
+      "code": "KGS",
+      "name": "Kyrgyzstani Som",
+      "type": "currency"
+    },
+    {
+      "code": "KHR",
+      "name": "Cambodian Riel",
+      "type": "currency"
+    },
+    {
+      "code": "KMF",
+      "name": "Comorian Franc",
+      "type": "currency"
+    },
+    {
+      "code": "KPW",
+      "name": "North Korean Won",
+      "type": "currency"
+    },
+    {
+      "code": "KRW",
+      "name": "South Korean Won",
+      "type": "currency"
+    },
+    {
+      "code": "KWD",
+      "name": "Kuwaiti Dinar",
+      "type": "currency"
+    },
+    {
+      "code": "KYD",
+      "name": "Cayman Islands Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "KZT",
+      "name": "Kazakhstani Tenge",
+      "type": "currency"
+    },
+    {
+      "code": "LAK",
+      "name": "Lao Kip",
+      "type": "currency"
+    },
+    {
+      "code": "LBP",
+      "name": "Lebanese Pound",
+      "type": "currency"
+    },
+    {
+      "code": "LINK",
+      "name": "Chainlink",
+      "type": "crypto"
+    },
+    {
+      "code": "LKR",
+      "name": "Sri Lankan Rupee",
+      "type": "currency"
+    },
+    {
+      "code": "LRD",
+      "name": "Liberian Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "LSL",
+      "name": "Lesotho Loti",
+      "type": "currency"
+    },
+    {
+      "code": "LTC",
+      "name": "Litecoin",
+      "type": "crypto"
+    },
+    {
+      "code": "LYD",
+      "name": "Libyan Dinar",
+      "type": "currency"
+    },
+    {
+      "code": "MAD",
+      "name": "Moroccan Dirham",
+      "type": "currency"
+    },
+    {
+      "code": "MANA",
+      "name": "Decentraland",
+      "type": "crypto"
+    },
+    {
+      "code": "MDL",
+      "name": "Moldovan Leu",
+      "type": "currency"
+    },
+    {
+      "code": "MGA",
+      "name": "Malagasy Ariary",
+      "type": "currency"
+    },
+    {
+      "code": "MKD",
+      "name": "Macedonian Denar",
+      "type": "currency"
+    },
+    {
+      "code": "MMK",
+      "name": "Myanmar Kyat",
+      "type": "currency"
+    },
+    {
+      "code": "MNT",
+      "name": "Mongolian Tögrög",
+      "type": "currency"
+    },
+    {
+      "code": "MOP",
+      "name": "Macanese Pataca",
+      "type": "currency"
+    },
+    {
+      "code": "MRU",
+      "name": "Mauritanian Ouguiya",
+      "type": "currency"
+    },
+    {
+      "code": "MUR",
+      "name": "Mauritian Rupee",
+      "type": "currency"
+    },
+    {
+      "code": "MVR",
+      "name": "Maldivian Rufiyaa",
+      "type": "currency"
+    },
+    {
+      "code": "MWK",
+      "name": "Malawian Kwacha",
+      "type": "currency"
+    },
+    {
+      "code": "MXN",
+      "name": "Mexican Peso",
+      "type": "currency"
+    },
+    {
+      "code": "MYR",
+      "name": "Malaysian Ringgit",
+      "type": "currency"
+    },
+    {
+      "code": "MZN",
+      "name": "Mozambican Metical",
+      "type": "currency"
+    },
+    {
+      "code": "NAD",
+      "name": "Namibian Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "NEAR",
+      "name": "NEAR Protocol",
+      "type": "crypto"
+    },
+    {
+      "code": "NGN",
+      "name": "Nigerian Naira",
+      "type": "currency"
+    },
+    {
+      "code": "NIO",
+      "name": "Nicaraguan Córdoba",
+      "type": "currency"
+    },
+    {
+      "code": "NOK",
+      "name": "Norwegian Krone",
+      "type": "currency"
+    },
+    {
+      "code": "NPR",
+      "name": "Nepalese Rupee",
+      "type": "currency"
+    },
+    {
+      "code": "NZD",
+      "name": "New Zealand Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "OMR",
+      "name": "Omani Rial",
+      "type": "currency"
+    },
+    {
+      "code": "ONDO",
+      "name": "Ondo",
+      "type": "crypto"
+    },
+    {
+      "code": "PAB",
+      "name": "Panamanian Balboa",
+      "type": "currency"
+    },
+    {
+      "code": "PEN",
+      "name": "Peruvian Sol",
+      "type": "currency"
+    },
+    {
+      "code": "PGK",
+      "name": "Papua New Guinean Kina",
+      "type": "currency"
+    },
+    {
+      "code": "PHP",
+      "name": "Philippine Peso",
+      "type": "currency"
+    },
+    {
+      "code": "PKR",
+      "name": "Pakistani Rupee",
+      "type": "currency"
+    },
+    {
+      "code": "PLN",
+      "name": "Polish Złoty",
+      "type": "currency"
+    },
+    {
+      "code": "POL",
+      "name": "Polygon",
+      "type": "crypto"
+    },
+    {
+      "code": "PYG",
+      "name": "Paraguayan Guaraní",
+      "type": "currency"
+    },
+    {
+      "code": "QAR",
+      "name": "Qatari Riyal",
+      "type": "currency"
+    },
+    {
+      "code": "RON",
+      "name": "Romanian Leu",
+      "type": "currency"
+    },
+    {
+      "code": "RSD",
+      "name": "Serbian Dinar",
+      "type": "currency"
+    },
+    {
+      "code": "RUB",
+      "name": "Russian Ruble",
+      "type": "currency"
+    },
+    {
+      "code": "RWF",
+      "name": "Rwandan Franc",
+      "type": "currency"
+    },
+    {
+      "code": "SAR",
+      "name": "Saudi Riyal",
+      "type": "currency"
+    },
+    {
+      "code": "SBD",
+      "name": "Solomon Islands Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "SCR",
+      "name": "Seychellois Rupee",
+      "type": "currency"
+    },
+    {
+      "code": "SDG",
+      "name": "Sudanese Pound",
+      "type": "currency"
+    },
+    {
+      "code": "SEK",
+      "name": "Swedish Krona",
+      "type": "currency"
+    },
+    {
+      "code": "SGD",
+      "name": "Singapore Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "SHP",
+      "name": "Saint Helenian Pound",
+      "type": "currency"
+    },
+    {
+      "code": "SLE",
+      "name": "New Leone",
+      "type": "currency"
+    },
+    {
+      "code": "SNX",
+      "name": "Synthetix",
+      "type": "crypto"
+    },
+    {
+      "code": "SOL",
+      "name": "Solana",
+      "type": "crypto"
+    },
+    {
+      "code": "SOS",
+      "name": "Somali Shilling",
+      "type": "currency"
+    },
+    {
+      "code": "SRD",
+      "name": "Surinamese Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "SSP",
+      "name": "South Sudanese Pound",
+      "type": "currency"
+    },
+    {
+      "code": "STN",
+      "name": "São Tomé and Príncipe Second Dobra",
+      "type": "currency"
+    },
+    {
+      "code": "SUI",
+      "name": "Sui",
+      "type": "crypto"
+    },
+    {
+      "code": "SVC",
+      "name": "Salvadoran Colón",
+      "type": "currency"
+    },
+    {
+      "code": "SYP",
+      "name": "Syrian Pound",
+      "type": "currency"
+    },
+    {
+      "code": "SZL",
+      "name": "Swazi Lilangeni",
+      "type": "currency"
+    },
+    {
+      "code": "THB",
+      "name": "Thai Baht",
+      "type": "currency"
+    },
+    {
+      "code": "TJS",
+      "name": "Tajikistani Somoni",
+      "type": "currency"
+    },
+    {
+      "code": "TMT",
+      "name": "Turkmenistani Manat",
+      "type": "currency"
+    },
+    {
+      "code": "TND",
+      "name": "Tunisian Dinar",
+      "type": "currency"
+    },
+    {
+      "code": "TOP",
+      "name": "Tongan Paʻanga",
+      "type": "currency"
+    },
+    {
+      "code": "TRY",
+      "name": "Turkish Lira",
+      "type": "currency"
+    },
+    {
+      "code": "TTD",
+      "name": "Trinidad and Tobago Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "TWD",
+      "name": "New Taiwan Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "TZS",
+      "name": "Tanzanian Shilling",
+      "type": "currency"
+    },
+    {
+      "code": "UAH",
+      "name": "Ukrainian Hryvnia",
+      "type": "currency"
+    },
+    {
+      "code": "UGX",
+      "name": "Ugandan Shilling",
+      "type": "currency"
+    },
+    {
+      "code": "UNI",
+      "name": "Uniswap",
+      "type": "crypto"
+    },
+    {
+      "code": "USD",
+      "name": "United States Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "USDC",
+      "name": "USD Coin",
+      "type": "crypto"
+    },
+    {
+      "code": "USDT",
+      "name": "Tether",
+      "type": "crypto"
+    },
+    {
+      "code": "UYU",
+      "name": "Uruguayan Peso",
+      "type": "currency"
+    },
+    {
+      "code": "UZS",
+      "name": "Uzbekistan Som",
+      "type": "currency"
+    },
+    {
+      "code": "VES",
+      "name": "Venezuelan Bolívar Soberano",
+      "type": "currency"
+    },
+    {
+      "code": "VND",
+      "name": "Vietnamese Đồng",
+      "type": "currency"
+    },
+    {
+      "code": "VUV",
+      "name": "Vanuatu Vatu",
+      "type": "currency"
+    },
+    {
+      "code": "WST",
+      "name": "Samoan Tala",
+      "type": "currency"
+    },
+    {
+      "code": "XAF",
+      "name": "Central African CFA Franc",
+      "type": "currency"
+    },
+    {
+      "code": "XAG",
+      "name": "Silver (Troy Ounce)",
+      "type": "metal"
+    },
+    {
+      "code": "XAU",
+      "name": "Gold (Troy Ounce)",
+      "type": "metal"
+    },
+    {
+      "code": "XCD",
+      "name": "East Caribbean Dollar",
+      "type": "currency"
+    },
+    {
+      "code": "XCG",
+      "name": "Caribbean Guilder",
+      "type": "currency"
+    },
+    {
+      "code": "XDR",
+      "name": "Special Drawing Rights",
+      "type": "currency"
+    },
+    {
+      "code": "XLM",
+      "name": "Stellar",
+      "type": "crypto"
+    },
+    {
+      "code": "XOF",
+      "name": "West African CFA Franc",
+      "type": "currency"
+    },
+    {
+      "code": "XPD",
+      "name": "Palladium",
+      "type": "metal"
+    },
+    {
+      "code": "XPF",
+      "name": "CFP Franc",
+      "type": "currency"
+    },
+    {
+      "code": "XPT",
+      "name": "Platinum",
+      "type": "metal"
+    },
+    {
+      "code": "XRP",
+      "name": "XRP",
+      "type": "crypto"
+    },
+    {
+      "code": "XTZ",
+      "name": "Tezos",
+      "type": "crypto"
+    },
+    {
+      "code": "YER",
+      "name": "Yemeni Rial",
+      "type": "currency"
+    },
+    {
+      "code": "ZAR",
+      "name": "South African Rand",
+      "type": "currency"
+    },
+    {
+      "code": "ZEC",
+      "name": "Zcash",
+      "type": "crypto"
+    },
+    {
+      "code": "ZMW",
+      "name": "Zambian Kwacha",
+      "type": "currency"
+    },
+    {
+      "code": "ZWG",
+      "name": "Zimbabwe Gold",
+      "type": "currency"
+    }
+  ]
+}

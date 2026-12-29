@@ -1,0 +1,5848 @@
+{
+  "fetched": "2026-12-29",
+  "license": "CC0-1.0",
+  "capitals": [
+    {
+      "cap": "Q101418",
+      "cap_th": "โลบัมบา",
+      "cap_en": "Lobamba",
+      "a2": "SZ",
+      "rank": "NormalRank",
+      "coord": "Point(31.206411 -26.44648)"
+    },
+    {
+      "cap": "Q10704",
+      "cap_th": "ทอร์เชาน์",
+      "cap_en": "Tórshavn",
+      "a2": "FO",
+      "rank": "NormalRank",
+      "coord": "Point(-6.77135 62.00981)"
+    },
+    {
+      "cap": "Q10717",
+      "cap_th": "จอร์จทาวน์",
+      "cap_en": "Georgetown",
+      "a2": "GY",
+      "rank": "NormalRank",
+      "coord": "Point(-58.150833333 6.805833333)"
+    },
+    {
+      "cap": "Q1085",
+      "cap_th": "ปราก",
+      "cap_en": "Prague",
+      "a2": "CZ",
+      "rank": "NormalRank",
+      "coord": "Point(14.421388888 50.0875)"
+    },
+    {
+      "cap": "Q11194",
+      "cap_th": "ซาราเยโว",
+      "cap_en": "Sarajevo",
+      "a2": "BA",
+      "rank": "NormalRank",
+      "coord": "Point(18.413055555 43.856388888)"
+    },
+    {
+      "cap": "Q1140136",
+      "cap_th": "ซิวดัดเดลาปัซ",
+      "cap_en": "Ciudad de la Paz",
+      "a2": "GQ",
+      "rank": "PreferredRank",
+      "coord": "Point(10.822222222 1.591666666)"
+    },
+    {
+      "cap": "Q1218",
+      "cap_th": "เยรูซาเลม",
+      "cap_en": "Jerusalem",
+      "a2": "IL",
+      "rank": "NormalRank",
+      "coord": "Point(35.234156 31.776679)"
+    },
+    {
+      "cap": "Q12245",
+      "cap_th": "สแตนลีย์",
+      "cap_en": "Stanley",
+      "a2": "FK",
+      "rank": "NormalRank",
+      "coord": "Point(-57.849556 -51.693861)"
+    },
+    {
+      "cap": "Q12919",
+      "cap_th": "มาจูโร",
+      "cap_en": "Majuro",
+      "a2": "MH",
+      "rank": "NormalRank",
+      "coord": "Point(171.3802 7.0918)"
+    },
+    {
+      "cap": "Q130800",
+      "cap_th": "ปาเปเอเต",
+      "cap_en": "Papeete",
+      "a2": "PF",
+      "rank": "NormalRank",
+      "coord": "Point(-149.568888888 -17.539722222)"
+    },
+    {
+      "cap": "Q131233",
+      "cap_th": "เซาท์ตาราวา",
+      "cap_en": "South Tarawa",
+      "a2": "KI",
+      "rank": "NormalRank",
+      "coord": "Point(172.966666666 1.333333333)"
+    },
+    {
+      "cap": "Q131243",
+      "cap_th": "โอรันเยสตัด",
+      "cap_en": "Oranjestad",
+      "a2": "AW",
+      "rank": "NormalRank",
+      "coord": "Point(-70.035833333 12.518611111)"
+    },
+    {
+      "cap": "Q131546626",
+      "cap_th": "มานากัว",
+      "cap_en": "Managua",
+      "a2": "NI",
+      "rank": "NormalRank",
+      "coord": "Point(-86.273725 12.154680555)"
+    },
+    {
+      "cap": "Q131694",
+      "cap_th": "เอเดน",
+      "cap_en": "Aden",
+      "a2": "YE",
+      "rank": "NormalRank",
+      "coord": "Point(45.033333333 12.8)"
+    },
+    {
+      "cap": "Q132676",
+      "cap_th": "มามูดซู",
+      "cap_en": "Mamoudzou",
+      "a2": "YT",
+      "rank": "NormalRank",
+      "coord": "Point(45.231666666 -12.781388888)"
+    },
+    {
+      "cap": "Q132679",
+      "cap_th": "วิลเลมสตัด",
+      "cap_en": "Willemstad",
+      "a2": "CW",
+      "rank": "NormalRank",
+      "coord": "Point(-68.935 12.108)"
+    },
+    {
+      "cap": "Q1335",
+      "cap_th": "มอนเตวิเดโอ",
+      "cap_en": "Montevideo",
+      "a2": "UY",
+      "rank": "NormalRank",
+      "coord": "Point(-56.191311111 -34.905916666)"
+    },
+    {
+      "cap": "Q1354",
+      "cap_th": "ธากา",
+      "cap_en": "Dhaka",
+      "a2": "BD",
+      "rank": "NormalRank",
+      "coord": "Point(90.394444444 23.728888888)"
+    },
+    {
+      "cap": "Q1362",
+      "cap_th": "อิสลามาบาด",
+      "cap_en": "Islamabad",
+      "a2": "PK",
+      "rank": "PreferredRank",
+      "coord": "Point(73.036944444 33.698888888)"
+    },
+    {
+      "cap": "Q1410",
+      "cap_th": "ยิบรอลตาร์",
+      "cap_en": "Gibraltar",
+      "a2": "GI",
+      "rank": "NormalRank",
+      "coord": "Point(-5.35 36.14)"
+    },
+    {
+      "cap": "Q1435",
+      "cap_th": "ซาเกร็บ",
+      "cap_en": "Zagreb",
+      "a2": "HR",
+      "rank": "NormalRank",
+      "coord": "Point(15.977222222 45.813055555)"
+    },
+    {
+      "cap": "Q1461",
+      "cap_th": "มะนิลา",
+      "cap_en": "Manila",
+      "a2": "PH",
+      "rank": "NormalRank",
+      "coord": "Point(120.977222222 14.595833333)"
+    },
+    {
+      "cap": "Q147738",
+      "cap_th": "เซนต์เฮลิเยอร์",
+      "cap_en": "Saint Helier",
+      "a2": "JE",
+      "rank": "NormalRank",
+      "coord": "Point(-2.11 49.185833333)"
+    },
+    {
+      "cap": "Q1486",
+      "cap_th": "บัวโนสไอเรส",
+      "cap_en": "Buenos Aires",
+      "a2": "AR",
+      "rank": "NormalRank",
+      "coord": "Point(-58.381944444 -34.599722222)"
+    },
+    {
+      "cap": "Q1489",
+      "cap_th": "เม็กซิโกซิตี",
+      "cap_en": "Mexico City",
+      "a2": "MX",
+      "rank": "NormalRank",
+      "coord": "Point(-99.13589 19.353773)"
+    },
+    {
+      "cap": "Q1490",
+      "cap_th": "โตเกียว",
+      "cap_en": "Tokyo",
+      "a2": "JP",
+      "rank": "PreferredRank",
+      "coord": "Point(139.691666666 35.689444444)"
+    },
+    {
+      "cap": "Q1491",
+      "cap_th": "ลาปาซ",
+      "cap_en": "La Paz",
+      "a2": "BO",
+      "rank": "NormalRank",
+      "coord": "Point(-68.133333333 -16.495833333)"
+    },
+    {
+      "cap": "Q1519",
+      "cap_th": "อาบูดาบี",
+      "cap_en": "Abu Dhabi",
+      "a2": "AE",
+      "rank": "NormalRank",
+      "coord": "Point(54.396944444 24.451111111)"
+    },
+    {
+      "cap": "Q1520",
+      "cap_th": "อัสตานา",
+      "cap_en": "Astana",
+      "a2": "KZ",
+      "rank": "PreferredRank",
+      "coord": "Point(71.433333333 51.133333333)"
+    },
+    {
+      "cap": "Q1524",
+      "cap_th": "เอเธนส์",
+      "cap_en": "Athens",
+      "a2": "GR",
+      "rank": "NormalRank",
+      "coord": "Point(23.728055555 37.984166666)"
+    },
+    {
+      "cap": "Q1524",
+      "cap_th": "เอเธนส์",
+      "cap_en": "Athens",
+      "a2": "GR",
+      "rank": "PreferredRank",
+      "coord": "Point(23.728055555 37.984166666)"
+    },
+    {
+      "cap": "Q1530",
+      "cap_th": "แบกแดด",
+      "cap_en": "Baghdad",
+      "a2": "IQ",
+      "rank": "NormalRank",
+      "coord": "Point(44.366111111 33.315277777)"
+    },
+    {
+      "cap": "Q1533",
+      "cap_th": "การากัส",
+      "cap_en": "Caracas",
+      "a2": "VE",
+      "rank": "NormalRank",
+      "coord": "Point(-66.914444444 10.506111111)"
+    },
+    {
+      "cap": "Q1555",
+      "cap_th": "กัวเตมาลาซิตี",
+      "cap_en": "Guatemala City",
+      "a2": "GT",
+      "rank": "NormalRank",
+      "coord": "Point(-90.513333333 14.641666666)"
+    },
+    {
+      "cap": "Q1563",
+      "cap_th": "อาบานา",
+      "cap_en": "Havana",
+      "a2": "CU",
+      "rank": "NormalRank",
+      "coord": "Point(-82.358888888 23.136666666)"
+    },
+    {
+      "cap": "Q158119",
+      "cap_th": "รอมัลลอฮ์",
+      "cap_en": "Ramallah",
+      "a2": "PS",
+      "rank": "NormalRank",
+      "coord": "Point(35.201666666 31.896944444)"
+    },
+    {
+      "cap": "Q167024",
+      "cap_th": "บัส-แตร์",
+      "cap_en": "Basse-Terre",
+      "a2": "GP",
+      "rank": "NormalRank",
+      "coord": "Point(-61.732777777 15.996944444)"
+    },
+    {
+      "cap": "Q167551",
+      "cap_th": "กีเตกา",
+      "cap_en": "Gitega",
+      "a2": "BI",
+      "rank": "PreferredRank",
+      "coord": "Point(29.925 -3.428333333)"
+    },
+    {
+      "cap": "Q170482",
+      "cap_th": "อาวารัว",
+      "cap_en": "Avarua",
+      "a2": "CK",
+      "rank": "NormalRank",
+      "coord": "Point(-159.771 -21.207)"
+    },
+    {
+      "cap": "Q172996",
+      "cap_th": "จอร์จทาวน์",
+      "cap_en": "George Town",
+      "a2": "KY",
+      "rank": "NormalRank",
+      "coord": "Point(-81.381666666 19.296388888)"
+    },
+    {
+      "cap": "Q1741",
+      "cap_th": "เวียนนา",
+      "cap_en": "Vienna",
+      "a2": "AT",
+      "rank": "NormalRank",
+      "coord": "Point(16.3725 48.208333333)"
+    },
+    {
+      "cap": "Q174262",
+      "cap_th": "เซนต์ปีเตอร์พอร์ต",
+      "cap_en": "Saint Peter Port",
+      "a2": "GG",
+      "rank": "NormalRank",
+      "coord": "Point(-2.55194 49.46)"
+    },
+    {
+      "cap": "Q1748",
+      "cap_th": "โคเปนเฮเกน",
+      "cap_en": "Copenhagen",
+      "a2": "DK",
+      "rank": "NormalRank",
+      "coord": "Point(12.568888888 55.676111111)"
+    },
+    {
+      "cap": "Q1754",
+      "cap_th": "สต็อกโฮล์ม",
+      "cap_en": "Stockholm",
+      "a2": "SE",
+      "rank": "NormalRank",
+      "coord": "Point(18.068611111 59.329444444)"
+    },
+    {
+      "cap": "Q1757",
+      "cap_th": "เฮลซิงกิ",
+      "cap_en": "Helsinki",
+      "a2": "FI",
+      "rank": "PreferredRank",
+      "coord": "Point(24.9375 60.170833333)"
+    },
+    {
+      "cap": "Q1761",
+      "cap_th": "ดับลิน",
+      "cap_en": "Dublin",
+      "a2": "IE",
+      "rank": "NormalRank",
+      "coord": "Point(-6.260277777 53.349722222)"
+    },
+    {
+      "cap": "Q1764",
+      "cap_th": "เรคยาวิก",
+      "cap_en": "Reykjavík",
+      "a2": "IS",
+      "rank": "NormalRank",
+      "coord": "Point(-21.935 64.1475)"
+    },
+    {
+      "cap": "Q1770",
+      "cap_th": "ทาลลินน์",
+      "cap_en": "Tallinn",
+      "a2": "EE",
+      "rank": "NormalRank",
+      "coord": "Point(24.745 59.437222222)"
+    },
+    {
+      "cap": "Q1773",
+      "cap_th": "รีกา",
+      "cap_en": "Riga",
+      "a2": "LV",
+      "rank": "NormalRank",
+      "coord": "Point(24.106944444 56.9475)"
+    },
+    {
+      "cap": "Q1780",
+      "cap_th": "บราติสลาวา",
+      "cap_en": "Bratislava",
+      "a2": "SK",
+      "rank": "NormalRank",
+      "coord": "Point(17.1093063 48.1516988)"
+    },
+    {
+      "cap": "Q1781",
+      "cap_th": "บูดาเปสต์",
+      "cap_en": "Budapest",
+      "a2": "HU",
+      "rank": "NormalRank",
+      "coord": "Point(19.040833333 47.498333333)"
+    },
+    {
+      "cap": "Q179431",
+      "cap_th": "โรดทาวน์",
+      "cap_en": "Road Town",
+      "a2": "VG",
+      "rank": "NormalRank",
+      "coord": "Point(-64.616666666 18.433333333)"
+    },
+    {
+      "cap": "Q182378",
+      "cap_th": "ปูตราจายา",
+      "cap_en": "Putrajaya",
+      "a2": "MY",
+      "rank": "NormalRank",
+      "coord": "Point(101.69 2.93)"
+    },
+    {
+      "cap": "Q1842",
+      "cap_th": "ลักเซมเบิร์ก",
+      "cap_en": "Luxembourg",
+      "a2": "LU",
+      "rank": "NormalRank",
+      "coord": "Point(6.13 49.611388888)"
+    },
+    {
+      "cap": "Q1844",
+      "cap_th": "วาดุซ",
+      "cap_en": "Vaduz",
+      "a2": "LI",
+      "rank": "NormalRank",
+      "coord": "Point(9.522222222 47.140555555)"
+    },
+    {
+      "cap": "Q1848",
+      "cap_th": "ซานมารีโน",
+      "cap_en": "San Marino",
+      "a2": "SM",
+      "rank": "NormalRank",
+      "coord": "Point(12.44845 43.932011111)"
+    },
+    {
+      "cap": "Q184851",
+      "cap_th": "ดีเอโกการ์ซีอา",
+      "a2": "IO",
+      "rank": "NormalRank",
+      "coord": "Point(72.411111111 -7.313333333)"
+    },
+    {
+      "cap": "Q1850",
+      "cap_th": "พนมเปญ",
+      "cap_en": "Phnom Penh",
+      "a2": "KH",
+      "rank": "NormalRank",
+      "coord": "Point(104.921027777 11.569583333)"
+    },
+    {
+      "cap": "Q185672",
+      "cap_th": "กริตวีเคน",
+      "cap_en": "Grytviken",
+      "a2": "GS",
+      "rank": "NormalRank",
+      "coord": "Point(-36.508028 -54.281472)"
+    },
+    {
+      "cap": "Q185678",
+      "cap_th": "แซ็ง-ปีแยร์",
+      "cap_en": "Saint-Pierre",
+      "a2": "PM",
+      "rank": "NormalRank",
+      "coord": "Point(-56.177777777 46.777777777)"
+    },
+    {
+      "cap": "Q18569",
+      "cap_th": "ดักลาส",
+      "cap_en": "Douglas",
+      "a2": "IM",
+      "rank": "NormalRank",
+      "coord": "Point(-4.4775 54.15)"
+    },
+    {
+      "cap": "Q1858",
+      "cap_th": "ฮานอย",
+      "cap_en": "Hanoi",
+      "a2": "VN",
+      "rank": "NormalRank",
+      "coord": "Point(105.84117 21.0245)"
+    },
+    {
+      "cap": "Q1861",
+      "cap_th": "กรุงเทพมหานคร",
+      "cap_en": "Bangkok",
+      "a2": "TH",
+      "rank": "NormalRank",
+      "coord": "Point(100.516666666 13.75)"
+    },
+    {
+      "cap": "Q1863",
+      "cap_th": "อันดอร์ราลาเวยา",
+      "cap_en": "Andorra la Vella",
+      "a2": "AD",
+      "rank": "NormalRank",
+      "coord": "Point(1.522222222 42.507222222)"
+    },
+    {
+      "cap": "Q1865",
+      "cap_th": "กัวลาลัมเปอร์",
+      "cap_en": "Kuala Lumpur",
+      "a2": "MY",
+      "rank": "PreferredRank",
+      "coord": "Point(101.695277777 3.147777777)"
+    },
+    {
+      "cap": "Q1867",
+      "cap_th": "ไทเป",
+      "cap_en": "Taipei",
+      "a2": "TW",
+      "rank": "PreferredRank",
+      "coord": "Point(121.5625 25.0375)"
+    },
+    {
+      "cap": "Q18808",
+      "cap_th": "เปียงยาง",
+      "cap_en": "Pyongyang",
+      "a2": "KP",
+      "rank": "NormalRank",
+      "coord": "Point(125.7475 39.016666666)"
+    },
+    {
+      "cap": "Q1899",
+      "cap_th": "เคียฟ",
+      "cap_en": "Kyiv",
+      "a2": "UA",
+      "rank": "NormalRank",
+      "coord": "Point(30.523611111 50.45)"
+    },
+    {
+      "cap": "Q1930",
+      "cap_th": "ออตตาวา",
+      "cap_en": "Ottawa",
+      "a2": "CA",
+      "rank": "NormalRank",
+      "coord": "Point(-75.695 45.424722222)"
+    },
+    {
+      "cap": "Q1947",
+      "cap_th": "จูบา",
+      "cap_en": "Juba",
+      "a2": "SS",
+      "rank": "NormalRank",
+      "coord": "Point(31.5825 4.853888888)"
+    },
+    {
+      "cap": "Q1953",
+      "cap_th": "เยเรวาน",
+      "cap_en": "Yerevan",
+      "a2": "AM",
+      "rank": "NormalRank",
+      "coord": "Point(44.514444444 40.181388888)"
+    },
+    {
+      "cap": "Q1963",
+      "cap_th": "คาร์ทูม",
+      "cap_en": "Khartoum",
+      "a2": "SD",
+      "rank": "NormalRank",
+      "coord": "Point(32.52654 15.60308)"
+    },
+    {
+      "cap": "Q19660",
+      "cap_th": "บูคาเรสต์",
+      "cap_en": "Bucharest",
+      "a2": "RO",
+      "rank": "NormalRank",
+      "coord": "Point(26.097777777 44.413361111)"
+    },
+    {
+      "cap": "Q19689",
+      "cap_th": "ติรานา",
+      "cap_en": "Tirana",
+      "a2": "AL",
+      "rank": "NormalRank",
+      "coord": "Point(19.818055555 41.328333333)"
+    },
+    {
+      "cap": "Q200605",
+      "cap_th": "มารีโก",
+      "cap_en": "Marigot",
+      "a2": "MF",
+      "rank": "NormalRank",
+      "coord": "Point(-63.084722222 18.066666666)"
+    },
+    {
+      "cap": "Q21197",
+      "cap_th": "คีชีเนา",
+      "cap_en": "Chișinău",
+      "a2": "MD",
+      "rank": "NormalRank",
+      "coord": "Point(28.835277777 47.022777777)"
+    },
+    {
+      "cap": "Q212938",
+      "cap_th": "เยรูซาเลมตะวันออก",
+      "cap_en": "East Jerusalem",
+      "a2": "PS",
+      "rank": "NormalRank",
+      "coord": "Point(35.23388 31.78336)"
+    },
+    {
+      "cap": "Q216",
+      "cap_th": "วิลนีอัส",
+      "cap_en": "Vilnius",
+      "a2": "LT",
+      "rank": "PreferredRank",
+      "coord": "Point(25.28 54.687222222)"
+    },
+    {
+      "cap": "Q220",
+      "cap_th": "โรม",
+      "cap_en": "Rome",
+      "a2": "IT",
+      "rank": "PreferredRank",
+      "coord": "Point(12.482777777 41.893055555)"
+    },
+    {
+      "cap": "Q226",
+      "cap_th": "นุก",
+      "cap_en": "Nuuk",
+      "a2": "GL",
+      "rank": "NormalRank",
+      "coord": "Point(-51.733333333 64.175)"
+    },
+    {
+      "cap": "Q2280",
+      "cap_th": "มินสค์",
+      "cap_en": "Minsk",
+      "a2": "BY",
+      "rank": "NormalRank",
+      "coord": "Point(27.561837 53.902246)"
+    },
+    {
+      "cap": "Q23430",
+      "cap_th": "อูลานบาตาร์",
+      "cap_en": "Ulaanbaatar",
+      "a2": "MN",
+      "rank": "NormalRank",
+      "coord": "Point(106.905515 47.921357)"
+    },
+    {
+      "cap": "Q23438",
+      "cap_th": "อาชกาบัต",
+      "cap_en": "Ashgabat",
+      "a2": "TM",
+      "rank": "NormalRank",
+      "coord": "Point(58.383333333 37.95)"
+    },
+    {
+      "cap": "Q235",
+      "cap_th": "ประเทศโมนาโก",
+      "cap_en": "Monaco",
+      "a2": "MC",
+      "rank": "NormalRank",
+      "coord": "Point(7.42 43.731111111)"
+    },
+    {
+      "cap": "Q23564",
+      "cap_th": "พอดกอรีตซา",
+      "cap_en": "Podgorica",
+      "a2": "ME",
+      "rank": "NormalRank",
+      "coord": "Point(19.262777777 42.441388888)"
+    },
+    {
+      "cap": "Q23661",
+      "cap_th": "เวลลิงตัน",
+      "cap_en": "Wellington",
+      "a2": "NZ",
+      "rank": "PreferredRank",
+      "coord": "Point(174.777222222 -41.288888888)"
+    },
+    {
+      "cap": "Q237",
+      "cap_th": "นครรัฐวาติกัน",
+      "cap_en": "Vatican City",
+      "a2": "VA",
+      "rank": "NormalRank",
+      "coord": "Point(12.453 41.904)"
+    },
+    {
+      "cap": "Q23800",
+      "cap_th": "วัลเลตตา",
+      "cap_en": "Valletta",
+      "a2": "MT",
+      "rank": "NormalRank",
+      "coord": "Point(14.5125 35.897777777)"
+    },
+    {
+      "cap": "Q239",
+      "cap_th": "นครบรัสเซลส์",
+      "cap_en": "Brussels",
+      "a2": "BE",
+      "rank": "NormalRank",
+      "coord": "Point(4.351666666 50.846666666)"
+    },
+    {
+      "cap": "Q2449",
+      "cap_th": "โมกาดิชู",
+      "cap_en": "Mogadishu",
+      "a2": "SO",
+      "rank": "NormalRank",
+      "coord": "Point(45.341944444 2.039166666)"
+    },
+    {
+      "cap": "Q2467",
+      "cap_th": "แนสซอ",
+      "cap_en": "Nassau",
+      "a2": "BS",
+      "rank": "NormalRank",
+      "coord": "Point(-77.338611111 25.078055555)"
+    },
+    {
+      "cap": "Q2471",
+      "cap_th": "ซานา",
+      "cap_en": "Sanaa",
+      "a2": "YE",
+      "rank": "NormalRank",
+      "coord": "Point(44.2 15.35)"
+    },
+    {
+      "cap": "Q25270",
+      "cap_th": "พริสตีนา",
+      "cap_en": "Pristina",
+      "a2": "XK",
+      "rank": "NormalRank",
+      "coord": "Point(21.166666666 42.666666666)"
+    },
+    {
+      "cap": "Q269",
+      "cap_th": "ทาชเคนต์",
+      "cap_en": "Tashkent",
+      "a2": "UZ",
+      "rank": "NormalRank",
+      "coord": "Point(69.279722222 41.311111111)"
+    },
+    {
+      "cap": "Q270",
+      "cap_th": "วอร์ซอ",
+      "cap_en": "Warsaw",
+      "a2": "PL",
+      "rank": "PreferredRank",
+      "coord": "Point(21.011111111 52.23)"
+    },
+    {
+      "cap": "Q2807",
+      "cap_th": "มาดริด",
+      "cap_en": "Madrid",
+      "a2": "ES",
+      "rank": "PreferredRank",
+      "coord": "Point(-3.703333333 40.416944444)"
+    },
+    {
+      "cap": "Q2841",
+      "cap_th": "โบโกตา",
+      "cap_en": "Bogotá",
+      "a2": "CO",
+      "rank": "NormalRank",
+      "coord": "Point(-74.08175 4.60971)"
+    },
+    {
+      "cap": "Q2844",
+      "cap_th": "บราซิเลีย",
+      "cap_en": "Brasília",
+      "a2": "BR",
+      "rank": "PreferredRank",
+      "coord": "Point(-47.882777777 -15.793888888)"
+    },
+    {
+      "cap": "Q2868",
+      "cap_th": "ลิมา",
+      "cap_en": "Lima",
+      "a2": "PE",
+      "rank": "NormalRank",
+      "coord": "Point(-77.0375 -12.06)"
+    },
+    {
+      "cap": "Q2887",
+      "cap_th": "ซันติอาโก",
+      "cap_en": "Santiago",
+      "a2": "CL",
+      "rank": "NormalRank",
+      "coord": "Point(-70.65 -33.4375)"
+    },
+    {
+      "cap": "Q2900",
+      "cap_th": "กีโต",
+      "cap_en": "Quito",
+      "a2": "EC",
+      "rank": "NormalRank",
+      "coord": "Point(-78.5125 -0.22)"
+    },
+    {
+      "cap": "Q2907",
+      "cap_th": "ซูเกร",
+      "cap_en": "Sucre",
+      "a2": "BO",
+      "rank": "NormalRank",
+      "coord": "Point(-65.26 -19.0475)"
+    },
+    {
+      "cap": "Q2933",
+      "cap_th": "อาซุนซิออน",
+      "cap_en": "Asunción",
+      "a2": "PY",
+      "rank": "NormalRank",
+      "coord": "Point(-57.634444444 -25.28)"
+    },
+    {
+      "cap": "Q3001",
+      "cap_th": "ปารามาริโบ",
+      "cap_en": "Paramaribo",
+      "a2": "SR",
+      "rank": "NormalRank",
+      "coord": "Point(-55.166666666 5.866666666)"
+    },
+    {
+      "cap": "Q3037",
+      "cap_th": "กาฐมาณฑุ",
+      "cap_en": "Kathmandu",
+      "a2": "NP",
+      "rank": "NormalRank",
+      "coord": "Point(85.32 27.71)"
+    },
+    {
+      "cap": "Q3043",
+      "cap_th": "เบลโมแพน",
+      "cap_en": "Belmopan",
+      "a2": "BZ",
+      "rank": "NormalRank",
+      "coord": "Point(-88.7675 17.25)"
+    },
+    {
+      "cap": "Q3070",
+      "cap_th": "ซานโฮเซ",
+      "cap_en": "San José",
+      "a2": "CR",
+      "rank": "NormalRank",
+      "coord": "Point(-84.079613888 9.932738888)"
+    },
+    {
+      "cap": "Q30958",
+      "cap_th": "ฟิลิปส์บืร์ค",
+      "cap_en": "Philipsburg",
+      "a2": "SX",
+      "rank": "NormalRank",
+      "coord": "Point(-63.043333333 18.024166666)"
+    },
+    {
+      "cap": "Q30963",
+      "cap_th": "คิงส์ตัน",
+      "cap_en": "Kingston",
+      "a2": "NF",
+      "rank": "NormalRank",
+      "coord": "Point(167.966666666 -29.05)"
+    },
+    {
+      "cap": "Q30966",
+      "cap_th": "อาโลฟี",
+      "cap_en": "Alofi",
+      "a2": "NU",
+      "rank": "NormalRank",
+      "coord": "Point(-169.921 -19.056)"
+    },
+    {
+      "cap": "Q30970",
+      "cap_th": "เจมส์ทาวน์",
+      "cap_en": "Jamestown",
+      "a2": "SH",
+      "rank": "NormalRank",
+      "coord": "Point(-5.717916666 -15.925138888)"
+    },
+    {
+      "cap": "Q30980",
+      "cap_th": "ฟลายอิงฟิชโคฟ",
+      "cap_en": "Flying Fish Cove",
+      "a2": "CX",
+      "rank": "NormalRank",
+      "coord": "Point(105.678055555 -10.421666666)"
+    },
+    {
+      "cap": "Q30985",
+      "cap_th": "แฮมิลตัน",
+      "cap_en": "Hamilton",
+      "a2": "BM",
+      "rank": "NormalRank",
+      "coord": "Point(-64.783055555 32.295)"
+    },
+    {
+      "cap": "Q30988",
+      "cap_th": "ฮากัตญา",
+      "cap_en": "Hagåtña",
+      "a2": "GU",
+      "rank": "NormalRank",
+      "coord": "Point(144.75 13.483333333)"
+    },
+    {
+      "cap": "Q30990",
+      "cap_th": "พลิมัท",
+      "cap_en": "Plymouth",
+      "a2": "MS",
+      "rank": "NormalRank",
+      "coord": "Point(-62.215838888 16.706416666)"
+    },
+    {
+      "cap": "Q30994",
+      "cap_th": "เดอะแวลลีย์",
+      "cap_en": "The Valley",
+      "a2": "AI",
+      "rank": "NormalRank",
+      "coord": "Point(-63.051666666 18.220833333)"
+    },
+    {
+      "cap": "Q31002",
+      "cap_th": "มาตา-อูตู",
+      "cap_en": "Mata-Utu",
+      "a2": "WF",
+      "rank": "NormalRank",
+      "coord": "Point(-176.1737 -13.2827)"
+    },
+    {
+      "cap": "Q31006",
+      "cap_th": "เบรดส์",
+      "cap_en": "Brades",
+      "a2": "MS",
+      "rank": "NormalRank",
+      "coord": "Point(-62.210555555 16.792777777)"
+    },
+    {
+      "cap": "Q31026",
+      "cap_th": "ยาเรน",
+      "cap_en": "Yaren District",
+      "a2": "NR",
+      "rank": "NormalRank",
+      "coord": "Point(166.920867 -0.5477)"
+    },
+    {
+      "cap": "Q3110",
+      "cap_th": "ซานซัลวาดอร์",
+      "cap_en": "San Salvador",
+      "a2": "SV",
+      "rank": "NormalRank",
+      "coord": "Point(-89.191155555 13.697597222)"
+    },
+    {
+      "cap": "Q3114",
+      "cap_th": "แคนเบอร์รา",
+      "cap_en": "Canberra",
+      "a2": "AU",
+      "rank": "PreferredRank",
+      "coord": "Point(149.126944444 -35.293055555)"
+    },
+    {
+      "cap": "Q3238",
+      "cap_th": "เตกูซิกัลปา",
+      "cap_en": "Tegucigalpa",
+      "a2": "HN",
+      "rank": "NormalRank",
+      "coord": "Point(-87.204705555 14.105783333)"
+    },
+    {
+      "cap": "Q3306",
+      "cap_th": "ปานามาซิตี",
+      "cap_en": "Panama City",
+      "a2": "PA",
+      "rank": "NormalRank",
+      "coord": "Point(-79.534722222 8.971111111)"
+    },
+    {
+      "cap": "Q334",
+      "cap_th": "ประเทศสิงคโปร์",
+      "cap_en": "Singapore",
+      "a2": "SG",
+      "rank": "NormalRank",
+      "coord": "Point(103.8 1.3)"
+    },
+    {
+      "cap": "Q34112",
+      "cap_th": "กุสตาวียา",
+      "cap_en": "Gustavia",
+      "a2": "BL",
+      "rank": "NormalRank",
+      "coord": "Point(-62.849166666 17.898611111)"
+    },
+    {
+      "cap": "Q34126",
+      "cap_th": "ฟูนาฟูตี",
+      "cap_en": "Funafuti",
+      "a2": "TV",
+      "rank": "NormalRank",
+      "coord": "Point(179.117361111 -8.504777777)"
+    },
+    {
+      "cap": "Q34205",
+      "cap_th": "โคเบิร์นทาวน์",
+      "cap_en": "Cockburn Town",
+      "a2": "TC",
+      "rank": "NormalRank",
+      "coord": "Point(-71.141388888 21.460277777)"
+    },
+    {
+      "cap": "Q34261",
+      "cap_th": "ปอร์โตแปรงซ์",
+      "cap_en": "Port-au-Prince",
+      "a2": "HT",
+      "rank": "NormalRank",
+      "coord": "Point(-72.340277777 18.546944444)"
+    },
+    {
+      "cap": "Q34692",
+      "cap_th": "คิงส์ตัน",
+      "cap_en": "Kingston",
+      "a2": "JM",
+      "rank": "NormalRank",
+      "coord": "Point(-76.793055555 17.971388888)"
+    },
+    {
+      "cap": "Q34820",
+      "cap_th": "ซานโตโดมิงโก",
+      "cap_en": "Santo Domingo",
+      "a2": "DO",
+      "rank": "NormalRank",
+      "coord": "Point(-69.936111111 18.4625)"
+    },
+    {
+      "cap": "Q35178",
+      "cap_th": "คูเวตซิตี",
+      "cap_en": "Kuwait City",
+      "a2": "KW",
+      "rank": "NormalRank",
+      "coord": "Point(47.98 29.375)"
+    },
+    {
+      "cap": "Q35381",
+      "cap_th": "โคลัมโบ",
+      "cap_en": "Colombo",
+      "a2": "LK",
+      "rank": "NormalRank",
+      "coord": "Point(79.860555555 6.926666666)"
+    },
+    {
+      "cap": "Q3551",
+      "cap_th": "ราบัต",
+      "cap_en": "Rabat",
+      "a2": "MA",
+      "rank": "NormalRank",
+      "coord": "Point(-6.841388888 34.021111111)"
+    },
+    {
+      "cap": "Q3561",
+      "cap_th": "แอลเจียร์",
+      "cap_en": "Algiers",
+      "a2": "DZ",
+      "rank": "NormalRank",
+      "coord": "Point(3.058611111 36.776388888)"
+    },
+    {
+      "cap": "Q3572",
+      "cap_th": "ตูนิส",
+      "cap_en": "Tunis",
+      "a2": "TN",
+      "rank": "NormalRank",
+      "coord": "Point(10.18 36.800833333)"
+    },
+    {
+      "cap": "Q3579",
+      "cap_th": "ตริโปลี",
+      "cap_en": "Tripoli",
+      "a2": "LY",
+      "rank": "NormalRank",
+      "coord": "Point(13.1875 32.8875)"
+    },
+    {
+      "cap": "Q3604",
+      "cap_th": "จิบูตี",
+      "cap_en": "Djibouti",
+      "a2": "DJ",
+      "rank": "NormalRank",
+      "coord": "Point(43.148055555 11.595)"
+    },
+    {
+      "cap": "Q3616",
+      "cap_th": "เตหะราน",
+      "cap_en": "Tehran",
+      "a2": "IR",
+      "rank": "NormalRank",
+      "coord": "Point(51.389722222 35.688888888)"
+    },
+    {
+      "cap": "Q36168",
+      "cap_th": "บริดจ์ทาวน์",
+      "cap_en": "Bridgetown",
+      "a2": "BB",
+      "rank": "NormalRank",
+      "coord": "Point(-59.616666666 13.0975)"
+    },
+    {
+      "cap": "Q3624",
+      "cap_th": "อาดดิสอาบาบา",
+      "cap_en": "Addis Ababa",
+      "a2": "ET",
+      "rank": "NormalRank",
+      "coord": "Point(38.7525 9.035833333)"
+    },
+    {
+      "cap": "Q36260",
+      "cap_th": "อาปีอา",
+      "cap_en": "Apia",
+      "a2": "WS",
+      "rank": "NormalRank",
+      "coord": "Point(-171.833333333 -13.833333333)"
+    },
+    {
+      "cap": "Q36262",
+      "cap_th": "เซนต์จอนส์",
+      "cap_en": "St. John's",
+      "a2": "AG",
+      "rank": "NormalRank",
+      "coord": "Point(-61.844722222 17.121111111)"
+    },
+    {
+      "cap": "Q36281",
+      "cap_th": "โรโซ",
+      "cap_en": "Roseau",
+      "a2": "DM",
+      "rank": "NormalRank",
+      "coord": "Point(-61.383333333 15.3)"
+    },
+    {
+      "cap": "Q3630",
+      "cap_th": "จาการ์ตา",
+      "cap_en": "Jakarta",
+      "a2": "ID",
+      "rank": "PreferredRank",
+      "coord": "Point(106.826944444 -6.175277777)"
+    },
+    {
+      "cap": "Q3640",
+      "cap_th": "อังการา",
+      "cap_en": "Ankara",
+      "a2": "TR",
+      "rank": "NormalRank",
+      "coord": "Point(32.83869 39.93576)"
+    },
+    {
+      "cap": "Q3642",
+      "cap_th": "แอสมารา",
+      "cap_en": "Asmara",
+      "a2": "ER",
+      "rank": "NormalRank",
+      "coord": "Point(38.916666666 15.333333333)"
+    },
+    {
+      "cap": "Q36526",
+      "cap_th": "พอร์ตมอร์สบี",
+      "cap_en": "Port Moresby",
+      "a2": "PG",
+      "rank": "NormalRank",
+      "coord": "Point(147.149444444 -9.478888888)"
+    },
+    {
+      "cap": "Q3659",
+      "cap_th": "อึนจาเมนา",
+      "cap_en": "N'Djamena",
+      "a2": "TD",
+      "rank": "NormalRank",
+      "coord": "Point(15.05 12.11)"
+    },
+    {
+      "cap": "Q3674",
+      "cap_th": "นีอาเม",
+      "cap_en": "Niamey",
+      "a2": "NE",
+      "rank": "NormalRank",
+      "coord": "Point(2.1175 13.515)"
+    },
+    {
+      "cap": "Q3688",
+      "cap_th": "นูอากช็อต",
+      "cap_en": "Nouakchott",
+      "a2": "MR",
+      "rank": "NormalRank",
+      "coord": "Point(-15.9785 18.08581)"
+    },
+    {
+      "cap": "Q3692",
+      "cap_th": "รียาด",
+      "cap_en": "Riyadh",
+      "a2": "SA",
+      "rank": "PreferredRank",
+      "coord": "Point(46.715 24.638333333)"
+    },
+    {
+      "cap": "Q3703",
+      "cap_th": "บามาโก",
+      "cap_en": "Bamako",
+      "a2": "ML",
+      "rank": "NormalRank",
+      "coord": "Point(-7.992222222 12.645833333)"
+    },
+    {
+      "cap": "Q3711",
+      "cap_th": "เบลเกรด",
+      "cap_en": "Belgrade",
+      "a2": "RS",
+      "rank": "NormalRank",
+      "coord": "Point(20.456944444 44.817777777)"
+    },
+    {
+      "cap": "Q3718",
+      "cap_th": "ดาการ์",
+      "cap_en": "Dakar",
+      "a2": "SN",
+      "rank": "NormalRank",
+      "coord": "Point(-17.432 14.672555555)"
+    },
+    {
+      "cap": "Q3726",
+      "cap_th": "บันจูล",
+      "cap_en": "Banjul",
+      "a2": "GM",
+      "rank": "NormalRank",
+      "coord": "Point(-16.5775 13.453055555)"
+    },
+    {
+      "cap": "Q3733",
+      "cap_th": "โคนาครี",
+      "cap_en": "Conakry",
+      "a2": "GN",
+      "rank": "NormalRank",
+      "coord": "Point(-13.712222222 9.509166666)"
+    },
+    {
+      "cap": "Q3739",
+      "cap_th": "บิสเซา",
+      "cap_en": "Bissau",
+      "a2": "GW",
+      "rank": "NormalRank",
+      "coord": "Point(-15.583333333 11.86)"
+    },
+    {
+      "cap": "Q37400",
+      "cap_th": "เนปยีดอ",
+      "cap_en": "Naypyidaw",
+      "a2": "MM",
+      "rank": "PreferredRank",
+      "coord": "Point(96.115 19.7475)"
+    },
+    {
+      "cap": "Q3748",
+      "cap_th": "มอนโรเวีย",
+      "cap_en": "Monrovia",
+      "a2": "LR",
+      "rank": "NormalRank",
+      "coord": "Point(-10.804722222 6.310555555)"
+    },
+    {
+      "cap": "Q3751",
+      "cap_th": "ไปรยา",
+      "cap_en": "Praia",
+      "a2": "CV",
+      "rank": "NormalRank",
+      "coord": "Point(-23.509155555 14.917719444)"
+    },
+    {
+      "cap": "Q3761",
+      "cap_th": "อักกรา",
+      "cap_en": "Accra",
+      "a2": "GH",
+      "rank": "NormalRank",
+      "coord": "Point(-0.1969 5.55602)"
+    },
+    {
+      "cap": "Q3766",
+      "cap_th": "ดามัสกัส",
+      "cap_en": "Damascus",
+      "a2": "SY",
+      "rank": "NormalRank",
+      "coord": "Point(36.291944444 33.513055555)"
+    },
+    {
+      "cap": "Q3766",
+      "cap_th": "ดามัสกัส",
+      "cap_en": "Damascus",
+      "a2": "SY",
+      "rank": "NormalRank",
+      "coord": "Point(36.292 33.513)"
+    },
+    {
+      "cap": "Q3768",
+      "cap_th": "ยามูซูโกร",
+      "cap_en": "Yamoussoukro",
+      "a2": "CI",
+      "rank": "PreferredRank",
+      "coord": "Point(-5.274166666 6.816111111)"
+    },
+    {
+      "cap": "Q37701",
+      "cap_th": "บลูมฟอนเทน",
+      "cap_en": "Bloemfontein",
+      "a2": "ZA",
+      "rank": "NormalRank",
+      "coord": "Point(26.216666666 -29.1)"
+    },
+    {
+      "cap": "Q3777",
+      "cap_th": "วากาดูกู",
+      "cap_en": "Ouagadougou",
+      "a2": "BF",
+      "rank": "NormalRank",
+      "coord": "Point(-1.5275 12.368611111)"
+    },
+    {
+      "cap": "Q3780",
+      "cap_th": "ฟรีทาวน์",
+      "cap_en": "Freetown",
+      "a2": "SL",
+      "rank": "NormalRank",
+      "coord": "Point(-13.235555555 8.487222222)"
+    },
+    {
+      "cap": "Q37806",
+      "cap_th": "พอร์ตวิลา",
+      "cap_en": "Port Vila",
+      "a2": "VU",
+      "rank": "NormalRank",
+      "coord": "Point(168.316667 -17.73333)"
+    },
+    {
+      "cap": "Q3787",
+      "cap_th": "อาบูจา",
+      "cap_en": "Abuja",
+      "a2": "NG",
+      "rank": "PreferredRank",
+      "coord": "Point(7.491388888 9.055555555)"
+    },
+    {
+      "cap": "Q3792",
+      "cap_th": "โลเม",
+      "cap_en": "Lomé",
+      "a2": "TG",
+      "rank": "NormalRank",
+      "coord": "Point(1.215833333 6.13)"
+    },
+    {
+      "cap": "Q3799",
+      "cap_th": "ปอร์โต-โนโว",
+      "cap_en": "Porto-Novo",
+      "a2": "BJ",
+      "rank": "PreferredRank",
+      "coord": "Point(2.616666666 6.483333333)"
+    },
+    {
+      "cap": "Q3805",
+      "cap_th": "อัมมาน",
+      "cap_en": "Amman",
+      "a2": "JO",
+      "rank": "NormalRank",
+      "coord": "Point(35.926084 31.930983)"
+    },
+    {
+      "cap": "Q3805",
+      "cap_th": "อัมมาน",
+      "cap_en": "Amman",
+      "a2": "JO",
+      "rank": "NormalRank",
+      "coord": "Point(35.933333333 31.95)"
+    },
+    {
+      "cap": "Q3808",
+      "cap_th": "ยาอุนเด",
+      "cap_en": "Yaoundé",
+      "a2": "CM",
+      "rank": "NormalRank",
+      "coord": "Point(11.518055555 3.857777777)"
+    },
+    {
+      "cap": "Q3820",
+      "cap_th": "เบรุต",
+      "cap_en": "Beirut",
+      "a2": "LB",
+      "rank": "NormalRank",
+      "coord": "Point(35.513055555 33.886944444)"
+    },
+    {
+      "cap": "Q3825",
+      "cap_th": "ลีเบรอวีล",
+      "cap_en": "Libreville",
+      "a2": "GA",
+      "rank": "NormalRank",
+      "coord": "Point(9.440277777 0.407777777)"
+    },
+    {
+      "cap": "Q3826",
+      "cap_th": "มัสกัต",
+      "cap_en": "Muscat",
+      "a2": "OM",
+      "rank": "NormalRank",
+      "coord": "Point(58.592222222 23.613888888)"
+    },
+    {
+      "cap": "Q3832",
+      "cap_th": "บังกี",
+      "cap_en": "Bangui",
+      "a2": "CF",
+      "rank": "NormalRank",
+      "coord": "Point(18.562833333 4.37325)"
+    },
+    {
+      "cap": "Q3838",
+      "cap_th": "กินชาซา",
+      "cap_en": "Kinshasa",
+      "a2": "CD",
+      "rank": "NormalRank",
+      "coord": "Point(15.311944444 -4.321944444)"
+    },
+    {
+      "cap": "Q384",
+      "cap_th": "สกอเปีย",
+      "cap_en": "Skopje",
+      "a2": "MK",
+      "rank": "NormalRank",
+      "coord": "Point(21.431666666 41.996111111)"
+    },
+    {
+      "cap": "Q3844",
+      "cap_th": "บราซาวีล",
+      "cap_en": "Brazzaville",
+      "a2": "CG",
+      "rank": "NormalRank",
+      "coord": "Point(15.271111111 -4.269444444)"
+    },
+    {
+      "cap": "Q3856",
+      "cap_th": "นิโคเซีย",
+      "cap_en": "Nicosia",
+      "a2": "CY",
+      "rank": "NormalRank",
+      "coord": "Point(33.365 35.1725)"
+    },
+    {
+      "cap": "Q3859",
+      "cap_th": "คิกาลี",
+      "cap_en": "Kigali",
+      "a2": "RW",
+      "rank": "NormalRank",
+      "coord": "Point(30.115 -1.9525)"
+    },
+    {
+      "cap": "Q3861",
+      "cap_th": "โดฮา",
+      "cap_en": "Doha",
+      "a2": "QA",
+      "rank": "NormalRank",
+      "coord": "Point(51.529444444 25.286111111)"
+    },
+    {
+      "cap": "Q3866",
+      "cap_th": "โดโดมา",
+      "cap_en": "Dodoma",
+      "a2": "TZ",
+      "rank": "PreferredRank",
+      "coord": "Point(35.746 -6.1835)"
+    },
+    {
+      "cap": "Q3870",
+      "cap_th": "ไนโรบี",
+      "cap_en": "Nairobi",
+      "a2": "KE",
+      "rank": "NormalRank",
+      "coord": "Point(36.817222222 -1.286388888)"
+    },
+    {
+      "cap": "Q3876",
+      "cap_th": "ลิลองเว",
+      "cap_en": "Lilongwe",
+      "a2": "MW",
+      "rank": "PreferredRank",
+      "coord": "Point(33.768055555 -13.986388888)"
+    },
+    {
+      "cap": "Q38807",
+      "cap_th": "ซูวา",
+      "cap_en": "Suva",
+      "a2": "FJ",
+      "rank": "NormalRank",
+      "coord": "Point(178.44 -18.126666666)"
+    },
+    {
+      "cap": "Q3881",
+      "cap_th": "ลูซากา",
+      "cap_en": "Lusaka",
+      "a2": "ZM",
+      "rank": "NormalRank",
+      "coord": "Point(28.283333333 -15.416666666)"
+    },
+    {
+      "cap": "Q3882",
+      "cap_th": "มานามา",
+      "cap_en": "Manama",
+      "a2": "BH",
+      "rank": "NormalRank",
+      "coord": "Point(50.583333333 26.216666666)"
+    },
+    {
+      "cap": "Q38834",
+      "cap_th": "นูกูอาโลฟา",
+      "cap_en": "Nukuʻalofa",
+      "a2": "TO",
+      "rank": "NormalRank",
+      "coord": "Point(-175.201808 -21.1343401)"
+    },
+    {
+      "cap": "Q3889",
+      "cap_th": "มาปูตู",
+      "cap_en": "Maputo",
+      "a2": "MZ",
+      "rank": "NormalRank",
+      "coord": "Point(32.573333333 -25.968888888)"
+    },
+    {
+      "cap": "Q3894",
+      "cap_th": "กัมปาลา",
+      "cap_en": "Kampala",
+      "a2": "UG",
+      "rank": "NormalRank",
+      "coord": "Point(32.581111111 0.313611111)"
+    },
+    {
+      "cap": "Q3897",
+      "cap_th": "ลูอันดา",
+      "cap_en": "Luanda",
+      "a2": "AO",
+      "rank": "NormalRank",
+      "coord": "Point(13.23 -8.815)"
+    },
+    {
+      "cap": "Q3901",
+      "cap_th": "โมโรนี",
+      "cap_en": "Moroni",
+      "a2": "KM",
+      "rank": "NormalRank",
+      "coord": "Point(43.253611111 -11.703611111)"
+    },
+    {
+      "cap": "Q3904",
+      "cap_th": "อึมบาบานี",
+      "cap_en": "Mbabane",
+      "a2": "SZ",
+      "rank": "NormalRank",
+      "coord": "Point(31.133333333 -26.316666666)"
+    },
+    {
+      "cap": "Q3909",
+      "cap_th": "มาเซรู",
+      "cap_en": "Maseru",
+      "a2": "LS",
+      "rank": "NormalRank",
+      "coord": "Point(27.48 -29.31)"
+    },
+    {
+      "cap": "Q3915",
+      "cap_th": "อันตานานารีโว",
+      "cap_en": "Antananarivo",
+      "a2": "MG",
+      "rank": "NormalRank",
+      "coord": "Point(47.525 -18.91)"
+    },
+    {
+      "cap": "Q39178",
+      "cap_th": "พอร์ตออฟสเปน",
+      "cap_en": "Port of Spain",
+      "a2": "TT",
+      "rank": "NormalRank",
+      "coord": "Point(-61.516666666 10.666666666)"
+    },
+    {
+      "cap": "Q3919",
+      "cap_th": "กาโบโรเน",
+      "cap_en": "Gaborone",
+      "a2": "BW",
+      "rank": "NormalRank",
+      "coord": "Point(25.908611111 -24.656944444)"
+    },
+    {
+      "cap": "Q3921",
+      "cap_th": "ฮาราเร",
+      "cap_en": "Harare",
+      "a2": "ZW",
+      "rank": "NormalRank",
+      "coord": "Point(31.052222222 -17.829166666)"
+    },
+    {
+      "cap": "Q3926",
+      "cap_th": "พริทอเรีย",
+      "cap_en": "Pretoria",
+      "a2": "ZA",
+      "rank": "NormalRank",
+      "coord": "Point(28.188055555 -25.746388888)"
+    },
+    {
+      "cap": "Q3929",
+      "cap_th": "พอร์ตลูอิส",
+      "cap_en": "Port Louis",
+      "a2": "MU",
+      "rank": "NormalRank",
+      "coord": "Point(57.498888888 -20.161944444)"
+    },
+    {
+      "cap": "Q3932",
+      "cap_th": "เซาตูแม",
+      "cap_en": "São Tomé",
+      "a2": "ST",
+      "rank": "NormalRank",
+      "coord": "Point(6.728333333 0.3375)"
+    },
+    {
+      "cap": "Q3935",
+      "cap_th": "วินด์ฮุก",
+      "cap_en": "Windhoek",
+      "a2": "NA",
+      "rank": "NormalRank",
+      "coord": "Point(17.083611111 -22.57)"
+    },
+    {
+      "cap": "Q393878",
+      "cap_th": "คิงเอดเวิร์ดพ็อยนต์",
+      "cap_en": "King Edward Point",
+      "a2": "GS",
+      "rank": "PreferredRank",
+      "coord": "Point(-36.48714 -54.282264)"
+    },
+    {
+      "cap": "Q393878",
+      "cap_th": "คิงเอดเวิร์ดพ็อยนต์",
+      "cap_en": "King Edward Point",
+      "a2": "GS",
+      "rank": "PreferredRank",
+      "coord": "Point(-36.494181949 -54.283291411)"
+    },
+    {
+      "cap": "Q3940",
+      "cap_th": "วิกทอเรีย",
+      "cap_en": "Victoria",
+      "a2": "SC",
+      "rank": "NormalRank",
+      "coord": "Point(55.454444444 -4.623611111)"
+    },
+    {
+      "cap": "Q40921",
+      "cap_th": "โฮนีอารา",
+      "cap_en": "Honiara",
+      "a2": "SB",
+      "rank": "NormalRank",
+      "coord": "Point(159.95 -9.433333)"
+    },
+    {
+      "cap": "Q41211",
+      "cap_th": "ซานฮวน",
+      "cap_en": "San Juan",
+      "a2": "PR",
+      "rank": "NormalRank",
+      "coord": "Point(-66.116666666 18.465277777)"
+    },
+    {
+      "cap": "Q41295",
+      "cap_th": "บาสแตร์",
+      "cap_en": "Basseterre",
+      "a2": "KN",
+      "rank": "NormalRank",
+      "coord": "Point(-62.734166666 17.298333333)"
+    },
+    {
+      "cap": "Q41474",
+      "cap_th": "คิงส์ทาวน์",
+      "cap_en": "Kingstown",
+      "a2": "VC",
+      "rank": "NormalRank",
+      "coord": "Point(-61.22742 13.15527)"
+    },
+    {
+      "cap": "Q41547",
+      "cap_th": "เซนต์จอร์เจส",
+      "cap_en": "St. George's",
+      "a2": "GD",
+      "rank": "NormalRank",
+      "coord": "Point(-61.753055555 12.0525)"
+    },
+    {
+      "cap": "Q41699",
+      "cap_th": "แคสตรีส์",
+      "cap_en": "Castries",
+      "a2": "LC",
+      "rank": "NormalRank",
+      "coord": "Point(-60.989444444 14.010833333)"
+    },
+    {
+      "cap": "Q41963",
+      "cap_th": "ศรีชยวรรธนปุระโกฏเฏ",
+      "cap_en": "Sri Jayawardenepura Kotte",
+      "a2": "LK",
+      "rank": "NormalRank",
+      "coord": "Point(79.916388888 6.9)"
+    },
+    {
+      "cap": "Q42751",
+      "cap_th": "ปาลีกีร์",
+      "cap_en": "Palikir",
+      "a2": "FM",
+      "rank": "PreferredRank",
+      "coord": "Point(158.185 6.917777777)"
+    },
+    {
+      "cap": "Q43595",
+      "cap_th": "กอตอนู",
+      "cap_en": "Cotonou",
+      "a2": "BJ",
+      "rank": "NormalRank",
+      "coord": "Point(2.416666666 6.366666666)"
+    },
+    {
+      "cap": "Q437",
+      "cap_th": "ลูบลิยานา",
+      "cap_en": "Ljubljana",
+      "a2": "SI",
+      "rank": "NormalRank",
+      "coord": "Point(14.506111111 46.051388888)"
+    },
+    {
+      "cap": "Q44401",
+      "cap_th": "กาแยน",
+      "cap_en": "Cayenne",
+      "a2": "GF",
+      "rank": "NormalRank",
+      "coord": "Point(-52.335 4.938611111)"
+    },
+    {
+      "cap": "Q47045",
+      "cap_th": "แซ็ง-เดอนี",
+      "cap_en": "Saint-Denis",
+      "a2": "RE",
+      "rank": "NormalRank",
+      "coord": "Point(55.448055555 -20.878888888)"
+    },
+    {
+      "cap": "Q472",
+      "cap_th": "โซเฟีย",
+      "cap_en": "Sofia",
+      "a2": "BG",
+      "rank": "NormalRank",
+      "coord": "Point(23.321726 42.697886)"
+    },
+    {
+      "cap": "Q48273",
+      "cap_th": "แอดัมส์ทาวน์",
+      "cap_en": "Adamstown",
+      "a2": "PN",
+      "rank": "NormalRank",
+      "coord": "Point(-130.1 -25.066666666)"
+    },
+    {
+      "cap": "Q48329",
+      "cap_th": "มารีเอฮัมน์",
+      "cap_en": "Mariehamn",
+      "a2": "AX",
+      "rank": "NormalRank",
+      "coord": "Point(19.94444444 60.09861111)"
+    },
+    {
+      "cap": "Q48675",
+      "cap_th": "เวสต์ไอแลนด์",
+      "cap_en": "West Island",
+      "a2": "CC",
+      "rank": "NormalRank",
+      "coord": "Point(96.828333333 -12.186944444)"
+    },
+    {
+      "cap": "Q49755159",
+      "cap_en": "Saipan",
+      "a2": "MP",
+      "rank": "NormalRank",
+      "coord": "Point(145.7545 15.21233)"
+    },
+    {
+      "cap": "Q498153",
+      "cap_th": "เอดินเบิร์กออฟเดอะเซเวนซีส์",
+      "cap_en": "Edinburgh of the Seven Seas",
+      "a2": "TA",
+      "rank": "NormalRank",
+      "coord": "Point(-12.31 -37.067277777)"
+    },
+    {
+      "cap": "Q515229",
+      "cap_th": "เงรุลมุด",
+      "cap_en": "Ngerulmud",
+      "a2": "PW",
+      "rank": "PreferredRank",
+      "coord": "Point(134.624167 7.500556)"
+    },
+    {
+      "cap": "Q51678",
+      "cap_th": "ปาโกปาโก",
+      "cap_en": "Pago Pago",
+      "a2": "AS",
+      "rank": "NormalRank",
+      "coord": "Point(-170.700555555 -14.279444444)"
+    },
+    {
+      "cap": "Q51681",
+      "cap_th": "ชาร์ลอตต์อะมาลี",
+      "cap_en": "Charlotte Amalie",
+      "a2": "VI",
+      "rank": "NormalRank",
+      "coord": "Point(-64.95 18.35)"
+    },
+    {
+      "cap": "Q5465",
+      "cap_th": "เคปทาวน์",
+      "cap_en": "Cape Town",
+      "a2": "ZA",
+      "rank": "NormalRank",
+      "coord": "Point(18.423888888 -33.925277777)"
+    },
+    {
+      "cap": "Q5838",
+      "cap_th": "คาบูล",
+      "cap_en": "Kabul",
+      "a2": "AF",
+      "rank": "NormalRank",
+      "coord": "Point(69.165833333 34.532777777)"
+    },
+    {
+      "cap": "Q585",
+      "cap_th": "ออสโล",
+      "cap_en": "Oslo",
+      "a2": "NO",
+      "rank": "NormalRank",
+      "coord": "Point(10.738888888 59.913333333)"
+    },
+    {
+      "cap": "Q597",
+      "cap_th": "ลิสบอน",
+      "cap_en": "Lisbon",
+      "a2": "PT",
+      "rank": "PreferredRank",
+      "coord": "Point(-9.139016 38.708042)"
+    },
+    {
+      "cap": "Q61",
+      "cap_th": "วอชิงตัน ดี.ซี.",
+      "cap_en": "Washington, D.C.",
+      "a2": "US",
+      "rank": "PreferredRank",
+      "coord": "Point(-77.036666666 38.895)"
+    },
+    {
+      "cap": "Q64",
+      "cap_th": "เบอร์ลิน",
+      "cap_en": "Berlin",
+      "a2": "DE",
+      "rank": "NormalRank",
+      "coord": "Point(13.383333333 52.516666666)"
+    },
+    {
+      "cap": "Q64",
+      "cap_th": "เบอร์ลิน",
+      "cap_en": "Berlin",
+      "a2": "DE",
+      "rank": "PreferredRank",
+      "coord": "Point(13.383333333 52.516666666)"
+    },
+    {
+      "cap": "Q649",
+      "cap_th": "มอสโก",
+      "cap_en": "Moscow",
+      "a2": "RU",
+      "rank": "NormalRank",
+      "coord": "Point(37.6175 55.750555555)"
+    },
+    {
+      "cap": "Q695774",
+      "cap_th": "จอร์จทาวน์",
+      "cap_en": "Georgetown",
+      "a2": "AC",
+      "rank": "NormalRank",
+      "coord": "Point(-14.411666666 -7.928611111)"
+    },
+    {
+      "cap": "Q70",
+      "cap_th": "แบร์น",
+      "cap_en": "Bern",
+      "a2": "CH",
+      "rank": "PreferredRank",
+      "coord": "Point(7.44743 46.94798)"
+    },
+    {
+      "cap": "Q727",
+      "cap_th": "อัมสเตอร์ดัม",
+      "cap_en": "Amsterdam",
+      "a2": "NL",
+      "rank": "NormalRank",
+      "coord": "Point(4.883333333 52.366666666)"
+    },
+    {
+      "cap": "Q81621",
+      "cap_th": "ฟอร์-เดอ-ฟร็องส์",
+      "cap_en": "Fort-de-France",
+      "a2": "MQ",
+      "rank": "NormalRank",
+      "coord": "Point(-61.066666666 14.6)"
+    },
+    {
+      "cap": "Q839559",
+      "cap_th": "ปอโรฟร็องแซ",
+      "cap_en": "Port-aux-Français",
+      "a2": "TF",
+      "rank": "NormalRank",
+      "coord": "Point(70.216666666 -49.35)"
+    },
+    {
+      "cap": "Q84",
+      "cap_th": "ลอนดอน",
+      "cap_en": "London",
+      "a2": "GB",
+      "rank": "NormalRank",
+      "coord": "Point(-0.1275 51.507222222)"
+    },
+    {
+      "cap": "Q85",
+      "cap_th": "ไคโร",
+      "cap_en": "Cairo",
+      "a2": "EG",
+      "rank": "PreferredRank",
+      "coord": "Point(31.235833333 30.044444444)"
+    },
+    {
+      "cap": "Q8684",
+      "cap_th": "โซล",
+      "cap_en": "Seoul",
+      "a2": "KR",
+      "rank": "NormalRank",
+      "coord": "Point(126.99 37.56)"
+    },
+    {
+      "cap": "Q90",
+      "cap_th": "ปารีส",
+      "cap_en": "Paris",
+      "a2": "FR",
+      "rank": "PreferredRank",
+      "coord": "Point(2.352222222 48.856666666)"
+    },
+    {
+      "cap": "Q9248",
+      "cap_th": "บากู",
+      "cap_en": "Baku",
+      "a2": "AZ",
+      "rank": "NormalRank",
+      "coord": "Point(49.835183333 40.366655555)"
+    },
+    {
+      "cap": "Q9270",
+      "cap_th": "ทิมพู",
+      "cap_en": "Thimphu",
+      "a2": "BT",
+      "rank": "NormalRank",
+      "coord": "Point(89.63367 27.47135)"
+    },
+    {
+      "cap": "Q9279",
+      "cap_th": "บันดาร์เซอรีเบอกาวัน",
+      "cap_en": "Bandar Seri Begawan",
+      "a2": "BN",
+      "rank": "NormalRank",
+      "coord": "Point(114.916666666 4.916666666)"
+    },
+    {
+      "cap": "Q9310",
+      "cap_th": "ดิลี",
+      "cap_en": "Dili",
+      "a2": "TL",
+      "rank": "NormalRank",
+      "coord": "Point(125.578333333 -8.553611111)"
+    },
+    {
+      "cap": "Q9326",
+      "cap_th": "เวียงจันทน์",
+      "cap_en": "Vientiane",
+      "a2": "LA",
+      "rank": "NormalRank",
+      "coord": "Point(102.63 17.98)"
+    },
+    {
+      "cap": "Q9347",
+      "cap_th": "มาเล",
+      "cap_en": "Malé",
+      "a2": "MV",
+      "rank": "NormalRank",
+      "coord": "Point(73.508333333 4.175)"
+    },
+    {
+      "cap": "Q9361",
+      "cap_th": "บิชเคก",
+      "cap_en": "Bishkek",
+      "a2": "KG",
+      "rank": "NormalRank",
+      "coord": "Point(74.566666666 42.866666666)"
+    },
+    {
+      "cap": "Q9365",
+      "cap_th": "ดูชานเบ",
+      "cap_en": "Dushanbe",
+      "a2": "TJ",
+      "rank": "NormalRank",
+      "coord": "Point(68.786388888 38.573055555)"
+    },
+    {
+      "cap": "Q956",
+      "cap_th": "ปักกิ่ง",
+      "cap_en": "Beijing",
+      "a2": "CN",
+      "rank": "NormalRank",
+      "coord": "Point(116.407526 39.90403)"
+    },
+    {
+      "cap": "Q9733",
+      "cap_th": "นูเมอา",
+      "cap_en": "Nouméa",
+      "a2": "NC",
+      "rank": "NormalRank",
+      "coord": "Point(166.45 -22.266666666)"
+    },
+    {
+      "cap": "Q987",
+      "cap_th": "นิวเดลี",
+      "cap_en": "New Delhi",
+      "a2": "IN",
+      "rank": "NormalRank",
+      "coord": "Point(77.208888888 28.613888888)"
+    },
+    {
+      "cap": "Q994",
+      "cap_th": "ทบิลีซี",
+      "cap_en": "Tbilisi",
+      "a2": "GE",
+      "rank": "PreferredRank",
+      "coord": "Point(44.7925 41.7225)"
+    }
+  ],
+  "centralBanks": [
+    {
+      "bank": "Q1025119",
+      "bank_en": "Reserve Bank of Zimbabwe",
+      "a2": "ZW",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1070388",
+      "bank_en": "National Bank of Ukraine",
+      "a2": "UA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1141425",
+      "bank_th": "ธนาคารกลางสาธารณรัฐประชาธิปไตยประชาชนเกาหลี",
+      "bank_en": "Central Bank of the Democratic People's Republic of Korea",
+      "a2": "KP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1143457",
+      "bank_en": "Croatian National Bank",
+      "a2": "HR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1144649",
+      "bank_en": "Royal Monetary Authority of Bhutan",
+      "a2": "BT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1156372",
+      "bank_en": "Da Afghanistan Bank",
+      "a2": "AF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1184535",
+      "bank_en": "Central Bank of Bosnia and Herzegovina",
+      "a2": "BA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1188022",
+      "bank_en": "Maldives Monetary Authority",
+      "a2": "MV",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q11926724",
+      "bank_en": "Andorran Financial Authority",
+      "a2": "AD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1195916",
+      "bank_en": "Central Bank of Iceland",
+      "a2": "IS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1210260",
+      "bank_en": "Eastern Caribbean Central Bank",
+      "a2": "AG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1210260",
+      "bank_en": "Eastern Caribbean Central Bank",
+      "a2": "DM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1210260",
+      "bank_en": "Eastern Caribbean Central Bank",
+      "a2": "GD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1210260",
+      "bank_en": "Eastern Caribbean Central Bank",
+      "a2": "KN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1210260",
+      "bank_en": "Eastern Caribbean Central Bank",
+      "a2": "LC",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1210260",
+      "bank_en": "Eastern Caribbean Central Bank",
+      "a2": "VC",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1261157",
+      "bank_en": "Central Bank of Iran",
+      "a2": "IR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1318435",
+      "bank_en": "Nepal Rastra Bank",
+      "a2": "NP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1320131",
+      "bank_en": "Bank of Mongolia",
+      "a2": "MN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1323248",
+      "bank_en": "State Bank of Pakistan",
+      "a2": "PK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1481791",
+      "bank_en": "National Bank of Slovakia",
+      "a2": "SK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1494550",
+      "bank_en": "Reserve Bank of New Zealand",
+      "a2": "NZ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1506724",
+      "bank_en": "Reserve Bank of Australia",
+      "a2": "AU",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1595286",
+      "bank_th": "องค์การเงินตราฮ่องกง",
+      "bank_en": "Hong Kong Monetary Authority",
+      "a2": "HK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q162222",
+      "bank_th": "ธนาคารกลางเยอรมัน",
+      "bank_en": "German Federal Bank",
+      "a2": "DE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1627120",
+      "bank_en": "Central Bank of Nigeria",
+      "a2": "NG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q168844",
+      "bank_en": "Narodowy Bank Polski",
+      "a2": "PL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1774433",
+      "bank_en": "Bermuda Monetary Authority",
+      "a2": "BM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1774447",
+      "bank_en": "Cayman Islands Monetary Authority",
+      "a2": "KY",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1774469",
+      "bank_en": "Central Bank of Aruba",
+      "a2": "AW",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1774622",
+      "bank_en": "Bank of Algeria",
+      "a2": "DZ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1776552",
+      "bank_en": "Reserve Bank of Fiji",
+      "a2": "FJ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1776564",
+      "bank_en": "Banque du Liban",
+      "a2": "LB",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1777295",
+      "bank_en": "Central Bank of Solomon Islands",
+      "a2": "SB",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1778674",
+      "bank_en": "Central Bank of Iraq",
+      "a2": "IQ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1797039",
+      "bank_en": "Central Bank of Yemen",
+      "a2": "YE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1797646",
+      "bank_en": "Central Bank of Ecuador",
+      "a2": "EC",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1800406",
+      "bank_en": "Central Bank of the Dominican Republic",
+      "a2": "DO",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1801435",
+      "bank_en": "Central Reserve Bank of El Salvador",
+      "a2": "SV",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1812564",
+      "bank_en": "Bank of Guyana",
+      "a2": "GY",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q183231",
+      "bank_th": "ธนาคารแห่งประเทศอังกฤษ",
+      "bank_en": "Bank of England",
+      "a2": "GB",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1853468",
+      "bank_en": "Bangko Sentral ng Pilipinas",
+      "a2": "PH",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q189972",
+      "bank_en": "Bank of Central African States",
+      "a2": "CF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q189972",
+      "bank_en": "Bank of Central African States",
+      "a2": "CG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q189972",
+      "bank_en": "Bank of Central African States",
+      "a2": "CM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q189972",
+      "bank_en": "Bank of Central African States",
+      "a2": "GA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q189972",
+      "bank_en": "Bank of Central African States",
+      "a2": "GQ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q189972",
+      "bank_en": "Bank of Central African States",
+      "a2": "TD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q190223",
+      "bank_en": "Central Bank of Armenia",
+      "a2": "AM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q190230",
+      "bank_en": "Central Bank of Azerbaijan",
+      "a2": "AZ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q190236",
+      "bank_en": "Bank of Sudan",
+      "a2": "SD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1906161",
+      "bank_th": "ธนาคารประเทศอินโดนีเซีย",
+      "bank_en": "Bank Indonesia",
+      "a2": "ID",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q194060",
+      "bank_en": "Bank of Finland",
+      "a2": "FI",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1944374",
+      "bank_en": "Central Bank of Myanmar",
+      "a2": "MM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1967889",
+      "bank_en": "National Bank of Ethiopia",
+      "a2": "ET",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q198642",
+      "bank_en": "Central Bank of the Republic of China",
+      "a2": "TW",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2234553",
+      "bank_th": "ธนาคารกลางเวียดนาม",
+      "bank_en": "State Bank of Vietnam",
+      "a2": "VN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2299534",
+      "bank_en": "Central Bank of Somalia",
+      "a2": "SO",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2397584",
+      "bank_en": "Reserve Bank of Malawi",
+      "a2": "MW",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q244411",
+      "bank_en": "Bank of Israel",
+      "a2": "IL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2472280",
+      "bank_en": "National Bank of Kazakhstan",
+      "a2": "KZ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q249203",
+      "bank_th": "ธนาคารประชาชนจีน",
+      "bank_en": "People's Bank of China",
+      "a2": "CN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2510227",
+      "bank_en": "Central Bank of Kenya",
+      "a2": "KE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q251062",
+      "bank_en": "Czech National Bank",
+      "a2": "CZ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2528877",
+      "bank_en": "Central Bank of Mauritania",
+      "a2": "MR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2570775",
+      "bank_en": "Central Bank of Venezuela",
+      "a2": "VE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2600777",
+      "bank_en": "Central Bank of Barbados",
+      "a2": "BB",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2601309",
+      "bank_en": "Reserve Bank of Vanuatu",
+      "a2": "VU",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2602290",
+      "bank_en": "Central Bank of Curaçao and Sint Maarten",
+      "a2": "CW",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2604274",
+      "bank_en": "Central Bank of the Comoros",
+      "a2": "KM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2604419",
+      "bank_en": "Brunei Darussalam Central Bank",
+      "a2": "BN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2605574",
+      "bank_th": "องค์การเงินตราซาอุดีอาระเบีย",
+      "bank_en": "Saudi Central Bank",
+      "a2": "SA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2607421",
+      "bank_en": "Central Bank of Jordan",
+      "a2": "JO",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2607787",
+      "bank_en": "Central Bank of Cuba",
+      "a2": "CU",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2608033",
+      "bank_en": "Central Bank of Lesotho",
+      "a2": "LS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2631674",
+      "bank_en": "Central Bank of Chile",
+      "a2": "CL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2632072",
+      "bank_en": "Central Bank of Samoa",
+      "a2": "WS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2640939",
+      "bank_en": "Central Bank of Sri Lanka",
+      "a2": "LK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2661296",
+      "bank_th": "องค์การเงินตราแห่งประเทศสิงคโปร์",
+      "bank_en": "Monetary Authority of Singapore",
+      "a2": "SG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q26662",
+      "bank_en": "Bank of Slovenia",
+      "a2": "SI",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2670842",
+      "bank_en": "Bank of Tanzania",
+      "a2": "TZ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2679982",
+      "bank_en": "Central Bank of São Tomé and Príncipe",
+      "a2": "ST",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2743652",
+      "bank_en": "Bank of Mauritius",
+      "a2": "MU",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q283785",
+      "bank_en": "Central Bank of Ireland",
+      "a2": "IE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q284843",
+      "bank_th": "ธนาคารแห่งชาติกัมพูชา",
+      "bank_en": "National Bank of Cambodia",
+      "a2": "KH",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2882980",
+      "bank_en": "Central Bank of the Republic of Guinea",
+      "a2": "GN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2882989",
+      "bank_en": "Central Bank of Congo",
+      "a2": "CD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2883379",
+      "bank_en": "Bank of the Republic of Haiti",
+      "a2": "HT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2899684",
+      "bank_en": "Central Bank of Liberia",
+      "a2": "LR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2920146",
+      "bank_en": "Central Bank of Honduras",
+      "a2": "HN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2944396",
+      "bank_en": "Central Bank of Kuwait",
+      "a2": "KW",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2981941",
+      "bank_en": "Centrale Bank van Suriname",
+      "a2": "SR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2982584",
+      "bank_en": "Central Bank of the United Arab Emirates",
+      "a2": "AE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q31211",
+      "bank_th": "ธนาคารแห่งชาติแองโกลา",
+      "bank_en": "National Bank of Angola",
+      "a2": "AO",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q328198",
+      "bank_en": "Bank Al-Maghrib",
+      "a2": "MA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q333101",
+      "bank_th": "ธนาคารแห่งประเทศญี่ปุ่น",
+      "bank_en": "Bank of Japan",
+      "a2": "JP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3338523",
+      "bank_en": "Central Bank of Kosovo",
+      "a2": "XK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3359424",
+      "bank_en": "Bank of Guatemala",
+      "a2": "GT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3359554",
+      "bank_en": "Bank of South Sudan",
+      "a2": "SS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3363703",
+      "bank_en": "Bank of Mozambique",
+      "a2": "MZ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3364697",
+      "bank_en": "Bank of Papua New Guinea",
+      "a2": "PG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3365778",
+      "bank_en": "Qatar Central Bank",
+      "a2": "QA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3374585",
+      "bank_en": "Bank of Jamaica",
+      "a2": "JM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3430475",
+      "bank_en": "National Bank of the Kyrgyz Republic",
+      "a2": "KG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3433330",
+      "bank_en": "Central Bank of Madagascar",
+      "a2": "MG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3488501",
+      "bank_en": "Central Bank of Oman",
+      "a2": "OM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q366960",
+      "bank_en": "Bank of Estonia",
+      "a2": "EE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q378372",
+      "bank_en": "Banco de Portugal",
+      "a2": "PT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4077339",
+      "bank_th": "ธนาคารแห่ง สปป.ลาว",
+      "bank_en": "Bank of the Lao P.D.R.",
+      "a2": "LA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4077341",
+      "bank_en": "Bank of Cape Verde",
+      "a2": "CV",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q431491",
+      "bank_en": "National Bank of the Republic of Belarus",
+      "a2": "BY",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4314980",
+      "bank_en": "National Bank of Rwanda",
+      "a2": "RW",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4314981",
+      "bank_en": "National Bank of Tajikistan",
+      "a2": "TJ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504270",
+      "bank_en": "Central Bank of The Bahamas",
+      "a2": "BS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504271",
+      "bank_en": "Central Bank of Djibouti",
+      "a2": "DJ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504273",
+      "bank_en": "Central Bank of Costa Rica",
+      "a2": "CR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504274",
+      "bank_th": "ธนาคารกลางนิการากัว",
+      "bank_en": "Central Bank of Nicaragua",
+      "a2": "NI",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504275",
+      "bank_en": "Central Bank of Paraguay",
+      "a2": "PY",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504278",
+      "bank_en": "Central Bank of Uzbekistan",
+      "a2": "UZ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504280",
+      "bank_en": "Central Bank of Seychelles",
+      "a2": "SC",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504281",
+      "bank_en": "Central Bank of Trinidad and Tobago",
+      "a2": "TT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504282",
+      "bank_en": "Banco Central de Timor-Leste",
+      "a2": "TL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504283",
+      "bank_en": "Central Bank of Turkmenistan",
+      "a2": "TM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504284",
+      "bank_en": "Central Bank of Montenegro",
+      "a2": "ME",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504285",
+      "bank_en": "Central Bank of Uruguay",
+      "a2": "UY",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q485531",
+      "bank_th": "ธนาคารแห่งประเทศเกาหลี",
+      "bank_en": "Bank of Korea",
+      "a2": "KR",
+      "rank": "PreferredRank"
+    },
+    {
+      "bank": "Q487300",
+      "bank_en": "Bank of Uganda",
+      "a2": "UG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q495091",
+      "bank_en": "Central Bank of The Gambia",
+      "a2": "GM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q53536",
+      "bank_th": "ระบบธนาคารกลางสหรัฐ",
+      "bank_en": "Federal Reserve System",
+      "a2": "US",
+      "rank": "PreferredRank"
+    },
+    {
+      "bank": "Q564652",
+      "bank_en": "Sveriges Riksbank",
+      "a2": "SE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q571182",
+      "bank_en": "Central Bank of Bahrain",
+      "a2": "BH",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q580829",
+      "bank_en": "Central Bank of the Republic of Turkey",
+      "a2": "TR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q58234",
+      "bank_en": "Central Bank of Libya",
+      "a2": "LY",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q597394",
+      "bank_th": "ธนาคารแห่งชาติสวิส",
+      "bank_en": "Swiss National Bank",
+      "a2": "CH",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q597394",
+      "bank_th": "ธนาคารแห่งชาติสวิส",
+      "bank_en": "Swiss National Bank",
+      "a2": "LI",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q600137",
+      "bank_en": "Central Bank of Tunisia",
+      "a2": "TN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q616849",
+      "bank_en": "Bank of Lithuania",
+      "a2": "LT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q620942",
+      "bank_en": "Central Bank of West African States",
+      "a2": "BF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q620942",
+      "bank_en": "Central Bank of West African States",
+      "a2": "BJ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q620942",
+      "bank_en": "Central Bank of West African States",
+      "a2": "CI",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q620942",
+      "bank_en": "Central Bank of West African States",
+      "a2": "GW",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q620942",
+      "bank_en": "Central Bank of West African States",
+      "a2": "ML",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q620942",
+      "bank_en": "Central Bank of West African States",
+      "a2": "NE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q620942",
+      "bank_en": "Central Bank of West African States",
+      "a2": "SN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q620942",
+      "bank_en": "Central Bank of West African States",
+      "a2": "TG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q642444",
+      "bank_en": "Central Bank of Argentina",
+      "a2": "AR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q643949",
+      "bank_en": "Central Bank of Belize",
+      "a2": "BZ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q669484",
+      "bank_en": "Bank of Ghana",
+      "a2": "GH",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q670723",
+      "bank_en": "Austrian National Bank",
+      "a2": "AT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q683252",
+      "bank_en": "Danmarks Nationalbank",
+      "a2": "DK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q685918",
+      "bank_en": "National Bank of Belgium",
+      "a2": "BE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q686329",
+      "bank_en": "Banco de la República",
+      "a2": "CO",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q687709",
+      "bank_en": "Bank of Latvia",
+      "a2": "LV",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q7127309",
+      "bank_en": "Palestine Monetary Authority",
+      "a2": "PS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q74687",
+      "bank_en": "Bulgarian National Bank",
+      "a2": "BG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q74690",
+      "bank_en": "Central Bank of Malta",
+      "a2": "MT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q74693",
+      "bank_en": "Central Bank of Cyprus",
+      "a2": "CY",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q774636",
+      "bank_en": "Hungarian National Bank",
+      "a2": "HU",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806163",
+      "bank_en": "Bank of Eritrea",
+      "a2": "ER",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806176",
+      "bank_en": "Bank of Italy",
+      "a2": "IT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806180",
+      "bank_en": "Central Bank of Bolivia",
+      "a2": "BO",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806186",
+      "bank_en": "Central Bank of Brazil",
+      "a2": "BR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806208",
+      "bank_en": "Bank of Mexico",
+      "a2": "MX",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806532",
+      "bank_en": "Bangladesh Bank",
+      "a2": "BD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806646",
+      "bank_en": "Bank Negara Malaysia",
+      "a2": "MY",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806651",
+      "bank_en": "Central Bank of Russia",
+      "a2": "RU",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806684",
+      "bank_en": "Bank of Namibia",
+      "a2": "NA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806691",
+      "bank_en": "Bank of Sierra Leone",
+      "a2": "SL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806694",
+      "bank_en": "Bank of Zambia",
+      "a2": "ZM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806700",
+      "bank_en": "Bank of Greece",
+      "a2": "GR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806703",
+      "bank_th": "ธนาคารแห่งประเทศแคนาดา",
+      "bank_en": "Bank of Canada",
+      "a2": "CA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806706",
+      "bank_th": "ธนาคารแห่งประเทศไทย",
+      "bank_en": "Bank of Thailand",
+      "a2": "TH",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806714",
+      "bank_en": "Bank of Albania",
+      "a2": "AL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806932",
+      "bank_en": "Central Bank of Syria",
+      "a2": "SY",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806937",
+      "bank_en": "Bank of the Republic of Burundi",
+      "a2": "BI",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806950",
+      "bank_th": "ธนาคารแห่งประเทศฝรั่งเศส",
+      "bank_en": "Bank of France",
+      "a2": "FR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q859830",
+      "bank_en": "Bank of Botswana",
+      "a2": "BW",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q912920",
+      "bank_en": "South African Reserve Bank",
+      "a2": "ZA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q920699",
+      "bank_en": "Central Bank of Egypt",
+      "a2": "EG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q932146",
+      "bank_en": "Central Reserve Bank of Peru",
+      "a2": "PE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q944085",
+      "bank_th": "ธนาคารสำรองอินเดีย",
+      "bank_en": "Reserve Bank of India",
+      "a2": "IN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q967861",
+      "bank_en": "National Bank of Romania",
+      "a2": "RO",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q970769",
+      "bank_en": "Norges Bank",
+      "a2": "NO",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q98058686",
+      "bank_en": "Bank of Kiribati",
+      "a2": "KI",
+      "rank": "NormalRank"
+    }
+  ],
+  "issuers": [
+    {
+      "bank": "Q1025119",
+      "bank_en": "Reserve Bank of Zimbabwe",
+      "code": "ZWD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1025119",
+      "bank_en": "Reserve Bank of Zimbabwe",
+      "code": "ZWG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1025119",
+      "bank_en": "Reserve Bank of Zimbabwe",
+      "code": "ZWL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1025119",
+      "bank_en": "Reserve Bank of Zimbabwe",
+      "code": "ZWN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1025119",
+      "bank_en": "Reserve Bank of Zimbabwe",
+      "code": "ZWR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1070388",
+      "bank_en": "National Bank of Ukraine",
+      "code": "UAH",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1070388",
+      "bank_en": "National Bank of Ukraine",
+      "code": "UAK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q111908045",
+      "bank_en": "National Bank of Yugoslavia",
+      "code": "YUD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q111908045",
+      "bank_en": "National Bank of Yugoslavia",
+      "code": "YUM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q111908045",
+      "bank_en": "National Bank of Yugoslavia",
+      "code": "YUN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1141425",
+      "bank_th": "ธนาคารกลางสาธารณรัฐประชาธิปไตยประชาชนเกาหลี",
+      "bank_en": "Central Bank of the Democratic People's Republic of Korea",
+      "code": "KPW",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1143457",
+      "bank_en": "Croatian National Bank",
+      "code": "HRD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1143457",
+      "bank_en": "Croatian National Bank",
+      "code": "HRK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1144649",
+      "bank_en": "Royal Monetary Authority of Bhutan",
+      "code": "BTN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1156372",
+      "bank_en": "Da Afghanistan Bank",
+      "code": "AFN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1180205",
+      "bank_en": "De Nederlandsche Bank",
+      "code": "NLG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1184535",
+      "bank_en": "Central Bank of Bosnia and Herzegovina",
+      "code": "BAD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1184535",
+      "bank_en": "Central Bank of Bosnia and Herzegovina",
+      "code": "BAM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1188022",
+      "bank_en": "Maldives Monetary Authority",
+      "code": "MVR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1194664",
+      "bank_en": "National Bank of Serbia",
+      "code": "RSD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1194664",
+      "bank_en": "National Bank of Serbia",
+      "code": "YUD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1194664",
+      "bank_en": "National Bank of Serbia",
+      "code": "YUM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1194664",
+      "bank_en": "National Bank of Serbia",
+      "code": "YUN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1195916",
+      "bank_en": "Central Bank of Iceland",
+      "code": "ISK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1210260",
+      "bank_en": "Eastern Caribbean Central Bank",
+      "code": "XCD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1261157",
+      "bank_en": "Central Bank of Iran",
+      "code": "IRR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q128986",
+      "bank_en": "Government of Gibraltar",
+      "code": "GIP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q130388567",
+      "code": "YDD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1318435",
+      "bank_en": "Nepal Rastra Bank",
+      "code": "NPR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1320131",
+      "bank_en": "Bank of Mongolia",
+      "code": "MNT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1323248",
+      "bank_en": "State Bank of Pakistan",
+      "code": "PKR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1481791",
+      "bank_en": "National Bank of Slovakia",
+      "code": "CSK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1481791",
+      "bank_en": "National Bank of Slovakia",
+      "code": "SKK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q14826832",
+      "bank_en": "Falkland Island Commissioners of Currency",
+      "code": "FKP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q14827030",
+      "bank_en": "Reserve Bank of Rhodesia",
+      "code": "RHD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q14827030",
+      "bank_en": "Reserve Bank of Rhodesia",
+      "code": "ZWC",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1494550",
+      "bank_en": "Reserve Bank of New Zealand",
+      "code": "NZD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1506724",
+      "bank_en": "Reserve Bank of Australia",
+      "code": "AUD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1595286",
+      "bank_th": "องค์การเงินตราฮ่องกง",
+      "bank_en": "Hong Kong Monetary Authority",
+      "code": "HKD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q162222",
+      "bank_th": "ธนาคารกลางเยอรมัน",
+      "bank_en": "German Federal Bank",
+      "code": "DEM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1627120",
+      "bank_en": "Central Bank of Nigeria",
+      "code": "NGN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q168844",
+      "bank_en": "Narodowy Bank Polski",
+      "code": "PLN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q168844",
+      "bank_en": "Narodowy Bank Polski",
+      "code": "PLZ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1774433",
+      "bank_en": "Bermuda Monetary Authority",
+      "code": "BMD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1774447",
+      "bank_en": "Cayman Islands Monetary Authority",
+      "code": "KYD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1774469",
+      "bank_en": "Central Bank of Aruba",
+      "code": "AWG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1774622",
+      "bank_en": "Bank of Algeria",
+      "code": "DZD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1776552",
+      "bank_en": "Reserve Bank of Fiji",
+      "code": "FJD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1776564",
+      "bank_en": "Banque du Liban",
+      "code": "LBP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1777295",
+      "bank_en": "Central Bank of Solomon Islands",
+      "code": "SBD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1778674",
+      "bank_en": "Central Bank of Iraq",
+      "code": "IQD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1797039",
+      "bank_en": "Central Bank of Yemen",
+      "code": "YER",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1797646",
+      "bank_en": "Central Bank of Ecuador",
+      "code": "ECS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1800406",
+      "bank_en": "Central Bank of the Dominican Republic",
+      "code": "DOP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1801435",
+      "bank_en": "Central Reserve Bank of El Salvador",
+      "code": "SVC",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1812564",
+      "bank_en": "Bank of Guyana",
+      "code": "GYD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q183231",
+      "bank_th": "ธนาคารแห่งประเทศอังกฤษ",
+      "bank_en": "Bank of England",
+      "code": "GBP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1853468",
+      "bank_en": "Bangko Sentral ng Pilipinas",
+      "code": "PHP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q189972",
+      "bank_en": "Bank of Central African States",
+      "code": "XAF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q190223",
+      "bank_en": "Central Bank of Armenia",
+      "code": "AMD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q190230",
+      "bank_en": "Central Bank of Azerbaijan",
+      "code": "AZN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q190234",
+      "bank_en": "Central Bank of Luxembourg",
+      "code": "LUF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q190236",
+      "bank_en": "Bank of Sudan",
+      "code": "SDD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q190236",
+      "bank_en": "Bank of Sudan",
+      "code": "SDG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1906161",
+      "bank_th": "ธนาคารประเทศอินโดนีเซีย",
+      "bank_en": "Bank Indonesia",
+      "code": "IDR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q194060",
+      "bank_en": "Bank of Finland",
+      "code": "FIM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1944374",
+      "bank_en": "Central Bank of Myanmar",
+      "code": "MMK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q1967889",
+      "bank_en": "National Bank of Ethiopia",
+      "code": "ETB",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q198642",
+      "bank_en": "Central Bank of the Republic of China",
+      "code": "TWD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2234553",
+      "bank_th": "ธนาคารกลางเวียดนาม",
+      "bank_en": "State Bank of Vietnam",
+      "code": "VND",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2299534",
+      "bank_en": "Central Bank of Somalia",
+      "code": "SOS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2397584",
+      "bank_en": "Reserve Bank of Malawi",
+      "code": "MWK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q244411",
+      "bank_en": "Bank of Israel",
+      "code": "ILP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q244411",
+      "bank_en": "Bank of Israel",
+      "code": "ILR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q244411",
+      "bank_en": "Bank of Israel",
+      "code": "ILS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2472280",
+      "bank_en": "National Bank of Kazakhstan",
+      "code": "KZT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q249203",
+      "bank_th": "ธนาคารประชาชนจีน",
+      "bank_en": "People's Bank of China",
+      "code": "CNH",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q249203",
+      "bank_th": "ธนาคารประชาชนจีน",
+      "bank_en": "People's Bank of China",
+      "code": "CNY",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2510227",
+      "bank_en": "Central Bank of Kenya",
+      "code": "KES",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q251062",
+      "bank_en": "Czech National Bank",
+      "code": "203",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q251062",
+      "bank_en": "Czech National Bank",
+      "code": "CSK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q251062",
+      "bank_en": "Czech National Bank",
+      "code": "CZK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2528877",
+      "bank_en": "Central Bank of Mauritania",
+      "code": "MRO",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2528877",
+      "bank_en": "Central Bank of Mauritania",
+      "code": "MRU",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2570775",
+      "bank_en": "Central Bank of Venezuela",
+      "code": "VEB",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2570775",
+      "bank_en": "Central Bank of Venezuela",
+      "code": "VED",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2570775",
+      "bank_en": "Central Bank of Venezuela",
+      "code": "VEF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2570775",
+      "bank_en": "Central Bank of Venezuela",
+      "code": "VES",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2598067",
+      "bank_en": "National Bank of North Macedonia",
+      "code": "MKD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2600777",
+      "bank_en": "Central Bank of Barbados",
+      "code": "BBD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2601309",
+      "bank_en": "Reserve Bank of Vanuatu",
+      "code": "VUV",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2602290",
+      "bank_en": "Central Bank of Curaçao and Sint Maarten",
+      "code": "ANG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2602290",
+      "bank_en": "Central Bank of Curaçao and Sint Maarten",
+      "code": "XCG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2604274",
+      "bank_en": "Central Bank of the Comoros",
+      "code": "KMF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2604318",
+      "bank_en": "National Reserve Bank of Tonga",
+      "code": "TOP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2604419",
+      "bank_en": "Brunei Darussalam Central Bank",
+      "code": "BND",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2605574",
+      "bank_th": "องค์การเงินตราซาอุดีอาระเบีย",
+      "bank_en": "Saudi Central Bank",
+      "code": "SAR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2607421",
+      "bank_en": "Central Bank of Jordan",
+      "code": "JOD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2607787",
+      "bank_en": "Central Bank of Cuba",
+      "code": "CUC",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2607787",
+      "bank_en": "Central Bank of Cuba",
+      "code": "CUP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2608033",
+      "bank_en": "Central Bank of Lesotho",
+      "code": "LSL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2631674",
+      "bank_en": "Central Bank of Chile",
+      "code": "CLF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2631674",
+      "bank_en": "Central Bank of Chile",
+      "code": "CLP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2632072",
+      "bank_en": "Central Bank of Samoa",
+      "code": "WST",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2636071",
+      "bank_en": "National Bank of Moldova",
+      "code": "MDL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2640939",
+      "bank_en": "Central Bank of Sri Lanka",
+      "code": "LKR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2661296",
+      "bank_th": "องค์การเงินตราแห่งประเทศสิงคโปร์",
+      "bank_en": "Monetary Authority of Singapore",
+      "code": "SGD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q26662",
+      "bank_en": "Bank of Slovenia",
+      "code": "SIT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2667495",
+      "bank_en": "National Bank of Georgia",
+      "code": "GEL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2670842",
+      "bank_en": "Bank of Tanzania",
+      "code": "TZS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2679982",
+      "bank_en": "Central Bank of São Tomé and Príncipe",
+      "code": "STN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2743652",
+      "bank_en": "Bank of Mauritius",
+      "code": "MUR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q283785",
+      "bank_en": "Central Bank of Ireland",
+      "code": "IEP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q284843",
+      "bank_th": "ธนาคารแห่งชาติกัมพูชา",
+      "bank_en": "National Bank of Cambodia",
+      "code": "KHR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2882980",
+      "bank_en": "Central Bank of the Republic of Guinea",
+      "code": "GNE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2882980",
+      "bank_en": "Central Bank of the Republic of Guinea",
+      "code": "GNF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2882980",
+      "bank_en": "Central Bank of the Republic of Guinea",
+      "code": "GNS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2882989",
+      "bank_en": "Central Bank of Congo",
+      "code": "CDF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2882989",
+      "bank_en": "Central Bank of Congo",
+      "code": "ZRZ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2883379",
+      "bank_en": "Bank of the Republic of Haiti",
+      "code": "HTG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2899684",
+      "bank_en": "Central Bank of Liberia",
+      "code": "LRD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2920146",
+      "bank_en": "Central Bank of Honduras",
+      "code": "HNL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2944396",
+      "bank_en": "Central Bank of Kuwait",
+      "code": "KWD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2981941",
+      "bank_en": "Centrale Bank van Suriname",
+      "code": "SRD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2981941",
+      "bank_en": "Centrale Bank van Suriname",
+      "code": "SRG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q2982584",
+      "bank_en": "Central Bank of the United Arab Emirates",
+      "code": "AED",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q31211",
+      "bank_th": "ธนาคารแห่งชาติแองโกลา",
+      "bank_en": "National Bank of Angola",
+      "code": "AOA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q314788",
+      "bank_en": "GDR State Bank",
+      "code": "DDM",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3151944",
+      "bank_en": "Institut d'émission d'outre-mer",
+      "code": "XPF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q328198",
+      "bank_en": "Bank Al-Maghrib",
+      "code": "MAD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q333101",
+      "bank_th": "ธนาคารแห่งประเทศญี่ปุ่น",
+      "bank_en": "Bank of Japan",
+      "code": "JPY",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3359424",
+      "bank_en": "Bank of Guatemala",
+      "code": "GTQ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3359554",
+      "bank_en": "Bank of South Sudan",
+      "code": "SSP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3363703",
+      "bank_en": "Bank of Mozambique",
+      "code": "MZN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3364697",
+      "bank_en": "Bank of Papua New Guinea",
+      "code": "PGK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3365778",
+      "bank_en": "Qatar Central Bank",
+      "code": "QAR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3374585",
+      "bank_en": "Bank of Jamaica",
+      "code": "JMD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q340195",
+      "bank_en": "African Development Bank",
+      "code": "XUA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3430466",
+      "bank_en": "Central Bank of Eswatini",
+      "code": "SZL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3430475",
+      "bank_en": "National Bank of the Kyrgyz Republic",
+      "code": "KGS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3433330",
+      "bank_en": "Central Bank of Madagascar",
+      "code": "MGA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3433330",
+      "bank_en": "Central Bank of Madagascar",
+      "code": "MGF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q3488501",
+      "bank_en": "Central Bank of Oman",
+      "code": "OMR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q366960",
+      "bank_en": "Bank of Estonia",
+      "code": "EEK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q378372",
+      "bank_en": "Banco de Portugal",
+      "code": "PTE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4077339",
+      "bank_th": "ธนาคารแห่ง สปป.ลาว",
+      "bank_en": "Bank of the Lao P.D.R.",
+      "code": "LAK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4077341",
+      "bank_en": "Bank of Cape Verde",
+      "code": "CVE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q429235",
+      "bank_en": "National Bank of Panama",
+      "code": "PAB",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q431491",
+      "bank_en": "National Bank of the Republic of Belarus",
+      "code": "BYB",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q431491",
+      "bank_en": "National Bank of the Republic of Belarus",
+      "code": "BYN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q431491",
+      "bank_en": "National Bank of the Republic of Belarus",
+      "code": "BYR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4314980",
+      "bank_en": "National Bank of Rwanda",
+      "code": "RWF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4314981",
+      "bank_en": "National Bank of Tajikistan",
+      "code": "TJR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4314981",
+      "bank_en": "National Bank of Tajikistan",
+      "code": "TJS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504270",
+      "bank_en": "Central Bank of The Bahamas",
+      "code": "BSD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504271",
+      "bank_en": "Central Bank of Djibouti",
+      "code": "DJF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504273",
+      "bank_en": "Central Bank of Costa Rica",
+      "code": "CRC",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504274",
+      "bank_th": "ธนาคารกลางนิการากัว",
+      "bank_en": "Central Bank of Nicaragua",
+      "code": "NIO",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504275",
+      "bank_en": "Central Bank of Paraguay",
+      "code": "PYG",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504278",
+      "bank_en": "Central Bank of Uzbekistan",
+      "code": "UZS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504280",
+      "bank_en": "Central Bank of Seychelles",
+      "code": "SCR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504281",
+      "bank_en": "Central Bank of Trinidad and Tobago",
+      "code": "TTD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504283",
+      "bank_en": "Central Bank of Turkmenistan",
+      "code": "TMT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504285",
+      "bank_en": "Central Bank of Uruguay",
+      "code": "UYN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4504285",
+      "bank_en": "Central Bank of Uruguay",
+      "code": "UYU",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q485531",
+      "bank_th": "ธนาคารแห่งประเทศเกาหลี",
+      "bank_en": "Bank of Korea",
+      "code": "KRW",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q4856184",
+      "bank_en": "Bank of St. Helena",
+      "code": "SHP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q487300",
+      "bank_en": "Bank of Uganda",
+      "code": "UGX",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q495091",
+      "bank_en": "Central Bank of The Gambia",
+      "code": "GMD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q53536",
+      "bank_th": "ระบบธนาคารกลางสหรัฐ",
+      "bank_en": "Federal Reserve System",
+      "code": "USD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q53536",
+      "bank_th": "ระบบธนาคารกลางสหรัฐ",
+      "bank_en": "Federal Reserve System",
+      "code": "USN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q564652",
+      "bank_en": "Sveriges Riksbank",
+      "code": "SEK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q571182",
+      "bank_en": "Central Bank of Bahrain",
+      "code": "BHD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q580829",
+      "bank_en": "Central Bank of the Republic of Turkey",
+      "code": "TRY",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q58234",
+      "bank_en": "Central Bank of Libya",
+      "code": "LYD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q597394",
+      "bank_th": "ธนาคารแห่งชาติสวิส",
+      "bank_en": "Swiss National Bank",
+      "code": "CHF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q600137",
+      "bank_en": "Central Bank of Tunisia",
+      "code": "TND",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q616849",
+      "bank_en": "Bank of Lithuania",
+      "code": "LTL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q620942",
+      "bank_en": "Central Bank of West African States",
+      "code": "XOF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q624307",
+      "bank_en": "Arab Monetary Fund",
+      "code": "XAD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q642444",
+      "bank_en": "Central Bank of Argentina",
+      "code": "ARA",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q642444",
+      "bank_en": "Central Bank of Argentina",
+      "code": "ARP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q642444",
+      "bank_en": "Central Bank of Argentina",
+      "code": "ARS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q643949",
+      "bank_en": "Central Bank of Belize",
+      "code": "BZD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q6464521",
+      "bank_en": "State Bank of Czechoslovakia",
+      "code": "CSJ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q669484",
+      "bank_en": "Bank of Ghana",
+      "code": "GHS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q670723",
+      "bank_en": "Austrian National Bank",
+      "code": "ATS",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q683252",
+      "bank_en": "Danmarks Nationalbank",
+      "code": "DKK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q685918",
+      "bank_en": "National Bank of Belgium",
+      "code": "BEF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q686329",
+      "bank_en": "Banco de la República",
+      "code": "COP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q686329",
+      "bank_en": "Banco de la República",
+      "code": "COU",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q687709",
+      "bank_en": "Bank of Latvia",
+      "code": "LVL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q687709",
+      "bank_en": "Bank of Latvia",
+      "code": "LVR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q689689",
+      "bank_en": "WIR Bank",
+      "code": "CHC",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q689689",
+      "bank_en": "WIR Bank",
+      "code": "CHE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q689689",
+      "bank_en": "WIR Bank",
+      "code": "CHW",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q74687",
+      "bank_en": "Bulgarian National Bank",
+      "code": "BGJ",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q74687",
+      "bank_en": "Bulgarian National Bank",
+      "code": "BGK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q74687",
+      "bank_en": "Bulgarian National Bank",
+      "code": "BGL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q74687",
+      "bank_en": "Bulgarian National Bank",
+      "code": "BGN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q74690",
+      "bank_en": "Central Bank of Malta",
+      "code": "MTL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q74690",
+      "bank_en": "Central Bank of Malta",
+      "code": "MTP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q74693",
+      "bank_en": "Central Bank of Cyprus",
+      "code": "CYP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q774636",
+      "bank_en": "Hungarian National Bank",
+      "code": "HUF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q7804",
+      "bank_th": "กองทุนการเงินระหว่างประเทศ",
+      "bank_en": "International Monetary Fund",
+      "code": "XDR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q789966",
+      "bank_en": "Bank of Spain",
+      "code": "ESP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806163",
+      "bank_en": "Bank of Eritrea",
+      "code": "ERN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806176",
+      "bank_en": "Bank of Italy",
+      "code": "ITL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806180",
+      "bank_en": "Central Bank of Bolivia",
+      "code": "BOB",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806180",
+      "bank_en": "Central Bank of Bolivia",
+      "code": "BOP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806180",
+      "bank_en": "Central Bank of Bolivia",
+      "code": "BOV",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806186",
+      "bank_en": "Central Bank of Brazil",
+      "code": "BRB",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806186",
+      "bank_en": "Central Bank of Brazil",
+      "code": "BRC",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806186",
+      "bank_en": "Central Bank of Brazil",
+      "code": "BRE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806186",
+      "bank_en": "Central Bank of Brazil",
+      "code": "BRL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806186",
+      "bank_en": "Central Bank of Brazil",
+      "code": "BRN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806186",
+      "bank_en": "Central Bank of Brazil",
+      "code": "BRR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806190",
+      "bank_en": "Banco Nacional Ultramarino",
+      "code": "GWE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806190",
+      "bank_en": "Banco Nacional Ultramarino",
+      "code": "MZE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806190",
+      "bank_en": "Banco Nacional Ultramarino",
+      "code": "TPE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806208",
+      "bank_en": "Bank of Mexico",
+      "code": "MXN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806532",
+      "bank_en": "Bangladesh Bank",
+      "code": "BDT",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806646",
+      "bank_en": "Bank Negara Malaysia",
+      "code": "MYR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806651",
+      "bank_en": "Central Bank of Russia",
+      "code": "RUB",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806684",
+      "bank_en": "Bank of Namibia",
+      "code": "NAD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806691",
+      "bank_en": "Bank of Sierra Leone",
+      "code": "SLE",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806694",
+      "bank_en": "Bank of Zambia",
+      "code": "ZMW",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806700",
+      "bank_en": "Bank of Greece",
+      "code": "GRD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806703",
+      "bank_th": "ธนาคารแห่งประเทศแคนาดา",
+      "bank_en": "Bank of Canada",
+      "code": "CAD",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806706",
+      "bank_th": "ธนาคารแห่งประเทศไทย",
+      "bank_en": "Bank of Thailand",
+      "code": "THB",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806714",
+      "bank_en": "Bank of Albania",
+      "code": "ALL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806932",
+      "bank_en": "Central Bank of Syria",
+      "code": "SYP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806937",
+      "bank_en": "Bank of the Republic of Burundi",
+      "code": "BIF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q806950",
+      "bank_th": "ธนาคารแห่งประเทศฝรั่งเศส",
+      "bank_en": "Bank of France",
+      "code": "FRF",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q859830",
+      "bank_en": "Bank of Botswana",
+      "code": "BWP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q8874",
+      "bank_th": "พันธมิตรโบลิบาร์เพื่อประชาชนอเมริกาของเรา",
+      "bank_en": "ALBA",
+      "code": "XSU",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q8901",
+      "bank_th": "ธนาคารกลางยุโรป",
+      "bank_en": "European Central Bank",
+      "code": "EUR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q912920",
+      "bank_en": "South African Reserve Bank",
+      "code": "ZAR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q920699",
+      "bank_en": "Central Bank of Egypt",
+      "code": "EGP",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q932146",
+      "bank_en": "Central Reserve Bank of Peru",
+      "code": "PEI",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q932146",
+      "bank_en": "Central Reserve Bank of Peru",
+      "code": "PEN",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q932146",
+      "bank_en": "Central Reserve Bank of Peru",
+      "code": "PES",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q944085",
+      "bank_th": "ธนาคารสำรองอินเดีย",
+      "bank_en": "Reserve Bank of India",
+      "code": "INR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q966148",
+      "bank_en": "USSR State Bank",
+      "code": "SUR",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q967861",
+      "bank_en": "National Bank of Romania",
+      "code": "ROK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q967861",
+      "bank_en": "National Bank of Romania",
+      "code": "ROL",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q967861",
+      "bank_en": "National Bank of Romania",
+      "code": "RON",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q970769",
+      "bank_en": "Norges Bank",
+      "code": "NOK",
+      "rank": "NormalRank"
+    },
+    {
+      "bank": "Q986615",
+      "bank_th": "องค์การเงินตรามาเก๊า",
+      "bank_en": "Monetary Authority of Macao",
+      "code": "MOP",
+      "rank": "NormalRank"
+    }
+  ],
+  "currencies": [
+    {
+      "a2": "AD",
+      "code": "EUR"
+    },
+    {
+      "a2": "AE",
+      "code": "AED"
+    },
+    {
+      "a2": "AF",
+      "code": "AFN"
+    },
+    {
+      "a2": "AG",
+      "code": "XCD"
+    },
+    {
+      "a2": "AI",
+      "code": "XCD"
+    },
+    {
+      "a2": "AL",
+      "code": "ALL"
+    },
+    {
+      "a2": "AM",
+      "code": "AMD"
+    },
+    {
+      "a2": "AO",
+      "code": "AOA"
+    },
+    {
+      "a2": "AR",
+      "code": "ARS"
+    },
+    {
+      "a2": "AS",
+      "code": "USD"
+    },
+    {
+      "a2": "AT",
+      "code": "EUR"
+    },
+    {
+      "a2": "AU",
+      "code": "AUD"
+    },
+    {
+      "a2": "AW",
+      "code": "AWG"
+    },
+    {
+      "a2": "AX",
+      "code": "EUR"
+    },
+    {
+      "a2": "AZ",
+      "code": "AZN"
+    },
+    {
+      "a2": "BA",
+      "code": "BAM"
+    },
+    {
+      "a2": "BB",
+      "code": "BBD"
+    },
+    {
+      "a2": "BD",
+      "code": "BDT"
+    },
+    {
+      "a2": "BE",
+      "code": "EUR"
+    },
+    {
+      "a2": "BF",
+      "code": "XOF"
+    },
+    {
+      "a2": "BG",
+      "code": "EUR"
+    },
+    {
+      "a2": "BH",
+      "code": "BHD"
+    },
+    {
+      "a2": "BI",
+      "code": "BIF"
+    },
+    {
+      "a2": "BJ",
+      "code": "XOF"
+    },
+    {
+      "a2": "BL",
+      "code": "EUR"
+    },
+    {
+      "a2": "BM",
+      "code": "BMD"
+    },
+    {
+      "a2": "BN",
+      "code": "BND"
+    },
+    {
+      "a2": "BO",
+      "code": "BOB"
+    },
+    {
+      "a2": "BQ",
+      "code": "USD"
+    },
+    {
+      "a2": "BR",
+      "code": "BRL"
+    },
+    {
+      "a2": "BS",
+      "code": "BSD"
+    },
+    {
+      "a2": "BT",
+      "code": "BTN"
+    },
+    {
+      "a2": "BV",
+      "code": "NOK"
+    },
+    {
+      "a2": "BW",
+      "code": "BWP"
+    },
+    {
+      "a2": "BY",
+      "code": "BYN"
+    },
+    {
+      "a2": "BZ",
+      "code": "BZD"
+    },
+    {
+      "a2": "CA",
+      "code": "CAD"
+    },
+    {
+      "a2": "CC",
+      "code": "AUD"
+    },
+    {
+      "a2": "CD",
+      "code": "CDF"
+    },
+    {
+      "a2": "CF",
+      "code": "XAF"
+    },
+    {
+      "a2": "CG",
+      "code": "XAF"
+    },
+    {
+      "a2": "CH",
+      "code": "CHF"
+    },
+    {
+      "a2": "CI",
+      "code": "XOF"
+    },
+    {
+      "a2": "CK",
+      "code": "NZD"
+    },
+    {
+      "a2": "CL",
+      "code": "CLF"
+    },
+    {
+      "a2": "CL",
+      "code": "CLP"
+    },
+    {
+      "a2": "CM",
+      "code": "XAF"
+    },
+    {
+      "a2": "CN",
+      "code": "CNY"
+    },
+    {
+      "a2": "CO",
+      "code": "COP"
+    },
+    {
+      "a2": "CR",
+      "code": "CRC"
+    },
+    {
+      "a2": "CU",
+      "code": "CUP"
+    },
+    {
+      "a2": "CV",
+      "code": "CVE"
+    },
+    {
+      "a2": "CW",
+      "code": "XCG"
+    },
+    {
+      "a2": "CX",
+      "code": "AUD"
+    },
+    {
+      "a2": "CY",
+      "code": "EUR"
+    },
+    {
+      "a2": "CZ",
+      "code": "203"
+    },
+    {
+      "a2": "CZ",
+      "code": "CZK"
+    },
+    {
+      "a2": "DE",
+      "code": "EUR"
+    },
+    {
+      "a2": "DJ",
+      "code": "DJF"
+    },
+    {
+      "a2": "DK",
+      "code": "DKK"
+    },
+    {
+      "a2": "DM",
+      "code": "XCD"
+    },
+    {
+      "a2": "DO",
+      "code": "DOP"
+    },
+    {
+      "a2": "DZ",
+      "code": "DZD"
+    },
+    {
+      "a2": "EC",
+      "code": "USD"
+    },
+    {
+      "a2": "EE",
+      "code": "EUR"
+    },
+    {
+      "a2": "EG",
+      "code": "EGP"
+    },
+    {
+      "a2": "EH",
+      "code": "MAD"
+    },
+    {
+      "a2": "ER",
+      "code": "ERN"
+    },
+    {
+      "a2": "ES",
+      "code": "EUR"
+    },
+    {
+      "a2": "ET",
+      "code": "ETB"
+    },
+    {
+      "a2": "FI",
+      "code": "EUR"
+    },
+    {
+      "a2": "FJ",
+      "code": "FJD"
+    },
+    {
+      "a2": "FK",
+      "code": "FKP"
+    },
+    {
+      "a2": "FM",
+      "code": "USD"
+    },
+    {
+      "a2": "FO",
+      "code": "DKK"
+    },
+    {
+      "a2": "FR",
+      "code": "EUR"
+    },
+    {
+      "a2": "FR",
+      "code": "XPF"
+    },
+    {
+      "a2": "GA",
+      "code": "XAF"
+    },
+    {
+      "a2": "GB",
+      "code": "GBP"
+    },
+    {
+      "a2": "GD",
+      "code": "XCD"
+    },
+    {
+      "a2": "GE",
+      "code": "GEL"
+    },
+    {
+      "a2": "GF",
+      "code": "EUR"
+    },
+    {
+      "a2": "GG",
+      "code": "GBP"
+    },
+    {
+      "a2": "GH",
+      "code": "GHS"
+    },
+    {
+      "a2": "GI",
+      "code": "GIP"
+    },
+    {
+      "a2": "GL",
+      "code": "DKK"
+    },
+    {
+      "a2": "GM",
+      "code": "GMD"
+    },
+    {
+      "a2": "GN",
+      "code": "GNF"
+    },
+    {
+      "a2": "GP",
+      "code": "EUR"
+    },
+    {
+      "a2": "GQ",
+      "code": "XAF"
+    },
+    {
+      "a2": "GR",
+      "code": "EUR"
+    },
+    {
+      "a2": "GS",
+      "code": "GBP"
+    },
+    {
+      "a2": "GT",
+      "code": "GTQ"
+    },
+    {
+      "a2": "GU",
+      "code": "USD"
+    },
+    {
+      "a2": "GW",
+      "code": "XOF"
+    },
+    {
+      "a2": "GY",
+      "code": "GYD"
+    },
+    {
+      "a2": "HK",
+      "code": "HKD"
+    },
+    {
+      "a2": "HM",
+      "code": "AUD"
+    },
+    {
+      "a2": "HN",
+      "code": "HNL"
+    },
+    {
+      "a2": "HR",
+      "code": "EUR"
+    },
+    {
+      "a2": "HT",
+      "code": "HTG"
+    },
+    {
+      "a2": "HT",
+      "code": "USD"
+    },
+    {
+      "a2": "HU",
+      "code": "HUF"
+    },
+    {
+      "a2": "ID",
+      "code": "IDR"
+    },
+    {
+      "a2": "IE",
+      "code": "EUR"
+    },
+    {
+      "a2": "IL",
+      "code": "ILS"
+    },
+    {
+      "a2": "IM",
+      "code": "GBP"
+    },
+    {
+      "a2": "IN",
+      "code": "INR"
+    },
+    {
+      "a2": "IO",
+      "code": "GBP"
+    },
+    {
+      "a2": "IO",
+      "code": "USD"
+    },
+    {
+      "a2": "IQ",
+      "code": "IQD"
+    },
+    {
+      "a2": "IR",
+      "code": "IRR"
+    },
+    {
+      "a2": "IS",
+      "code": "ISK"
+    },
+    {
+      "a2": "IT",
+      "code": "EUR"
+    },
+    {
+      "a2": "JE",
+      "code": "GBP"
+    },
+    {
+      "a2": "JM",
+      "code": "JMD"
+    },
+    {
+      "a2": "JO",
+      "code": "JOD"
+    },
+    {
+      "a2": "JP",
+      "code": "JPY"
+    },
+    {
+      "a2": "KE",
+      "code": "KES"
+    },
+    {
+      "a2": "KG",
+      "code": "KGS"
+    },
+    {
+      "a2": "KH",
+      "code": "KHR"
+    },
+    {
+      "a2": "KI",
+      "code": "AUD"
+    },
+    {
+      "a2": "KM",
+      "code": "KMF"
+    },
+    {
+      "a2": "KN",
+      "code": "XCD"
+    },
+    {
+      "a2": "KP",
+      "code": "KPW"
+    },
+    {
+      "a2": "KR",
+      "code": "KRW"
+    },
+    {
+      "a2": "KW",
+      "code": "KWD"
+    },
+    {
+      "a2": "KY",
+      "code": "KYD"
+    },
+    {
+      "a2": "KZ",
+      "code": "KZT"
+    },
+    {
+      "a2": "LA",
+      "code": "LAK"
+    },
+    {
+      "a2": "LB",
+      "code": "LBP"
+    },
+    {
+      "a2": "LC",
+      "code": "XCD"
+    },
+    {
+      "a2": "LI",
+      "code": "CHF"
+    },
+    {
+      "a2": "LK",
+      "code": "LKR"
+    },
+    {
+      "a2": "LR",
+      "code": "LRD"
+    },
+    {
+      "a2": "LR",
+      "code": "USD"
+    },
+    {
+      "a2": "LS",
+      "code": "LSL"
+    },
+    {
+      "a2": "LS",
+      "code": "ZAR"
+    },
+    {
+      "a2": "LT",
+      "code": "EUR"
+    },
+    {
+      "a2": "LT",
+      "code": "LTT"
+    },
+    {
+      "a2": "LU",
+      "code": "EUR"
+    },
+    {
+      "a2": "LV",
+      "code": "EUR"
+    },
+    {
+      "a2": "LY",
+      "code": "LYD"
+    },
+    {
+      "a2": "MA",
+      "code": "MAD"
+    },
+    {
+      "a2": "MC",
+      "code": "EUR"
+    },
+    {
+      "a2": "MD",
+      "code": "MDL"
+    },
+    {
+      "a2": "ME",
+      "code": "EUR"
+    },
+    {
+      "a2": "MF",
+      "code": "EUR"
+    },
+    {
+      "a2": "MG",
+      "code": "MGA"
+    },
+    {
+      "a2": "MH",
+      "code": "USD"
+    },
+    {
+      "a2": "MK",
+      "code": "MKD"
+    },
+    {
+      "a2": "ML",
+      "code": "XOF"
+    },
+    {
+      "a2": "MM",
+      "code": "MMK"
+    },
+    {
+      "a2": "MN",
+      "code": "MNT"
+    },
+    {
+      "a2": "MO",
+      "code": "HKD"
+    },
+    {
+      "a2": "MO",
+      "code": "MOP"
+    },
+    {
+      "a2": "MP",
+      "code": "USD"
+    },
+    {
+      "a2": "MQ",
+      "code": "EUR"
+    },
+    {
+      "a2": "MR",
+      "code": "MRU"
+    },
+    {
+      "a2": "MS",
+      "code": "XCD"
+    },
+    {
+      "a2": "MT",
+      "code": "EUR"
+    },
+    {
+      "a2": "MU",
+      "code": "MUR"
+    },
+    {
+      "a2": "MV",
+      "code": "MVR"
+    },
+    {
+      "a2": "MW",
+      "code": "MWK"
+    },
+    {
+      "a2": "MX",
+      "code": "MXN"
+    },
+    {
+      "a2": "MY",
+      "code": "MYR"
+    },
+    {
+      "a2": "MZ",
+      "code": "MZN"
+    },
+    {
+      "a2": "NA",
+      "code": "NAD"
+    },
+    {
+      "a2": "NA",
+      "code": "ZAR"
+    },
+    {
+      "a2": "NC",
+      "code": "XPF"
+    },
+    {
+      "a2": "NE",
+      "code": "XOF"
+    },
+    {
+      "a2": "NF",
+      "code": "AUD"
+    },
+    {
+      "a2": "NG",
+      "code": "NGN"
+    },
+    {
+      "a2": "NI",
+      "code": "NIO"
+    },
+    {
+      "a2": "NL",
+      "code": "AWG"
+    },
+    {
+      "a2": "NL",
+      "code": "EUR"
+    },
+    {
+      "a2": "NL",
+      "code": "USD"
+    },
+    {
+      "a2": "NL",
+      "code": "XCG"
+    },
+    {
+      "a2": "NO",
+      "code": "NOK"
+    },
+    {
+      "a2": "NP",
+      "code": "NPR"
+    },
+    {
+      "a2": "NR",
+      "code": "AUD"
+    },
+    {
+      "a2": "NU",
+      "code": "NZD"
+    },
+    {
+      "a2": "NZ",
+      "code": "NZD"
+    },
+    {
+      "a2": "OM",
+      "code": "OMR"
+    },
+    {
+      "a2": "PA",
+      "code": "PAB"
+    },
+    {
+      "a2": "PA",
+      "code": "USD"
+    },
+    {
+      "a2": "PE",
+      "code": "PEN"
+    },
+    {
+      "a2": "PF",
+      "code": "XPF"
+    },
+    {
+      "a2": "PG",
+      "code": "PGK"
+    },
+    {
+      "a2": "PH",
+      "code": "PHP"
+    },
+    {
+      "a2": "PK",
+      "code": "PKR"
+    },
+    {
+      "a2": "PL",
+      "code": "PLN"
+    },
+    {
+      "a2": "PL",
+      "code": "PLZ"
+    },
+    {
+      "a2": "PM",
+      "code": "EUR"
+    },
+    {
+      "a2": "PN",
+      "code": "NZD"
+    },
+    {
+      "a2": "PR",
+      "code": "USD"
+    },
+    {
+      "a2": "PS",
+      "code": "EGP"
+    },
+    {
+      "a2": "PS",
+      "code": "ILS"
+    },
+    {
+      "a2": "PS",
+      "code": "JOD"
+    },
+    {
+      "a2": "PT",
+      "code": "EUR"
+    },
+    {
+      "a2": "PW",
+      "code": "USD"
+    },
+    {
+      "a2": "PY",
+      "code": "PYG"
+    },
+    {
+      "a2": "QA",
+      "code": "QAR"
+    },
+    {
+      "a2": "RE",
+      "code": "EUR"
+    },
+    {
+      "a2": "RE",
+      "code": "FRF"
+    },
+    {
+      "a2": "RO",
+      "code": "RON"
+    },
+    {
+      "a2": "RS",
+      "code": "RSD"
+    },
+    {
+      "a2": "RU",
+      "code": "RUB"
+    },
+    {
+      "a2": "RW",
+      "code": "RWF"
+    },
+    {
+      "a2": "SA",
+      "code": "SAR"
+    },
+    {
+      "a2": "SB",
+      "code": "SBD"
+    },
+    {
+      "a2": "SC",
+      "code": "SCR"
+    },
+    {
+      "a2": "SD",
+      "code": "SDG"
+    },
+    {
+      "a2": "SE",
+      "code": "SEK"
+    },
+    {
+      "a2": "SG",
+      "code": "SGD"
+    },
+    {
+      "a2": "SH",
+      "code": "GBP"
+    },
+    {
+      "a2": "SH",
+      "code": "SHP"
+    },
+    {
+      "a2": "SI",
+      "code": "EUR"
+    },
+    {
+      "a2": "SJ",
+      "code": "NOK"
+    },
+    {
+      "a2": "SK",
+      "code": "EUR"
+    },
+    {
+      "a2": "SL",
+      "code": "SLE"
+    },
+    {
+      "a2": "SM",
+      "code": "EUR"
+    },
+    {
+      "a2": "SN",
+      "code": "XOF"
+    },
+    {
+      "a2": "SO",
+      "code": "SOS"
+    },
+    {
+      "a2": "SR",
+      "code": "SRD"
+    },
+    {
+      "a2": "SS",
+      "code": "SSP"
+    },
+    {
+      "a2": "ST",
+      "code": "STN"
+    },
+    {
+      "a2": "SV",
+      "code": "USD"
+    },
+    {
+      "a2": "SX",
+      "code": "XCG"
+    },
+    {
+      "a2": "SY",
+      "code": "SYP"
+    },
+    {
+      "a2": "SZ",
+      "code": "SZL"
+    },
+    {
+      "a2": "TA",
+      "code": "GBP"
+    },
+    {
+      "a2": "TC",
+      "code": "USD"
+    },
+    {
+      "a2": "TD",
+      "code": "XAF"
+    },
+    {
+      "a2": "TF",
+      "code": "EUR"
+    },
+    {
+      "a2": "TG",
+      "code": "XOF"
+    },
+    {
+      "a2": "TH",
+      "code": "THB"
+    },
+    {
+      "a2": "TJ",
+      "code": "TJS"
+    },
+    {
+      "a2": "TK",
+      "code": "NZD"
+    },
+    {
+      "a2": "TL",
+      "code": "USD"
+    },
+    {
+      "a2": "TM",
+      "code": "TMT"
+    },
+    {
+      "a2": "TN",
+      "code": "TND"
+    },
+    {
+      "a2": "TO",
+      "code": "TOP"
+    },
+    {
+      "a2": "TR",
+      "code": "TRY"
+    },
+    {
+      "a2": "TT",
+      "code": "TTD"
+    },
+    {
+      "a2": "TV",
+      "code": "AUD"
+    },
+    {
+      "a2": "TW",
+      "code": "TWD"
+    },
+    {
+      "a2": "TZ",
+      "code": "TZS"
+    },
+    {
+      "a2": "UA",
+      "code": "UAH"
+    },
+    {
+      "a2": "UG",
+      "code": "UGX"
+    },
+    {
+      "a2": "UM",
+      "code": "USD"
+    },
+    {
+      "a2": "US",
+      "code": "USD"
+    },
+    {
+      "a2": "UY",
+      "code": "UYU"
+    },
+    {
+      "a2": "UZ",
+      "code": "UZS"
+    },
+    {
+      "a2": "VA",
+      "code": "EUR"
+    },
+    {
+      "a2": "VC",
+      "code": "XCD"
+    },
+    {
+      "a2": "VE",
+      "code": "VED"
+    },
+    {
+      "a2": "VE",
+      "code": "VES"
+    },
+    {
+      "a2": "VG",
+      "code": "USD"
+    },
+    {
+      "a2": "VI",
+      "code": "USD"
+    },
+    {
+      "a2": "VN",
+      "code": "VND"
+    },
+    {
+      "a2": "VU",
+      "code": "VUV"
+    },
+    {
+      "a2": "WF",
+      "code": "XPF"
+    },
+    {
+      "a2": "WS",
+      "code": "WST"
+    },
+    {
+      "a2": "XK",
+      "code": "EUR"
+    },
+    {
+      "a2": "YE",
+      "code": "YER"
+    },
+    {
+      "a2": "YT",
+      "code": "EUR"
+    },
+    {
+      "a2": "ZA",
+      "code": "ZAR"
+    },
+    {
+      "a2": "ZM",
+      "code": "ZMW"
+    },
+    {
+      "a2": "ZW",
+      "code": "AUD"
+    },
+    {
+      "a2": "ZW",
+      "code": "CNY"
+    },
+    {
+      "a2": "ZW",
+      "code": "EUR"
+    },
+    {
+      "a2": "ZW",
+      "code": "GBP"
+    },
+    {
+      "a2": "ZW",
+      "code": "INR"
+    },
+    {
+      "a2": "ZW",
+      "code": "JPY"
+    },
+    {
+      "a2": "ZW",
+      "code": "USD"
+    },
+    {
+      "a2": "ZW",
+      "code": "ZAR"
+    },
+    {
+      "a2": "ZW",
+      "code": "ZWD"
+    },
+    {
+      "a2": "ZW",
+      "code": "ZWG"
+    },
+    {
+      "a2": "ZW",
+      "code": "ZWL"
+    },
+    {
+      "a2": "ZW",
+      "code": "ZWN"
+    },
+    {
+      "a2": "ZW",
+      "code": "ZWR"
+    }
+  ]
+}

@@ -42,10 +42,14 @@
 - เยเมน: ซานา (เมืองหลวงตามรัฐธรรมนูญ ส่วนเอเดนเป็นที่ทำการชั่วคราว)
 - แอฟริกาใต้: พริทอเรีย (ที่ตั้งฝ่ายบริหาร ประเทศนี้มีเมืองหลวงสามเมือง)
 
-**ไม่แสดงเมืองหลวง**
+**ไม่แสดงเมืองหลวง** (แถวเวลายังอยู่ ใช้คำว่า "เวลาท้องถิ่น")
 
 - อิสราเอล: สถานะของเยรูซาเลมเป็นข้อพิพาทระหว่างประเทศ
 - ดินแดนปาเลสไตน์: Wikidata ให้ทั้งรอมัลลอฮ์และเยรูซาเลมตะวันออก
+
+**เจ้าของยืนยันแล้ว**
+
+- อิเควทอเรียลกินี: เมืองหลวงคือซิวดัดเดลาปัซ ตามกฤษฎีกา 2 ม.ค. 2026
 
 **เขตเวลาที่ระบุเอง**
 
@@ -80,17 +84,169 @@
 **ธนาคารกลางหรือผู้ออกเงิน**
 
 - SHP: Wikidata ให้ Bank of St. Helena ซึ่งเป็นธนาคารพาณิชย์ จึงไม่แน่ใจว่าเป็นผู้ออกเงิน จึงซ่อนแถวนี้
-- SAR: Wikidata ยังใช้ชื่อเดิม "องค์การเงินตราซาอุดีอาระเบีย" แต่เปลี่ยนเป็น Saudi Central Bank แล้วเมื่อปี 2020
+- SAR: Wikidata ยังใช้ชื่อเดิม "องค์การเงินตราซาอุดีอาระเบีย"
 
-**ธนาคารกลางที่ไม่มีชื่อไทยใน Wikidata (132) ใช้ชื่ออังกฤษแทน**
+## ชื่อไทยของธนาคารกลางที่ร่างไว้ให้ตรวจ
 
-AED: Central Bank of the United Arab Emirates · AFN: Da Afghanistan Bank · ALL: Bank of Albania · AMD: Central Bank of Armenia · ARS: Central Bank of Argentina · AUD: Reserve Bank of Australia · AWG: Central Bank of Aruba · AZN: Central Bank of Azerbaijan · BAM: Central Bank of Bosnia and Herzegovina · BBD: Central Bank of Barbados · BDT: Bangladesh Bank · BHD: Central Bank of Bahrain · BIF: Bank of the Republic of Burundi · BMD: Bermuda Monetary Authority · BND: Brunei Darussalam Central Bank · BOB: Central Bank of Bolivia · BRL: Central Bank of Brazil · BSD: Central Bank of The Bahamas · BTN: Royal Monetary Authority of Bhutan · BWP: Bank of Botswana · BYN: National Bank of the Republic of Belarus · BZD: Central Bank of Belize · CDF: Central Bank of Congo · CLP: Central Bank of Chile · COP: Banco de la República · CRC: Central Bank of Costa Rica · CUP: Central Bank of Cuba · CVE: Bank of Cape Verde · CZK: Czech National Bank · DJF: Central Bank of Djibouti · DKK: Danmarks Nationalbank · DOP: Central Bank of the Dominican Republic · DZD: Bank of Algeria · EGP: Central Bank of Egypt · ERN: Bank of Eritrea · ETB: National Bank of Ethiopia · FJD: Reserve Bank of Fiji · FKP: Falkland Island Commissioners of Currency · GEL: National Bank of Georgia · GHS: Bank of Ghana · GIP: Government of Gibraltar · GMD: Central Bank of The Gambia · GNF: Central Bank of the Republic of Guinea · GTQ: Bank of Guatemala · GYD: Bank of Guyana · HNL: Central Bank of Honduras · HTG: Bank of the Republic of Haiti · HUF: Hungarian National Bank · ILS: Bank of Israel · IQD: Central Bank of Iraq · IRR: Central Bank of Iran · ISK: Central Bank of Iceland · JMD: Bank of Jamaica · JOD: Central Bank of Jordan · KES: Central Bank of Kenya · KGS: National Bank of the Kyrgyz Republic · KMF: Central Bank of the Comoros · KWD: Central Bank of Kuwait · KYD: Cayman Islands Monetary Authority · KZT: National Bank of Kazakhstan · LBP: Banque du Liban · LKR: Central Bank of Sri Lanka · LRD: Central Bank of Liberia · LSL: Central Bank of Lesotho · LYD: Central Bank of Libya · MAD: Bank Al-Maghrib · MDL: National Bank of Moldova · MGA: Central Bank of Madagascar · MKD: National Bank of North Macedonia · MMK: Central Bank of Myanmar · MNT: Bank of Mongolia · MRU: Central Bank of Mauritania · MUR: Bank of Mauritius · MVR: Maldives Monetary Authority · MWK: Reserve Bank of Malawi · MXN: Bank of Mexico · MYR: Bank Negara Malaysia · MZN: Bank of Mozambique · NAD: Bank of Namibia · NGN: Central Bank of Nigeria · NOK: Norges Bank · NPR: Nepal Rastra Bank · NZD: Reserve Bank of New Zealand · OMR: Central Bank of Oman · PAB: National Bank of Panama · PEN: Central Reserve Bank of Peru · PGK: Bank of Papua New Guinea · PHP: Bangko Sentral ng Pilipinas · PKR: State Bank of Pakistan · PLN: Narodowy Bank Polski · PYG: Central Bank of Paraguay · QAR: Qatar Central Bank · RON: National Bank of Romania · RSD: National Bank of Serbia · RUB: Central Bank of Russia · RWF: National Bank of Rwanda · SAR: Saudi Central Bank · SBD: Central Bank of Solomon Islands · SCR: Central Bank of Seychelles · SDG: Bank of Sudan · SEK: Sveriges Riksbank · SLE: Bank of Sierra Leone · SOS: Central Bank of Somalia · SRD: Centrale Bank van Suriname · SSP: Bank of South Sudan · STN: Central Bank of São Tomé and Príncipe · SYP: Central Bank of Syria · SZL: Central Bank of Eswatini · TJS: National Bank of Tajikistan · TMT: Central Bank of Turkmenistan · TND: Central Bank of Tunisia · TOP: National Reserve Bank of Tonga · TRY: Central Bank of the Republic of Turkey · TTD: Central Bank of Trinidad and Tobago · TWD: Central Bank of the Republic of China · TZS: Bank of Tanzania · UAH: National Bank of Ukraine · UGX: Bank of Uganda · UYU: Central Bank of Uruguay · UZS: Central Bank of Uzbekistan · VES: Central Bank of Venezuela · VUV: Reserve Bank of Vanuatu · WST: Central Bank of Samoa · XAF: Bank of Central African States · XCD: Eastern Caribbean Central Bank · XCG: Central Bank of Curaçao and Sint Maarten · XOF: Central Bank of West African States · XPF: Institut d'émission d'outre-mer · YER: Central Bank of Yemen · ZAR: South African Reserve Bank · ZMW: Bank of Zambia · ZWG: Reserve Bank of Zimbabwe
+แก้ชื่อที่ `BANK_THAI` ใน `scripts/overrides.mjs`
+
+**⚠️ ไม่แน่ใจ (9)** เว็บใช้ชื่ออังกฤษไปก่อนจนกว่าจะตรวจ
+
+| สกุล    | ไทย                              | อังกฤษ                                     | หมายเหตุ                                                                              |
+| ------ | -------------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------ |
+| ⚠️ BMD | องค์การเงินตราเบอร์มิวดา             | Bermuda Monetary Authority                | ชื่อจริงคือ Monetary Authority จึงแปลแบบเดียวกับฮ่องกงและสิงคโปร์ หรือจะใช้ "ธนาคารกลางเบอร์มิวดา" |
+| ⚠️ BTN | องค์การเงินตราแห่งภูฏาน              | Royal Monetary Authority of Bhutan        | ชื่อจริงคือ Royal Monetary Authority หรือจะใช้ "ธนาคารกลางภูฏาน"                            |
+| ⚠️ CDF | ธนาคารกลางคองโก                  | Central Bank of Congo                     | ไม่ได้ระบุว่าเป็นคองโกไหน (นี่คือคองโก - กินชาซา)                                             |
+| ⚠️ FKP | คณะกรรมาธิการเงินตราหมู่เกาะฟอล์กแลนด์ | Falkland Island Commissioners of Currency | แปลเอง ไม่พบชื่อไทยที่ใช้กัน                                                                |
+| ⚠️ KYD | องค์การเงินตราหมู่เกาะเคย์แมน         | Cayman Islands Monetary Authority         | ชื่อจริงคือ Monetary Authority หรือจะใช้ "ธนาคารกลางหมู่เกาะเคย์แมน"                          |
+| ⚠️ MVR | องค์การเงินตรามัลดีฟส์                | Maldives Monetary Authority               | ชื่อจริงคือ Monetary Authority หรือจะใช้ "ธนาคารกลางมัลดีฟส์"                                 |
+| ⚠️ PAB | ธนาคารแห่งชาติปานามา               | National Bank of Panama                   | เป็นธนาคารของรัฐ ปานามาไม่มีธนาคารกลาง                                                   |
+| ⚠️ TWD | ธนาคารกลางไต้หวัน                  | Central Bank of the Republic of China     | ชื่อทางการคือธนาคารกลางสาธารณรัฐจีน (ไต้หวัน)                                               |
+| ⚠️ XPF | สถาบันผู้ออกเงินโพ้นทะเล (IEOM)       | Institut d'émission d'outre-mer           | แปลเอง ไม่พบชื่อไทยที่ใช้กัน                                                                |
+
+**ชื่อจาก Wikidata ที่ไม่เข้ารูปแบบเดียวกับที่เหลือ (6)** ใช้อยู่ตอนนี้
+
+| สกุล | ไทย                                      | อังกฤษ                                                     | หมายเหตุ                           |
+| --- | ---------------------------------------- | --------------------------------------------------------- | --------------------------------- |
+| AOA | ธนาคารแห่งชาติแองโกลา                      | National Bank of Angola                                   | หรือ "ธนาคารกลางแองโกลา"           |
+| CAD | ธนาคารแห่งประเทศแคนาดา                    | Bank of Canada                                            | หรือ "ธนาคารกลางแคนาดา (BoC)"      |
+| CHF | ธนาคารแห่งชาติสวิส                          | Swiss National Bank                                       | หรือ "ธนาคารกลางสวิตเซอร์แลนด์ (SNB)" |
+| IDR | ธนาคารประเทศอินโดนีเซีย                     | Bank Indonesia                                            | หรือ "ธนาคารกลางอินโดนีเซีย (BI)"     |
+| INR | ธนาคารสำรองอินเดีย                         | Reserve Bank of India                                     | หรือ "ธนาคารกลางอินเดีย (RBI)"       |
+| KPW | ธนาคารกลางสาธารณรัฐประชาธิปไตยประชาชนเกาหลี | Central Bank of the Democratic People's Republic of Korea | ยาวมาก หรือ "ธนาคารกลางเกาหลีเหนือ"  |
+
+**ร่างตามรูปแบบ (123)** ใช้อยู่ตอนนี้
+
+| สกุล | ไทย                                 | อังกฤษ                                    | หมายเหตุ |
+| --- | ----------------------------------- | ---------------------------------------- | ------- |
+| AED | ธนาคารกลางสหรัฐอาหรับเอมิเรตส์          | Central Bank of the United Arab Emirates |         |
+| AFN | ธนาคารกลางอัฟกานิสถาน                 | Da Afghanistan Bank                      |         |
+| ALL | ธนาคารกลางแอลเบเนีย                  | Bank of Albania                          |         |
+| AMD | ธนาคารกลางอาร์เมเนีย                  | Central Bank of Armenia                  |         |
+| ARS | ธนาคารกลางอาร์เจนตินา                 | Central Bank of Argentina                |         |
+| AUD | ธนาคารกลางออสเตรเลีย (RBA)           | Reserve Bank of Australia                |         |
+| AWG | ธนาคารกลางอารูบา                     | Central Bank of Aruba                    |         |
+| AZN | ธนาคารกลางอาเซอร์ไบจาน               | Central Bank of Azerbaijan               |         |
+| BAM | ธนาคารกลางบอสเนียและเฮอร์เซโกวีนา      | Central Bank of Bosnia and Herzegovina   |         |
+| BBD | ธนาคารกลางบาร์เบโดส                  | Central Bank of Barbados                 |         |
+| BDT | ธนาคารกลางบังกลาเทศ                  | Bangladesh Bank                          |         |
+| BHD | ธนาคารกลางบาห์เรน                    | Central Bank of Bahrain                  |         |
+| BIF | ธนาคารกลางบุรุนดี                      | Bank of the Republic of Burundi          |         |
+| BND | ธนาคารกลางบรูไน                      | Brunei Darussalam Central Bank           |         |
+| BOB | ธนาคารกลางโบลิเวีย                    | Central Bank of Bolivia                  |         |
+| BRL | ธนาคารกลางบราซิล                     | Central Bank of Brazil                   |         |
+| BSD | ธนาคารกลางบาฮามาส                   | Central Bank of The Bahamas              |         |
+| BWP | ธนาคารกลางบอตสวานา                  | Bank of Botswana                         |         |
+| BYN | ธนาคารกลางเบลารุส                    | National Bank of the Republic of Belarus |         |
+| BZD | ธนาคารกลางเบลีซ                      | Central Bank of Belize                   |         |
+| CLP | ธนาคารกลางชิลี                        | Central Bank of Chile                    |         |
+| COP | ธนาคารกลางโคลอมเบีย                  | Banco de la República                    |         |
+| CRC | ธนาคารกลางคอสตาริกา                  | Central Bank of Costa Rica               |         |
+| CUP | ธนาคารกลางคิวบา                      | Central Bank of Cuba                     |         |
+| CVE | ธนาคารกลางเคปเวิร์ด                   | Bank of Cape Verde                       |         |
+| CZK | ธนาคารกลางเช็ก                       | Czech National Bank                      |         |
+| DJF | ธนาคารกลางจิบูตี                       | Central Bank of Djibouti                 |         |
+| DKK | ธนาคารกลางเดนมาร์ก                   | Danmarks Nationalbank                    |         |
+| DOP | ธนาคารกลางสาธารณรัฐโดมินิกัน            | Central Bank of the Dominican Republic   |         |
+| DZD | ธนาคารกลางแอลจีเรีย                   | Bank of Algeria                          |         |
+| EGP | ธนาคารกลางอียิปต์                      | Central Bank of Egypt                    |         |
+| ERN | ธนาคารกลางเอริเทรีย                   | Bank of Eritrea                          |         |
+| ETB | ธนาคารกลางเอธิโอเปีย                  | National Bank of Ethiopia                |         |
+| FJD | ธนาคารกลางฟิจิ                        | Reserve Bank of Fiji                     |         |
+| GEL | ธนาคารกลางจอร์เจีย                    | National Bank of Georgia                 |         |
+| GHS | ธนาคารกลางกานา                      | Bank of Ghana                            |         |
+| GIP | รัฐบาลยิบรอลตาร์                       | Government of Gibraltar                  |         |
+| GMD | ธนาคารกลางแกมเบีย                    | Central Bank of The Gambia               |         |
+| GNF | ธนาคารกลางกินี                        | Central Bank of the Republic of Guinea   |         |
+| GTQ | ธนาคารกลางกัวเตมาลา                  | Bank of Guatemala                        |         |
+| GYD | ธนาคารกลางกายอานา                   | Bank of Guyana                           |         |
+| HNL | ธนาคารกลางฮอนดูรัส                    | Central Bank of Honduras                 |         |
+| HTG | ธนาคารกลางเฮติ                       | Bank of the Republic of Haiti            |         |
+| HUF | ธนาคารกลางฮังการี                     | Hungarian National Bank                  |         |
+| ILS | ธนาคารกลางอิสราเอล                   | Bank of Israel                           |         |
+| IQD | ธนาคารกลางอิรัก                       | Central Bank of Iraq                     |         |
+| IRR | ธนาคารกลางอิหร่าน                     | Central Bank of Iran                     |         |
+| ISK | ธนาคารกลางไอซ์แลนด์                   | Central Bank of Iceland                  |         |
+| JMD | ธนาคารกลางจาเมกา                    | Bank of Jamaica                          |         |
+| JOD | ธนาคารกลางจอร์แดน                    | Central Bank of Jordan                   |         |
+| KES | ธนาคารกลางเคนยา                     | Central Bank of Kenya                    |         |
+| KGS | ธนาคารกลางคีร์กีซสถาน                  | National Bank of the Kyrgyz Republic     |         |
+| KMF | ธนาคารกลางคอโมโรส                   | Central Bank of the Comoros              |         |
+| KWD | ธนาคารกลางคูเวต                      | Central Bank of Kuwait                   |         |
+| KZT | ธนาคารกลางคาซัคสถาน                  | National Bank of Kazakhstan              |         |
+| LBP | ธนาคารกลางเลบานอน                   | Banque du Liban                          |         |
+| LKR | ธนาคารกลางศรีลังกา                    | Central Bank of Sri Lanka                |         |
+| LRD | ธนาคารกลางไลบีเรีย                    | Central Bank of Liberia                  |         |
+| LSL | ธนาคารกลางเลโซโท                    | Central Bank of Lesotho                  |         |
+| LYD | ธนาคารกลางลิเบีย                      | Central Bank of Libya                    |         |
+| MAD | ธนาคารกลางโมร็อกโก                   | Bank Al-Maghrib                          |         |
+| MDL | ธนาคารกลางมอลโดวา                   | National Bank of Moldova                 |         |
+| MGA | ธนาคารกลางมาดากัสการ์                 | Central Bank of Madagascar               |         |
+| MKD | ธนาคารกลางมาซิโดเนียเหนือ              | National Bank of North Macedonia         |         |
+| MMK | ธนาคารกลางเมียนมา                    | Central Bank of Myanmar                  |         |
+| MNT | ธนาคารกลางมองโกเลีย                  | Bank of Mongolia                         |         |
+| MRU | ธนาคารกลางมอริเตเนีย                  | Central Bank of Mauritania               |         |
+| MUR | ธนาคารกลางมอริเชียส                   | Bank of Mauritius                        |         |
+| MWK | ธนาคารกลางมาลาวี                     | Reserve Bank of Malawi                   |         |
+| MXN | ธนาคารกลางเม็กซิโก                    | Bank of Mexico                           |         |
+| MYR | ธนาคารกลางมาเลเซีย (BNM)             | Bank Negara Malaysia                     |         |
+| MZN | ธนาคารกลางโมซัมบิก                    | Bank of Mozambique                       |         |
+| NAD | ธนาคารกลางนามิเบีย                    | Bank of Namibia                          |         |
+| NGN | ธนาคารกลางไนจีเรีย                    | Central Bank of Nigeria                  |         |
+| NOK | ธนาคารกลางนอร์เวย์                    | Norges Bank                              |         |
+| NPR | ธนาคารกลางเนปาล                     | Nepal Rastra Bank                        |         |
+| NZD | ธนาคารกลางนิวซีแลนด์ (RBNZ)            | Reserve Bank of New Zealand              |         |
+| OMR | ธนาคารกลางโอมาน                     | Central Bank of Oman                     |         |
+| PEN | ธนาคารกลางเปรู                       | Central Reserve Bank of Peru             |         |
+| PGK | ธนาคารกลางปาปัวนิวกินี                  | Bank of Papua New Guinea                 |         |
+| PHP | ธนาคารกลางฟิลิปปินส์ (BSP)              | Bangko Sentral ng Pilipinas              |         |
+| PKR | ธนาคารกลางปากีสถาน                   | State Bank of Pakistan                   |         |
+| PLN | ธนาคารกลางโปแลนด์                    | Narodowy Bank Polski                     |         |
+| PYG | ธนาคารกลางปารากวัย                   | Central Bank of Paraguay                 |         |
+| QAR | ธนาคารกลางกาตาร์                     | Qatar Central Bank                       |         |
+| RON | ธนาคารกลางโรมาเนีย                   | National Bank of Romania                 |         |
+| RSD | ธนาคารกลางเซอร์เบีย                   | National Bank of Serbia                  |         |
+| RUB | ธนาคารกลางรัสเซีย                     | Central Bank of Russia                   |         |
+| RWF | ธนาคารกลางรวันดา                     | National Bank of Rwanda                  |         |
+| SAR | ธนาคารกลางซาอุดีอาระเบีย (SAMA)        | Saudi Central Bank                       |         |
+| SBD | ธนาคารกลางหมู่เกาะโซโลมอน             | Central Bank of Solomon Islands          |         |
+| SCR | ธนาคารกลางเซเชลส์                    | Central Bank of Seychelles               |         |
+| SDG | ธนาคารกลางซูดาน                      | Bank of Sudan                            |         |
+| SEK | ธนาคารกลางสวีเดน                     | Sveriges Riksbank                        |         |
+| SLE | ธนาคารกลางเซียร์ราลีโอน                | Bank of Sierra Leone                     |         |
+| SOS | ธนาคารกลางโซมาเลีย                   | Central Bank of Somalia                  |         |
+| SRD | ธนาคารกลางซูรินาเม                    | Centrale Bank van Suriname               |         |
+| SSP | ธนาคารกลางซูดานใต้                    | Bank of South Sudan                      |         |
+| STN | ธนาคารกลางเซาตูเมและปรินซิปี            | Central Bank of São Tomé and Príncipe    |         |
+| SYP | ธนาคารกลางซีเรีย                      | Central Bank of Syria                    |         |
+| SZL | ธนาคารกลางเอสวาตีนี                   | Central Bank of Eswatini                 |         |
+| TJS | ธนาคารกลางทาจิกิสถาน                  | National Bank of Tajikistan              |         |
+| TMT | ธนาคารกลางเติร์กเมนิสถาน               | Central Bank of Turkmenistan             |         |
+| TND | ธนาคารกลางตูนิเซีย                     | Central Bank of Tunisia                  |         |
+| TOP | ธนาคารกลางตองกา                     | National Reserve Bank of Tonga           |         |
+| TRY | ธนาคารกลางตุรกี                       | Central Bank of the Republic of Turkey   |         |
+| TTD | ธนาคารกลางตรินิแดดและโตเบโก           | Central Bank of Trinidad and Tobago      |         |
+| TZS | ธนาคารกลางแทนซาเนีย                  | Bank of Tanzania                         |         |
+| UAH | ธนาคารกลางยูเครน                     | National Bank of Ukraine                 |         |
+| UGX | ธนาคารกลางยูกันดา                     | Bank of Uganda                           |         |
+| UYU | ธนาคารกลางอุรุกวัย                     | Central Bank of Uruguay                  |         |
+| UZS | ธนาคารกลางอุซเบกิสถาน                 | Central Bank of Uzbekistan               |         |
+| VES | ธนาคารกลางเวเนซุเอลา                 | Central Bank of Venezuela                |         |
+| VUV | ธนาคารกลางวานูอาตู                    | Reserve Bank of Vanuatu                  |         |
+| WST | ธนาคารกลางซามัว                      | Central Bank of Samoa                    |         |
+| XAF | ธนาคารแห่งรัฐแอฟริกากลาง (BEAC)        | Bank of Central African States           |         |
+| XCD | ธนาคารกลางแคริบเบียนตะวันออก (ECCB)    | Eastern Caribbean Central Bank           |         |
+| XCG | ธนาคารกลางคูราเซาและซินต์มาร์เทน        | Central Bank of Curaçao and Sint Maarten |         |
+| XOF | ธนาคารกลางแห่งรัฐแอฟริกาตะวันตก (BCEAO) | Central Bank of West African States      |         |
+| YER | ธนาคารกลางเยเมน                     | Central Bank of Yemen                    |         |
+| ZAR | ธนาคารกลางแอฟริกาใต้                  | South African Reserve Bank               |         |
+| ZMW | ธนาคารกลางแซมเบีย                    | Bank of Zambia                           |         |
+| ZWG | ธนาคารกลางซิมบับเว                    | Reserve Bank of Zimbabwe                 |         |
 
 ## น่าสงสัย ควรดูอีกที
 
 **ข้อมูลที่อาจเปลี่ยน**
 
-- อิเควทอเรียลกินี: Wikidata ระบุว่าเมืองหลวงย้ายจากมาลาโบไปซิวดัดเดลาปัซแล้ว
 - อินโดนีเซีย: Wikidata ยังให้จาการ์ตา ส่วนนูซันตาราถูกทำเครื่องหมายว่ายังไม่ใช้
 
 **CLDR กับ Wikidata ไม่ตรงกัน**
@@ -100,8 +256,3 @@ AED: Central Bank of the United Arab Emirates · AFN: Da Afghanistan Bank · ALL
 **เวลาห่างจากลองจิจูดของเมืองหลวงเกิน 2 ชั่วโมง** (อาจถูกต้อง เพราะบางประเทศเลือกเขตเวลาเอง)
 
 - ไม่มี
-
-**ใช้สกุลนี้ แต่ไม่อยู่ในกลุ่มของ demo**
-
-- EUR: หมู่เกาะโอลันด์, เซนต์บาร์เธเลมี, เซนต์มาร์ติน, แซงปีแยร์และมีเกอลง, เฟรนช์เซาเทิร์นเทร์ริทอรีส์
-- USD: บริติชอินเดียนโอเชียนเทร์ริทอรี

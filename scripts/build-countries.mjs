@@ -97,6 +97,7 @@ for (const id of [...onMap, ...O.POINT_ONLY].sort()) {
   if (name.some((n) => !n)) problems.push(`${id} ไม่มีชื่อ`);
   const c = { name };
   if (O.SHORT_NAMES[id]) c.short = O.SHORT_NAMES[id];
+  if (O.ALIASES[id]) c.alias = O.ALIASES[id];
 
   const tender = legalTender(id);
   const primary = O.PRIMARY[id]?.[0] ?? tender[0];
@@ -148,6 +149,8 @@ const symbolOf = (code) =>
     .find((p) => p.type === 'currency').value;
 
 const currencies = {};
+const drafts = [];
+const odd = [];
 for (const code of matched) {
   const users = usersOf(code);
   const home = O.HOME[code] ?? (users.length === 1 ? users[0] : alsoUsersOf(code)[0]);
@@ -163,15 +166,23 @@ for (const code of matched) {
   if (O.HIDE_BANK[code]) review.bank.push(`${code}: ${O.HIDE_BANK[code]} จึงซ่อนแถวนี้`);
   else if (O.BANKS[code]) cur.bank = O.BANKS[code];
   else if (bank) {
-    const th = O.STALE_THAI_BANK[code] ? null : (bank.bank_th ?? null);
-    cur.bank = [th, bank.bank_en];
+    const found = O.STALE_THAI_BANK[code] ? undefined : bank.bank_th;
+    const draft = O.BANK_THAI[code] ?? `ธนาคารกลาง${countries[home].name[0]}`;
+    if (!found && !/^[ก-๙ ]+( \([A-Za-z]+\))?$/.test(draft))
+      problems.push(`${code} ชื่อธนาคารแปลก: ${draft}`);
+    if (found && O.BANK_THAI[code]) problems.push(`${code} มีชื่อไทยใน Wikidata แล้ว`);
+    const unsure = O.BANK_THAI_UNSURE[code];
+    cur.bank = [found ?? (unsure ? null : draft), bank.bank_en];
+    if (!found) drafts.push([code, draft, bank.bank_en, unsure ?? '']);
+    else if (O.WIKIDATA_THAI_ODD[code])
+      odd.push([code, found, bank.bank_en, O.WIKIDATA_THAI_ODD[code]]);
   } else review.bank.push(`${name[0]} (${code}): ไม่มีข้อมูล จึงซ่อนแถวนี้`);
   if (banks[0] && homeBanks[0] && banks[0].bank !== homeBanks[0].bank && !O.BANKS[code])
     review.bank.push(
       `${code}: ผู้ออก "${banks[0].bank_en}" แต่ธนาคารกลางของ ${home} คือ "${homeBanks[0].bank_en}"`,
     );
 
-  if (O.GROUPS[code]) Object.assign(cur, O.GROUPS[code]);
+  if (O.GROUPS[code]) cur.groups = O.GROUPS[code].groups;
   currencies[code] = cur;
 }
 
@@ -186,12 +197,12 @@ for (const [id, c] of Object.entries(countries)) {
 for (const [id, c] of Object.entries(countries))
   if (c.currency && !currencies[c.currency])
     review.currency.push(`${c.name[0]} (${id}): ${c.currency} ไม่มีเรต`);
-const outsideGroups = {};
 for (const [code, { groups }] of Object.entries(O.GROUPS)) {
   const listed = groups.flatMap((g) => g.ids);
   for (const id of listed)
     if (countries[id]?.currency !== code) problems.push(`${id} อยู่ในกลุ่ม ${code} แต่ข้อมูลไม่ตรง`);
-  outsideGroups[code] = usersOf(code).filter((id) => !listed.includes(id));
+  for (const id of usersOf(code))
+    if (!listed.includes(id)) problems.push(`${id} ใช้ ${code} แต่ไม่อยู่ในกลุ่มไหน`);
 }
 const mismatch = Object.entries(countries).flatMap(([id, c]) => {
   const wd = [...new Set(wikidata.currencies.filter((r) => r.a2 === id).map((r) => r.code))];
@@ -218,7 +229,13 @@ writeFileSync(
 const n = (id) => countries[id].name[0];
 const list = (items) => (items.length ? items.map((x) => `- ${x}`).join('\n') : '- ไม่มี');
 const byType = (t) => api.currencies.filter((c) => c.type === t).map((c) => c.code);
-const noThaiBank = Object.entries(currencies).filter(([, c]) => c.bank && !c.bank[0]);
+const table = (rows) =>
+  [
+    '| สกุล | ไทย | อังกฤษ | หมายเหตุ |',
+    '|---|---|---|---|',
+    ...rows.map((r) => `| ${r.join(' | ')} |`),
+  ].join('\n');
+const unsure = drafts.filter((d) => d[3]);
 writeFileSync(
   new URL('docs/data-review.md', root),
   `# รายการข้อมูลที่ต้องตรวจ
@@ -247,9 +264,13 @@ ${list(Object.entries(O.PRIMARY).map(([id, [code, why]]) => `${n(id)}: สกุ
 
 ${list(Object.entries(O.CAPITALS).map(([id, [cap, why]]) => `${n(id)}: ${countries[id].capital[0] ?? cap} (${why})`))}
 
-**ไม่แสดงเมืองหลวง**
+**ไม่แสดงเมืองหลวง** (แถวเวลายังอยู่ ใช้คำว่า "เวลาท้องถิ่น")
 
 ${list(Object.entries(O.HIDE_CAPITAL).map(([id, why]) => `${n(id)}: ${why}`))}
+
+**เจ้าของยืนยันแล้ว**
+
+${list(Object.entries(O.CONFIRMED).map(([id, why]) => `${n(id)}: ${why}`))}
 
 **เขตเวลาที่ระบุเอง**
 
@@ -273,9 +294,21 @@ ${list(review.currency)}
 
 ${list([...review.bank, ...Object.entries(O.STALE_THAI_BANK).map(([c, why]) => `${c}: ${why}`)])}
 
-**ธนาคารกลางที่ไม่มีชื่อไทยใน Wikidata (${noThaiBank.length}) ใช้ชื่ออังกฤษแทน**
+## ชื่อไทยของธนาคารกลางที่ร่างไว้ให้ตรวจ
 
-${noThaiBank.map(([c, { bank }]) => `${c}: ${bank[1]}`).join(' · ')}
+แก้ชื่อที่ \`BANK_THAI\` ใน \`scripts/overrides.mjs\`
+
+**⚠️ ไม่แน่ใจ (${unsure.length})** เว็บใช้ชื่ออังกฤษไปก่อนจนกว่าจะตรวจ
+
+${table(unsure.map(([c, th, en, why]) => [`⚠️ ${c}`, th, en, why]))}
+
+**ชื่อจาก Wikidata ที่ไม่เข้ารูปแบบเดียวกับที่เหลือ (${odd.length})** ใช้อยู่ตอนนี้
+
+${table(odd)}
+
+**ร่างตามรูปแบบ (${drafts.length - unsure.length})** ใช้อยู่ตอนนี้
+
+${table(drafts.filter((d) => !d[3]))}
 
 ## น่าสงสัย ควรดูอีกที
 
@@ -290,10 +323,6 @@ ${list(mismatch)}
 **เวลาห่างจากลองจิจูดของเมืองหลวงเกิน 2 ชั่วโมง** (อาจถูกต้อง เพราะบางประเทศเลือกเขตเวลาเอง)
 
 ${list(review.longitude)}
-
-**ใช้สกุลนี้ แต่ไม่อยู่ในกลุ่มของ demo**
-
-${list(Object.entries(outsideGroups).map(([c, ids]) => `${c}: ${ids.map(n).join(', ') || 'ไม่มี'}`))}
 `,
 );
 console.log(

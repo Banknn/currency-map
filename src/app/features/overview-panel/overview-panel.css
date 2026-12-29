@@ -1,0 +1,40 @@
+:host {
+  display: grid;
+  gap: 18px;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0 12px;
+  width: 100%;
+  padding: 12px 0;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  background: none;
+  text-align: start;
+}
+
+li button:hover b {
+  text-decoration: underline;
+}
+
+b,
+span {
+  font-weight: 600;
+}
+
+span,
+app-rate-change {
+  text-align: end;
+}
+
+.btn {
+  justify-self: start;
+}

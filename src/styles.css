@@ -57,6 +57,39 @@ button {
   cursor: pointer;
 }
 
+/* dropdown ทุกอันในเว็บ: ยังเป็น <select> ของ browser แค่วาดลูกศรเอง
+   สีลูกศรเท่ากับ --ink แต่ต้องเขียนตรงๆ เพราะ SVG ใน url() อ่านตัวแปร CSS ไม่ได้ */
+:root {
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M1 3.5l5 5 5-5' fill='none' stroke='%230a2540' stroke-width='2'/%3E%3C/svg%3E");
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M1 3.5l5 5 5-5' fill='none' stroke='%23eef6fc' stroke-width='2'/%3E%3C/svg%3E");
+  }
+}
+
+select {
+  --gap: 12px;
+  --arrow: 12px;
+  appearance: none;
+  min-height: 44px;
+  /* ขวา: ขอบ + ลูกศร + ช่องว่าง เพื่อไม่ให้ชื่อยาวทับลูกศร */
+  padding: 0 calc(var(--gap) + var(--arrow) + 8px) 0 var(--gap);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--chevron) no-repeat right var(--gap) center / var(--arrow) var(--ctl);
+  text-overflow: ellipsis;
+}
+
+/* โหมดสีตัดกันสูงของระบบ: ให้ browser วาดลูกศรเอง */
+@media (forced-colors: active) {
+  select {
+    appearance: auto;
+    background-image: none;
+  }
+}
+
 a {
   color: var(--link);
 }

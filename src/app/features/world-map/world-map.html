@@ -1,0 +1,57 @@
+<svg #svg role="group" [attr.aria-label]="i18n.t('mapLabel')">
+  <g #land>
+    @if (layout(); as l) {
+      @for (shape of l.shapes; track $index) {
+        <path
+          [attr.class]="shape.id ? classOf()(shape.id) : null"
+          [attr.data-id]="shape.id"
+          [attr.d]="shape.d"
+        />
+      }
+      <!-- เส้นขอบของประเทศที่เลือกต้องอยู่บนสุด ไม่ให้เพื่อนบ้านทับ -->
+      @for (d of selectedPaths(); track $index) {
+        <path class="outline" [attr.d]="d" />
+      }
+    }
+  </g>
+  @if (layout(); as l) {
+    <g
+      appMapMarkers
+      [layout]="l"
+      [transform]="transform"
+      [pointIds]="pointIds()"
+      [classOf]="classOf()"
+      (picked)="select($event)"
+    ></g>
+  }
+</svg>
+
+<div class="zoom">
+  <button type="button" [attr.aria-label]="i18n.t('zoomIn')" (click)="zoomBy(1.7)">+</button>
+  <button type="button" [attr.aria-label]="i18n.t('zoomOut')" (click)="zoomBy(1 / 1.7)">−</button>
+</div>
+
+<p class="credit">
+  {{ i18n.t('map') }}:
+  <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener">Natural Earth</a>
+</p>
+
+@if (tip(); as t) {
+  <div
+    class="tip"
+    [style.left.px]="t.x"
+    [style.top.px]="t.y"
+    [class.left]="t.left"
+    [class.up]="t.up"
+  >
+    <b>{{ t.name }}</b>
+    <span>{{ t.text }}</span>
+  </div>
+}
+
+@if (failed()) {
+  <div class="failed" role="alert">
+    <p>{{ i18n.t('dataFailed') }}</p>
+    <button type="button" (click)="loadWorld()">{{ i18n.t('retry') }}</button>
+  </div>
+}

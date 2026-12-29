@@ -19,6 +19,8 @@
   --act: light-dark(#5089b1, #5f8fb9);
   --sel: light-dark(#0b5a91, #8fd3ff);
   --edge: light-dark(#cde5f4, #0a2540);
+  /* ประเทศอื่นที่ใช้สกุลเดียวกับประเทศที่เลือก */
+  --bloc: color-mix(in srgb, var(--sel) 45%, var(--act));
 
   --link: light-dark(#0868a6, #8fd3ff);
   --soft: light-dark(#e6f3fb, #0f3050);
@@ -41,6 +43,22 @@ body {
     'Noto Sans Thai',
     system-ui,
     sans-serif;
+}
+
+button,
+select,
+input,
+textarea {
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--link);
 }
 
 :focus-visible {

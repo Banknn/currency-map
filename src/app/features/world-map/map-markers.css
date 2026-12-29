@@ -1,0 +1,51 @@
+.tag {
+  cursor: pointer;
+}
+
+.tag rect {
+  fill: #fff;
+  stroke: #0a2540;
+  stroke-opacity: 0.35;
+}
+
+.tag line {
+  stroke: var(--ink);
+}
+
+.tag text {
+  fill: #0a2540;
+  font-size: 14px;
+  font-weight: 600;
+  text-anchor: middle;
+}
+
+.ring {
+  fill: none;
+  stroke: var(--down);
+  stroke-width: 3;
+  pointer-events: none;
+}
+
+.dot {
+  cursor: pointer;
+  fill: var(--land);
+  stroke: var(--edge);
+}
+
+.dot.rate {
+  fill: var(--act);
+}
+
+.dot.base {
+  fill: #fff;
+  stroke: #0a2540;
+}
+
+.dot.bloc {
+  fill: var(--bloc);
+}
+
+.dot.rate:hover,
+.dot.sel {
+  fill: var(--sel);
+}

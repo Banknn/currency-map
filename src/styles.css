@@ -1,0 +1,58 @@
+@import '@fontsource/anuphan/300.css';
+@import '@fontsource/anuphan/400.css';
+@import '@fontsource/anuphan/500.css';
+@import '@fontsource/anuphan/600.css';
+
+/* ค่าสีจาก demo: light-dark() สลับตามธีมของ browser */
+:root {
+  color-scheme: light dark;
+
+  --bg: light-dark(#fff, #071a2e);
+  --ink: light-dark(#0a2540, #eef6fc);
+  --mute: light-dark(#4b6078, #a4b9cd);
+  --rule: light-dark(#d5dee7, #21405f);
+  --ctl: light-dark(#fff, #143557);
+  --line: light-dark(#7d93a8, #45678b);
+
+  --sea: light-dark(#cde5f4, #0a2540);
+  --land: light-dark(#a5c1d6, #28476a);
+  --act: light-dark(#5089b1, #5f8fb9);
+  --sel: light-dark(#0b5a91, #8fd3ff);
+  --edge: light-dark(#cde5f4, #0a2540);
+
+  --link: light-dark(#0868a6, #8fd3ff);
+  --soft: light-dark(#e6f3fb, #0f3050);
+  --up: light-dark(#0868a6, #8fd3ff);
+  --down: light-dark(#c2184b, #ff8fab);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    16px/1.5 Anuphan,
+    'Noto Sans Thai',
+    system-ui,
+    sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--down);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

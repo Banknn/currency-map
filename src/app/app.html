@@ -1,3 +1,23 @@
+<app-header />
 <main>
-  <h1>แผนที่ค่าเงินโลก</h1>
+  <app-world-map #map />
+  <aside aria-live="polite">
+    @if (rates.state().status === 'error') {
+      <p>{{ i18n.t('ratesFailed') }}</p>
+      <button type="button" (click)="state.retryRates()">{{ i18n.t('retry') }}</button>
+    } @else if (state.snapshot()?.stale) {
+      <p class="note">{{ i18n.t('staleRates') }}</p>
+      <button type="button" (click)="state.retryRates()">{{ i18n.t('retry') }}</button>
+    }
+    @if (summary(); as s) {
+      <button type="button" (click)="state.selected.set(null)">← {{ i18n.t('wholeWorld') }}</button>
+      <div>
+        <h2>{{ s.name }}</h2>
+        <small>{{ s.currency }}</small>
+      </div>
+      <p class="rate">{{ s.text }}</p>
+    } @else {
+      <p>{{ i18n.t('pickCountry') }}</p>
+    }
+  </aside>
 </main>

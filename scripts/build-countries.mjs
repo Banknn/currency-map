@@ -153,7 +153,6 @@ const symbolOf = (code) =>
 
 const currencies = {};
 const drafts = [];
-const odd = [];
 for (const code of matched) {
   const users = usersOf(code);
   const home = O.HOME[code] ?? (users.length === 1 ? users[0] : alsoUsersOf(code)[0]);
@@ -169,7 +168,7 @@ for (const code of matched) {
   if (O.HIDE_BANK[code]) review.bank.push(`${code}: ${O.HIDE_BANK[code]} จึงซ่อนแถวนี้`);
   else if (O.BANKS[code]) cur.bank = O.BANKS[code];
   else if (bank) {
-    const found = O.STALE_THAI_BANK[code] ? undefined : bank.bank_th;
+    const found = O.SKIP_WIKIDATA_THAI.includes(code) ? undefined : bank.bank_th;
     const draft = O.BANK_THAI[code] ?? `ธนาคารกลาง${countries[home].name[0]}`;
     if (!found && !/^[ก-๙ ]+( \([A-Za-z]+\))?$/.test(draft))
       problems.push(`${code} ชื่อธนาคารแปลก: ${draft}`);
@@ -177,8 +176,6 @@ for (const code of matched) {
     const unsure = O.BANK_THAI_UNSURE[code];
     cur.bank = [found ?? (unsure ? null : draft), bank.bank_en];
     if (!found) drafts.push([code, draft, bank.bank_en, unsure ?? '']);
-    else if (O.WIKIDATA_THAI_ODD[code])
-      odd.push([code, found, bank.bank_en, O.WIKIDATA_THAI_ODD[code]]);
   } else review.bank.push(`${name[0]} (${code}): ไม่มีข้อมูล จึงซ่อนแถวนี้`);
   if (banks[0] && homeBanks[0] && banks[0].bank !== homeBanks[0].bank && !O.BANKS[code])
     review.bank.push(
@@ -295,21 +292,17 @@ ${list(review.currency)}
 
 **ธนาคารกลางหรือผู้ออกเงิน**
 
-${list([...review.bank, ...Object.entries(O.STALE_THAI_BANK).map(([c, why]) => `${c}: ${why}`)])}
+${list(review.bank)}
 
-## ชื่อไทยของธนาคารกลางที่ร่างไว้ให้ตรวจ
+## ชื่อไทยของธนาคารกลาง
 
 แก้ชื่อที่ \`BANK_THAI\` ใน \`scripts/overrides.mjs\`
 
-**⚠️ ไม่แน่ใจ (${unsure.length})** เว็บใช้ชื่ออังกฤษไปก่อนจนกว่าจะตรวจ
+**⚠️ รอยืนยัน (${unsure.length})** เว็บใช้ชื่ออังกฤษไปก่อน
 
 ${table(unsure.map(([c, th, en, why]) => [`⚠️ ${c}`, th, en, why]))}
 
-**ชื่อจาก Wikidata ที่ไม่เข้ารูปแบบเดียวกับที่เหลือ (${odd.length})** ใช้อยู่ตอนนี้
-
-${table(odd)}
-
-**ร่างตามรูปแบบ (${drafts.length - unsure.length})** ใช้อยู่ตอนนี้
+**เจ้าของตรวจแล้ว (${drafts.length - unsure.length})** ใช้อยู่ตอนนี้
 
 ${table(drafts.filter((d) => !d[3]))}
 

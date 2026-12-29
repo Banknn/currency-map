@@ -32,6 +32,24 @@ describe('แผนที่', () => {
     expect(y).toBeCloseTo(layout.height / 2);
   });
 
+  it('ประเทศหมู่เกาะเห็นเกาะใหญ่ครบ: ฮอกไกโดและคิวชูของญี่ปุ่นอยู่ในจอ', () => {
+    const t = layout.focus('JP');
+    const japan = layout.mainland('JP');
+    if (!japan) throw new Error('ไม่พบญี่ปุ่น');
+    const [[x0, y0], [x1, y1]] = japan.view;
+    expect(size(japan.view)).toBeGreaterThan(size(japan.box));
+    const [left, top] = t.apply([x0, y0]);
+    const [right, bottom] = t.apply([x1, y1]);
+    expect(Math.min(left, top)).toBeGreaterThan(0);
+    expect(right).toBeLessThan(layout.width);
+    expect(bottom).toBeLessThan(layout.height);
+  });
+
+  it('ดินแดนโพ้นทะเลและอะแลสกาไม่ถูกนับในกรอบซูม', () => {
+    for (const id of ['FR', 'US', 'NL', 'NO'])
+      expect(layout.mainland(id)?.view, id).toEqual(layout.mainland(id)?.box);
+  });
+
   it('ไม่ซูมเกินขอบเขต และรหัสที่ไม่รู้จักได้มุมมองทั้งโลก', () => {
     expect(layout.focus('MC').k).toBe(MAX_ZOOM);
     expect(layout.focus('RU').k).toBeGreaterThanOrEqual(1);

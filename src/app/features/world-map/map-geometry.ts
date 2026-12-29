@@ -17,6 +17,8 @@ export interface Shape {
 /** ผืนดินที่ใหญ่ที่สุดของประเทศ */
 export interface Mainland {
   box: Box;
+  /** กรอบที่ใช้ซูม รวมเกาะใหญ่ที่อยู่ติดกัน เช่น ฮอกไกโดกับคิวชูของญี่ปุ่น */
+  view: Box;
   /** จุดศูนย์กลางของพื้นที่ ใช้ชี้ป้าย */
   anchor: Point;
 }
@@ -26,6 +28,10 @@ export const MAX_ZOOM = 30;
 const POINT_ZOOM = 14;
 /** ประเทศที่เลือกกินพื้นที่ราว 60% ของแผนที่ */
 const FILL = 0.6;
+/** เกาะที่นับรวมในกรอบซูม: ใหญ่อย่างน้อยเท่านี้เมื่อเทียบกับผืนดินหลัก */
+const NEARBY_AREA = 0.03;
+/** และห่างไม่เกินสัดส่วนนี้ของขนาดผืนดินหลัก ดินแดนโพ้นทะเลกับอะแลสกาจึงไม่ถูกนับ */
+const NEARBY_GAP = 0.08;
 
 export type WorldTopology = Topology<{ countries: GeometryCollection }>;
 
@@ -83,7 +89,7 @@ export class MapLayout {
   focus(id: string): ZoomTransform {
     const land = this.mainland(id);
     if (!land) return zoomIdentity;
-    const [[x0, y0], [x1, y1]] = land.box;
+    const [[x0, y0], [x1, y1]] = land.view;
     const fit = FILL * Math.min(this.width / (x1 - x0), this.height / (y1 - y0));
     const k = Number.isFinite(fit) ? Math.max(1, Math.min(MAX_ZOOM, fit)) : POINT_ZOOM;
     return zoomIdentity
@@ -95,21 +101,43 @@ export class MapLayout {
     const point = this.points[id];
     if (point) {
       const at = this.projection([...point]);
-      return at ? { box: [at, at], anchor: at } : undefined;
+      return at ? { box: [at, at], view: [at, at], anchor: at } : undefined;
     }
-    let largest: Polygon | undefined;
-    let largestArea = -1;
-    for (const f of this.features) {
-      if (f.id !== id) continue;
-      const { type, coordinates } = f.geometry;
-      for (const rings of type === 'Polygon' ? [coordinates] : coordinates) {
+    const lands = this.features
+      .filter((f) => f.id === id)
+      .flatMap(({ geometry: { type, coordinates } }) =>
+        type === 'Polygon' ? [coordinates] : coordinates,
+      )
+      .map((rings) => {
         const polygon: Polygon = { type: 'Polygon', coordinates: rings };
-        const area = geoArea(polygon);
-        if (area > largestArea) [largest, largestArea] = [polygon, area];
-      }
+        return { polygon, area: geoArea(polygon), box: this.path.bounds(polygon) };
+      })
+      .sort((a, b) => b.area - a.area);
+    const [largest, ...rest] = lands;
+    if (!largest) return undefined;
+    const near = NEARBY_GAP * size(largest.box);
+    let islands = rest.filter((land) => land.area >= NEARBY_AREA * largest.area);
+    let view: Box = largest.box;
+    // ไล่ทีละทอด เพราะเกาะหนึ่งอาจติดกับอีกเกาะที่เพิ่งรวมเข้ามา
+    for (;;) {
+      const next = islands.find((land) => gap(view, land.box) <= near);
+      if (!next) break;
+      view = union(view, next.box);
+      islands = islands.filter((land) => land !== next);
     }
-    return largest && { box: this.path.bounds(largest), anchor: this.path.centroid(largest) };
+    return { box: largest.box, view, anchor: this.path.centroid(largest.polygon) };
   }
+}
+
+function gap([[ax0, ay0], [ax1, ay1]]: Box, [[bx0, by0], [bx1, by1]]: Box): number {
+  return Math.hypot(Math.max(0, bx0 - ax1, ax0 - bx1), Math.max(0, by0 - ay1, ay0 - by1));
+}
+
+function union([[ax0, ay0], [ax1, ay1]]: Box, [[bx0, by0], [bx1, by1]]: Box): Box {
+  return [
+    [Math.min(ax0, bx0), Math.min(ay0, by0)],
+    [Math.max(ax1, bx1), Math.max(ay1, by1)],
+  ];
 }
 
 export const size = ([[x0, y0], [x1, y1]]: Box): number => Math.max(x1 - x0, y1 - y0);

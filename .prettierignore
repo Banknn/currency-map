@@ -4,6 +4,10 @@
 /node_modules
 package-lock.json
 
+# ไฟล์ที่สคริปต์สร้าง
+/public/data
+/scripts/sources
+
 # แบบอ้างอิงและบรีฟของเจ้าของ ห้ามจัดรูปแบบใหม่
 /demo
 /PROMPT.md

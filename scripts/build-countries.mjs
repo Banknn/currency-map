@@ -93,6 +93,11 @@ const intl = (type) =>
 const regionNames = intl('region');
 const currencyNames = intl('currency');
 const pair = (names, code) => names.map((n) => n.of(code));
+/** CLDR ขึ้นต้นชื่อหน่วยด้วยตัวใหญ่ แต่ภาษาอังกฤษทั่วไปเขียน "Swiss franc" */
+const currencyPair = (code) => {
+  const [th, en] = pair(currencyNames, code);
+  return [th, en?.replace(/(?<= )(New Shekel|Convertible Mark|[^ ]+)$/, (w) => w.toLowerCase())];
+};
 
 const countries = {};
 for (const id of [...onMap, ...O.POINT_ONLY].sort()) {
@@ -157,7 +162,7 @@ for (const code of matched) {
   const users = usersOf(code);
   const home = O.HOME[code] ?? (users.length === 1 ? users[0] : alsoUsersOf(code)[0]);
   if (users.length > 1 && !O.HOME[code]) problems.push(`${code} ใช้ ${users.length} ที่ ต้องระบุ HOME`);
-  const name = O.CURRENCIES[code]?.name ?? pair(currencyNames, code);
+  const name = O.CURRENCIES[code]?.name ?? currencyPair(code);
   if (name.some((n) => !n)) problems.push(`${code} ไม่มีชื่อ`);
   const cur = { name, symbol: O.CURRENCIES[code]?.symbol ?? symbolOf(code), home };
 

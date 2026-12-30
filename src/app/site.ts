@@ -14,7 +14,7 @@ export const SITE = new InjectionToken<Site>('Site', {
   factory: () => ({
     github: '',
     linkedin: '',
-    web3formsKey: '',
+    web3formsKey: '2f8e625c-9c0b-4ed3-b038-65645a303a4c',
     // key กลางที่ Web3Forms ให้ใช้กับแผนฟรี ต้องเปิด hCaptcha ในหน้าตั้งค่าฟอร์มของ Web3Forms ด้วย
     hcaptchaSiteKey: '50b2fe65-b00b-4b9e-ad62-3ba471098be2',
   }),

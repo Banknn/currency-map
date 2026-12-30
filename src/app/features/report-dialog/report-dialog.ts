@@ -172,7 +172,7 @@ export class ReportDialog {
       this.status.set('no-captcha');
       return;
     }
-    const botcheck = this.trap()?.nativeElement.checked ?? false;
+    const trapped = this.trap()?.nativeElement.checked;
     this.status.set('sending');
     const result = await sendReport({
       access_key: this.site.web3formsKey,
@@ -181,7 +181,8 @@ export class ReportDialog {
       message: details.trim(),
       ...(email && { email }),
       ...this.context(),
-      botcheck,
+      // เหมือน checkbox ในฟอร์ม HTML ที่เอกสารใช้: ไม่ถูกติ๊กก็ไม่ส่งช่องนี้
+      ...(trapped && { botcheck: true }),
       'h-captcha-response': this.token(),
     });
     if (result === 'sent') this.draft.set(EMPTY);

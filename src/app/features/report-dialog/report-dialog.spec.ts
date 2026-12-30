@@ -157,7 +157,6 @@ describe('ฟอร์มแจ้งปัญหา', () => {
       language: 'th',
       screen: `${innerWidth}×${innerHeight}`,
       browser: navigator.userAgent,
-      botcheck: false,
       'h-captcha-response': 'token-1',
     });
     await act(() => fixture.componentInstance.report().open(opener));
@@ -187,6 +186,16 @@ describe('ฟอร์มแจ้งปัญหา', () => {
     await submit();
     expect(calls).toHaveLength(1);
     expect(text()).toContain('กรุณายืนยันว่าไม่ใช่บอตก่อนส่ง');
+  });
+
+  it('บอตที่ติ๊กช่องดัก: ส่ง botcheck ไปให้ Web3Forms คัดทิ้ง', async () => {
+    answer = reply(400, { success: false });
+    const { fill, verify, submit, find } = await open();
+    await fill('topicOther', 'spam');
+    await verify();
+    find<HTMLInputElement>('[name=botcheck]').checked = true;
+    await submit();
+    expect(calls[0].body['botcheck']).toBe(true);
   });
 
   it('รายละเอียดที่มีแต่ช่องว่างหรือยังไม่ยืนยัน hCaptcha ส่งไม่ได้', async () => {

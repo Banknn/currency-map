@@ -79,12 +79,13 @@ export class CountryPanel {
     const base = this.state.unitName(snapshot.base);
     const unitName = this.state.unitName(code);
     const back = invert(quote.rate);
+    const unit = displayUnit(quote.rate);
     return {
       quote,
       price: formatNumber(unitPrice(quote.rate)),
-      per: this.i18n.t('per', {
+      per: this.i18n.t(unit === 1 ? 'perOne' : 'per', {
         base,
-        unit: formatNumber(displayUnit(quote.rate)),
+        unit: formatNumber(unit),
         quote: unitName,
       }),
       reverse: `${formatNumber(displayUnit(back))} ${base} = ${formatNumber(unitPrice(back))} ${unitName}`,

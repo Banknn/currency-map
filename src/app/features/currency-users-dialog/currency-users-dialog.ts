@@ -44,9 +44,10 @@ export class CurrencyUsersDialog {
 
   protected readonly heading = computed(() => {
     const name = this.state.data()?.currencies[this.currency()].name;
-    const text = name ? this.i18n.pick(name) : '';
-    // ในประโยคอังกฤษ ชื่อสกุลที่เป็นคำเดียวใช้ตัวเล็ก: "Where the euro is used"
-    return this.i18n.t('usersOf', { currency: text === 'Euro' ? 'euro' : text });
+    return this.i18n.t('usersOf', {
+      currency: name ? this.i18n.pick(name) : '',
+      code: this.currency(),
+    });
   });
 
   protected readonly groups = computed(() => {
@@ -60,8 +61,8 @@ export class CurrencyUsersDialog {
     }));
   });
 
-  open(): void {
-    this.dialog().open();
+  open(opener: HTMLElement): void {
+    this.dialog().open(opener);
   }
 
   protected choose(id: string): void {

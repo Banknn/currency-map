@@ -1,0 +1,79 @@
+form,
+fieldset {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+:host form {
+  width: 100%;
+  gap: 12px;
+}
+
+label {
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+label:first-child {
+  margin-top: 0;
+}
+
+label span {
+  color: var(--down);
+}
+
+select,
+input:not(.trap),
+textarea {
+  width: 100%;
+  min-height: 44px;
+  font-size: 16px;
+}
+
+input:not(.trap),
+textarea {
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--ctl);
+}
+
+textarea {
+  resize: vertical;
+}
+
+::placeholder {
+  color: var(--mute);
+  opacity: 1;
+}
+
+:disabled {
+  cursor: default;
+}
+
+.trap {
+  display: none;
+}
+
+.off {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: var(--soft);
+}
+
+:host [role='status']:focus {
+  outline: none;
+}
+
+.problem {
+  color: var(--down);
+}
+
+.problem:empty {
+  display: none;
+}

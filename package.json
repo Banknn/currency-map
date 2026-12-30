@@ -15,6 +15,7 @@
     "licences": "node scripts/build-licences.mjs"
   },
   "private": true,
+  "license": "MIT",
   "packageManager": "npm@11.16.0",
   "dependencies": {
     "@angular/common": "^22.3.0",

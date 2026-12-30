@@ -13,13 +13,15 @@ import {
 import { AppState } from './core/app-state';
 import { I18nService } from './core/i18n.service';
 import { CountryPanel } from './features/country-panel/country-panel';
+import { Footer } from './features/footer/footer';
 import { Header } from './features/header/header';
 import { OverviewPanel } from './features/overview-panel/overview-panel';
+import { ReportDialog } from './features/report-dialog/report-dialog';
 import { WorldMap } from './features/world-map/world-map';
 
 @Component({
   selector: 'app-root',
-  imports: [CountryPanel, Header, OverviewPanel, WorldMap],
+  imports: [CountryPanel, Footer, Header, OverviewPanel, ReportDialog, WorldMap],
   changeDetection: ChangeDetectionStrategy.OnPush,
   styleUrl: './app.css',
   templateUrl: './app.html',
@@ -49,8 +51,14 @@ export class App {
       const id = this.state.selected();
       if (id === last) return;
       last = id;
-      if (id) this.showMap();
-      afterNextRender(() => this.resetPanel(), { injector: this.injector });
+      // เลื่อนหลังวาดแผงใหม่ เพราะ Safari หยุดเลื่อนกลางทางเมื่อความสูงของหน้าเปลี่ยน
+      afterNextRender(
+        () => {
+          this.resetPanel();
+          if (id) this.showMap();
+        },
+        { injector: this.injector },
+      );
     });
   }
 

@@ -17,4 +17,6 @@
     }
   </aside>
 </main>
+<app-footer (report)="report.open($event)" />
+<app-report-dialog #report />
 <p class="sr-only" role="status">{{ announcement() }}</p>

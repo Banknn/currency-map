@@ -10,6 +10,7 @@ import { Search } from '../search/search';
   imports: [Search],
   changeDetection: ChangeDetectionStrategy.OnPush,
   styleUrl: './header.css',
+  host: { role: 'banner' },
   template: `
     <div class="title">
       <h1>{{ i18n.t('title') }}</h1>
@@ -32,7 +33,7 @@ import { Search } from '../search/search';
       <button
         type="button"
         lang="th"
-        aria-label="ไทย (TH)"
+        aria-label="TH ไทย"
         [attr.aria-pressed]="i18n.lang() === 'th'"
         (click)="i18n.use('th')"
       >
@@ -41,7 +42,7 @@ import { Search } from '../search/search';
       <button
         type="button"
         lang="en"
-        aria-label="English (EN)"
+        aria-label="EN English"
         [attr.aria-pressed]="i18n.lang() === 'en'"
         (click)="i18n.use('en')"
       >

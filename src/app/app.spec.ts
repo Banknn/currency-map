@@ -72,8 +72,10 @@ describe('App', () => {
       return ok(ratesFor(base));
     });
     Element.prototype.scrollIntoView = () => undefined;
-    // jsdom ยังไม่มี showModal
-    HTMLDialogElement.prototype.showModal ??= function (this: HTMLDialogElement) {
+    // jsdom ยังไม่มี showModal และ show
+    HTMLDialogElement.prototype.show ??= HTMLDialogElement.prototype.showModal ??= function (
+      this: HTMLDialogElement,
+    ) {
       this.open = true;
     };
     HTMLDialogElement.prototype.close ??= function (this: HTMLDialogElement) {
@@ -188,9 +190,48 @@ describe('App', () => {
       expect(document.documentElement.lang).toBe('en');
       expect(document.title).toBe('World currency map');
       expect(el.querySelector('app-header p')?.textContent).toContain('Rates for 29 December 2026');
-      expect(panel()).toContain('What your money gets now');
+      expect(panel()).toContain('What your money is worth');
       expect(panel()).toContain('100 JPY = 20.91 THB');
       expect(localStorage.getItem('lang')).toBe('en');
+    });
+  });
+
+  describe('สลับภาษา', () => {
+    it('ไม่เสียประเทศที่เลือก จำนวนเงิน ตำแหน่งซูม และกราฟที่เปิดไว้', async () => {
+      const { el, click, type, panel, settle } = await open();
+      await click('path[data-id=JP]');
+      await type('aside input', '2500');
+      await click('.zoom button');
+      el.querySelector('details')?.setAttribute('open', '');
+      await settle();
+      const view = () => el.querySelector('svg g')?.getAttribute('transform');
+      const before = view();
+      await vi.waitFor(() => expect(historyCalls).toHaveLength(1));
+      await click('button[lang=en]');
+      expect(panel()).toContain('Japan');
+      expect(el.querySelector<HTMLInputElement>('aside input')?.value).toBe('2500');
+      expect(view()).toBe(before);
+      expect(el.querySelector('details')?.open).toBe(true);
+      expect(historyCalls).toHaveLength(1);
+    });
+  });
+
+  describe('footer', () => {
+    it('มีเครดิต ปีปัจจุบัน และซ่อนลิงก์ที่ยังไม่มี', async () => {
+      const { el } = await open();
+      const footer = el.querySelector('footer')?.textContent?.replace(/\s+/g, ' ');
+      expect(footer).toContain('© 2026 Thanaphon Ruchikanchanarat');
+      expect(footer).toContain('อัตราแลกเปลี่ยน: Frankfurter');
+      expect(footer).not.toMatch(/GitHub|LinkedIn/);
+    });
+
+    it('หน้าเกี่ยวกับข้อมูลเปิดได้ และบอกว่าเป็นเรตอ้างอิง', async () => {
+      const { el, clickText } = await open();
+      await clickText('เกี่ยวกับข้อมูล');
+      const dialog = el.querySelector('app-about-dialog dialog') as HTMLDialogElement;
+      expect(dialog.open).toBe(true);
+      expect(dialog.textContent).toContain('ไม่ใช่เรตที่ธนาคารหรือร้านแลกเงินใช้จริง');
+      expect(dialog.textContent).toContain('Unicode CLDR');
     });
   });
 

@@ -34,6 +34,11 @@
   box-sizing: border-box;
 }
 
+/* Safari ปรับตำแหน่งเลื่อนเองระหว่างที่แผนที่กำลังซูม ทำให้การเลื่อนกลับขึ้นไปหาแผนที่หยุดกลางทาง */
+html {
+  overflow-anchor: none;
+}
+
 body {
   margin: 0;
   background: var(--bg);
@@ -126,13 +131,26 @@ small {
 
 /* ปุ่มที่หน้าตาเหมือนลิงก์ พื้นที่กดสูง 44px แต่ไม่ดันบรรทัดให้ห่าง */
 .link {
-  min-height: 44px;
   margin-block: -10px;
-  padding: 0;
+  padding: 10px 0;
   border: 0;
   background: none;
   text-align: end;
   text-decoration: underline;
+}
+
+/* ปุ่มหลักของฟอร์ม */
+.btn.primary {
+  padding: 0 20px;
+  border-color: transparent;
+  background: var(--sel);
+  color: light-dark(#fff, #0a2540);
+  font-weight: 600;
+}
+
+.btn:disabled {
+  cursor: default;
+  opacity: 0.6;
 }
 
 .up {

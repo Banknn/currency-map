@@ -48,6 +48,8 @@ export class WorldMap {
   private readonly hover = signal<{ id: string; x: number; y: number } | undefined>(undefined);
   protected readonly transform = signal<ZoomTransform>(zoomIdentity);
   protected readonly failed = signal(false);
+  /** ผู้ใช้เลื่อนหรือซูมเองหลังจากเลือกประเทศล่าสุด */
+  private moved = false;
 
   private readonly points = computed(() => {
     const countries = Object.entries(this.state.data()?.countries ?? {});
@@ -108,7 +110,8 @@ export class WorldMap {
     .scaleExtent([1, MAX_ZOOM])
     // นิ้วเดียวปล่อยให้หน้าเว็บเลื่อน
     .filter((e: MouseEvent & TouchEvent) => !e.button && (!e.touches || e.touches.length > 1))
-    .on('zoom', ({ transform }: D3ZoomEvent<SVGSVGElement, unknown>) => {
+    .on('zoom', ({ transform, sourceEvent }: D3ZoomEvent<SVGSVGElement, unknown>) => {
+      if (sourceEvent) this.moved = true;
       this.land().nativeElement.setAttribute('transform', transform.toString());
       this.transform.set(transform);
       if (this.hover()) this.hover.set(undefined);
@@ -135,13 +138,19 @@ export class WorldMap {
     });
 
     let drawn: MapLayout | undefined;
+    let shown: string | null = null;
     effect(() => {
       const layout = this.layout();
       const id = this.state.selected();
       if (!layout) return;
-      const resized = layout !== drawn;
+      const before = drawn;
+      const samePlace = id === shown;
       drawn = layout;
-      untracked(() => this.fly(layout, id, resized));
+      shown = id;
+      // ขนาดแผนที่เปลี่ยน เช่น หมุนจอหรือสลับภาษา: ถ้าผู้ใช้เลื่อนหรือซูมเองไว้ ให้อยู่ที่เดิม
+      const keep = before && before !== layout && samePlace && this.moved ? before : undefined;
+      if (!keep) this.moved = false;
+      untracked(() => this.fly(layout, id, layout !== before, keep));
     });
   }
 
@@ -161,12 +170,13 @@ export class WorldMap {
   }
 
   protected zoomBy(factor: number): void {
+    this.moved = true;
     const svg = select(this.svg().nativeElement);
     if (reducedMotion()) svg.call(this.zoomer.scaleBy, factor);
     else svg.transition().duration(250).call(this.zoomer.scaleBy, factor);
   }
 
-  private fly(layout: MapLayout, id: string | null, instant: boolean): void {
+  private fly(layout: MapLayout, id: string | null, instant: boolean, keep?: MapLayout): void {
     const svg = select(this.svg().nativeElement);
     this.zoomer
       .extent([
@@ -177,7 +187,9 @@ export class WorldMap {
         [0, 0],
         [layout.width, layout.height],
       ]);
-    const target = id ? layout.focus(id) : zoomIdentity;
+    let target = id ? layout.focus(id) : zoomIdentity;
+    const center = keep?.centerOf(this.transform());
+    if (center) target = layout.centerOn(center, this.transform().k);
     if (instant || reducedMotion()) svg.interrupt().call(this.zoomer.transform, target);
     else svg.transition().duration(FLY_MS).call(this.zoomer.transform, target);
   }

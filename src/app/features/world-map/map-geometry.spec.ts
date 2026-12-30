@@ -50,6 +50,15 @@ describe('แผนที่', () => {
       expect(layout.mainland(id)?.view, id).toEqual(layout.mainland(id)?.box);
   });
 
+  it('ขนาดแผนที่เปลี่ยนแล้วจุดกลางจอยังเป็นที่เดิม', () => {
+    const phone = new MapLayout(features, points, 390, 296);
+    const center = layout.centerOf(layout.focus('JP'));
+    if (!center) throw new Error('หาจุดกลางไม่ได้');
+    const moved = phone.centerOf(phone.centerOn(center, 8));
+    expect(moved?.[0]).toBeCloseTo(center[0], 3);
+    expect(moved?.[1]).toBeCloseTo(center[1], 3);
+  });
+
   it('ไม่ซูมเกินขอบเขต และรหัสที่ไม่รู้จักได้มุมมองทั้งโลก', () => {
     expect(layout.focus('MC').k).toBe(MAX_ZOOM);
     expect(layout.focus('RU').k).toBeGreaterThanOrEqual(1);

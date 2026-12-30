@@ -97,6 +97,17 @@ export class MapLayout {
       .scale(k);
   }
 
+  /** พิกัดโลกที่อยู่กลางจอของมุมมองนี้ */
+  centerOf(t: ZoomTransform): Point | undefined {
+    return this.projection.invert?.(t.invert([this.width / 2, this.height / 2])) ?? undefined;
+  }
+
+  /** มุมมองที่ให้พิกัดโลกนี้อยู่กลางจอ */
+  centerOn(at: Point, k: number): ZoomTransform {
+    const [x, y] = this.projection([...at]) ?? [this.width / 2, this.height / 2];
+    return zoomIdentity.translate(this.width / 2 - k * x, this.height / 2 - k * y).scale(k);
+  }
+
   private findMainland(id: string): Mainland | undefined {
     const point = this.points[id];
     if (point) {

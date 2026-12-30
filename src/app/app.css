@@ -46,4 +46,9 @@ aside {
   aside {
     border: 0;
   }
+
+  /* กันที่ให้รายการเรตไว้ก่อน footer จะได้ไม่กระโดดเมื่อเรตมาถึง */
+  aside.loading {
+    min-height: 100dvh;
+  }
 }

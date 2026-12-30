@@ -1,7 +1,7 @@
 <app-header />
 <main>
   <app-world-map #map />
-  <aside #panel>
+  <aside #panel [class.loading]="state.ratesStatus() === 'loading'">
     @if (state.ratesStatus() === 'error' || state.snapshot()?.stale) {
       <div class="notice" role="alert">
         <p>{{ i18n.t(state.snapshot() ? 'staleRates' : 'ratesFailed') }}</p>

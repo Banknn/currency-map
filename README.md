@@ -2,6 +2,8 @@
 
 Pick a currency and see what it is worth in every other country, on a map you can zoom and tap. The site is in Thai and English, follows the browser's light or dark theme, and works on phones.
 
+**Live site:** https://banknn.github.io/currency-map/
+
 It is a static Angular app. There is no backend: the browser gets daily rates straight from the [Frankfurter](https://frankfurter.dev) API and draws the map itself.
 
 ![The world map with the Thai baht selected and a list of what 10,000 baht is worth in other currencies](docs/images/overview.png)
@@ -21,6 +23,10 @@ It is a static Angular app. There is no backend: the browser gets daily rates st
 - Draws a one-year chart, loaded only when you open it.
 - Keeps working when the API doesn't: it falls back to the last saved rates and says so. With nothing saved, the map and country details still work and there is a retry button.
 - Has a form for reporting problems, sent through Web3Forms with hCaptcha.
+
+## Who did what
+
+I set the requirements, reviewed the work and made the decisions. The code was written with Claude, Anthropic's AI assistant. The original brief is in [`PROMPT.md`](PROMPT.md) (in Thai), and the approved design is in [`demo/`](demo).
 
 ## Built with
 
@@ -69,6 +75,8 @@ Then open http://localhost:4200. hCaptcha doesn't work on `localhost`, so to try
 
 If you fork this, put your own Web3Forms key in [`site.ts`](src/app/site.ts). With the key left empty, the form is switched off.
 
+Every push to `main` runs lint, tests and a build in GitHub Actions. The site is deployed to GitHub Pages only if all three pass.
+
 ## Where things are
 
 ```
@@ -81,8 +89,11 @@ docs               how it works, data review and phone checklist (in Thai)
 
 ## Data and licences
 
+The code is under the [MIT licence](LICENSE). That doesn't cover the data, map and font, which keep the licences of their sources:
+
 - Exchange rates: [Frankfurter](https://frankfurter.dev). They are mid-market reference rates, not what a bank or exchange counter will offer.
 - Map: [Natural Earth](https://www.naturalearthdata.com) (public domain), through world-atlas. Borders are shown as they appear in the dataset and don't reflect a position on any territory.
+- Font: [Anuphan](https://github.com/cadsondemak/Anuphan) (OFL 1.1).
 - Country data: Unicode CLDR, [Wikidata](https://www.wikidata.org) (CC0), i18n-iso-countries and countries-and-timezones.
 
 Full licence texts are in [`public/licences.txt`](public/licences.txt).

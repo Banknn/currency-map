@@ -3,6 +3,7 @@ import json from '../../public/data/countries.json';
 import world from '../../public/data/world.json';
 import { App } from './app';
 import { AppState } from './core/app-state';
+import { SITE } from './site';
 
 // เรตจริงจาก Frankfurter วันที่ 28-29 ธ.ค. 2026 (สกุลหลัก THB) ZAR ทำให้เก่ากว่าสกุลอื่น
 const THB_RATES: Record<string, [number, number]> = {
@@ -217,12 +218,22 @@ describe('App', () => {
   });
 
   describe('footer', () => {
-    it('มีเครดิต ปีปัจจุบัน และซ่อนลิงก์ที่ยังไม่มี', async () => {
+    it('มีเครดิต ปีปัจจุบัน และลิงก์ของเจ้าของ', async () => {
       const { el } = await open();
       const footer = el.querySelector('footer')?.textContent?.replace(/\s+/g, ' ');
       expect(footer).toContain('© 2026 Thanaphon Ruchikanchanarat');
       expect(footer).toContain('อัตราแลกเปลี่ยน: Frankfurter');
-      expect(footer).not.toMatch(/GitHub|LinkedIn/);
+      const links = [...el.querySelectorAll<HTMLAnchorElement>('footer a')].map((a) => a.href);
+      expect(links).toContain('https://github.com/banknn');
+      expect(links).toContain('https://www.linkedin.com/in/thanaphon-ruchikanchanarat-157571302/');
+    });
+
+    it('ซ่อนลิงก์ที่ว่างไว้', async () => {
+      TestBed.overrideProvider(SITE, {
+        useValue: { github: '', linkedin: '', web3formsKey: '', hcaptchaSiteKey: '' },
+      });
+      const { el } = await open();
+      expect(el.querySelector('footer')?.textContent).not.toMatch(/GitHub|LinkedIn/);
     });
 
     it('หน้าเกี่ยวกับข้อมูลเปิดได้ และบอกว่าเป็นเรตอ้างอิง', async () => {

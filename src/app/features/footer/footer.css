@@ -13,9 +13,12 @@ footer {
   margin-right: auto;
 }
 
-span,
-a {
+span {
   padding: 10px 0;
+}
+
+a {
+  padding: 12px 0;
 }
 
 span a {

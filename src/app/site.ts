@@ -12,8 +12,8 @@ export interface Site {
 /** ค่าที่เจ้าของเว็บเติมเอง */
 export const SITE = new InjectionToken<Site>('Site', {
   factory: () => ({
-    github: '',
-    linkedin: '',
+    github: 'https://github.com/banknn',
+    linkedin: 'https://www.linkedin.com/in/thanaphon-ruchikanchanarat-157571302/',
     web3formsKey: '2f8e625c-9c0b-4ed3-b038-65645a303a4c',
     // key กลางที่ Web3Forms ให้ใช้กับแผนฟรี ต้องเปิด hCaptcha ในหน้าตั้งค่าฟอร์มของ Web3Forms ด้วย
     // ลองในเครื่องต้องเปิดผ่าน 127.0.0.1 เพราะ hCaptcha ไม่ทำงานบน localhost: npm start -- --host 127.0.0.1

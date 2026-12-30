@@ -128,7 +128,7 @@
 | BWP | ธนาคารกลางบอตสวานา                  | Bank of Botswana                                          |         |
 | BYN | ธนาคารกลางเบลารุส                    | National Bank of the Republic of Belarus                  |         |
 | BZD | ธนาคารกลางเบลีซ                      | Central Bank of Belize                                    |         |
-| CAD | ธนาคารกลางแคนาดา (BoC)              | Bank of Canada                                            |         |
+| CAD | ธนาคารกลางแคนาดา                    | Bank of Canada                                            |         |
 | CHF | ธนาคารกลางสวิตเซอร์แลนด์ (SNB)         | Swiss National Bank                                       |         |
 | CLP | ธนาคารกลางชิลี                        | Central Bank of Chile                                     |         |
 | COP | ธนาคารกลางโคลอมเบีย                  | Banco de la República                                     |         |

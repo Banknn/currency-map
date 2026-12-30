@@ -8,8 +8,32 @@ dialog {
   color: var(--ink);
 }
 
-dialog::backdrop {
+dialog::backdrop,
+.veil {
   background: #0a2540aa;
+}
+
+.veil {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+}
+
+/* ตำแหน่งเดียวกับที่ browser วาง dialog แบบ modal */
+.loose {
+  position: fixed;
+  inset: 0;
+  z-index: 11;
+  height: fit-content;
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 /* padding อยู่ชั้นใน เพื่อแยกการกดฉากหลังออกจากการกดขอบใน dialog */

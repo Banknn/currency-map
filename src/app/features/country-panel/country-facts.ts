@@ -37,7 +37,13 @@ import { CurrencyUsersDialog } from '../currency-users-dialog/currency-users-dia
           <dt>{{ i18n.t('usedIn') }}</dt>
           <dd>
             @if (f.shared) {
-              <button type="button" class="link" aria-haspopup="dialog" (click)="users.open()">
+              <button
+                #link
+                type="button"
+                class="link"
+                aria-haspopup="dialog"
+                (click)="users.open(link)"
+              >
                 {{ f.usage }}
               </button>
               <app-currency-users-dialog #users [currency]="f.currency" />

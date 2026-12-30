@@ -395,7 +395,7 @@ describe('App', () => {
 
       await setBase('IRR');
       await click('path[data-id=US]');
-      expect(panel()).toContain('2,020,037 เรียลอิหร่าน ต่อ 1 ดอลลาร์สหรัฐ');
+      expect(panel()).toContain('2,020,037.42 เรียลอิหร่าน ต่อ 1 ดอลลาร์สหรัฐ');
       expect(panel()).toContain('1,000 เรียลอิหร่าน = 0.000495 ดอลลาร์สหรัฐ');
     });
 
@@ -431,7 +431,7 @@ describe('App', () => {
       expect(el.querySelector('details svg')?.getAttribute('aria-label')).toContain(
         'กราฟ 100 เยน เทียบ บาท',
       );
-      expect(el.querySelector('details text')?.textContent).toBe('ต่ำสุด 20  สูงสุด 25');
+      expect(el.querySelector('details text')?.textContent).toBe('ต่ำสุด 20.00  สูงสุด 25.00');
       await act(() => toggle(el, false));
       await act(() => toggle(el, true));
       expect(historyCalls).toHaveLength(1);

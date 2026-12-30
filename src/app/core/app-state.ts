@@ -1,5 +1,5 @@
 import { Injectable, computed, effect, inject, signal, untracked } from '@angular/core';
-import { formatInput, formatNumber, parseAmount } from '../shared/format';
+import { formatInput, formatNumber, formatRate, parseAmount } from '../shared/format';
 import { CountryService, RateRelation, relationOf } from './country.service';
 import { I18nService } from './i18n.service';
 import { displayUnit, startAmount, unitPrice } from './rate-math';
@@ -89,14 +89,14 @@ export class AppState {
     const data = this.data();
     const rate = this.snapshot()?.table[currency]?.rate;
     if (!data || !rate) return undefined;
-    return `${money(data.currencies[currency].symbol, displayUnit(rate))} = ${money(
+    return `${money(data.currencies[currency].symbol, formatNumber(displayUnit(rate)))} = ${money(
       data.currencies[this.base()].symbol,
-      unitPrice(rate),
+      formatRate(unitPrice(rate)),
     )}`;
   }
 }
 
 /** สัญลักษณ์ที่เป็นตัวอักษร เช่น SGD ต้องเว้นวรรคก่อนตัวเลข */
-function money(symbol: string, value: number): string {
-  return `${symbol}${/[a-z.]$/i.test(symbol) ? '\u00a0' : ''}${formatNumber(value)}`;
+function money(symbol: string, value: string): string {
+  return `${symbol}${/[a-z.]$/i.test(symbol) ? '\u00a0' : ''}${value}`;
 }

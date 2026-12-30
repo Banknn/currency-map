@@ -1,4 +1,4 @@
-import { formatInput, formatNumber, formatPercent, parseAmount } from './format';
+import { formatInput, formatNumber, formatPercent, formatRate, parseAmount } from './format';
 
 describe('formatNumber', () => {
   it.each([
@@ -10,6 +10,22 @@ describe('formatNumber', () => {
     [0.016841, '0.0168'],
     [0.00000015273, '0.000000153'],
   ])('%d → %s', (value, text) => expect(formatNumber(value)).toBe(text));
+});
+
+describe('formatRate', () => {
+  it.each([
+    [34, '34.00'],
+    [20.9, '20.90'],
+    [1, '1.00'],
+    [1337.2, '1,337.20'],
+    // ปัดแล้วเป็น 1 พอดี ต้องไม่ขึ้นเป็น "1"
+    [0.99998, '1.00'],
+    [0.9999, '0.9999'],
+    // ต่ำกว่า 1 ต้องไม่กลายเป็น 0.00
+    [0.29354, '0.2935'],
+    [0.016841, '0.0168'],
+    [0.00000015273, '0.000000153'],
+  ])('%d → %s', (value, text) => expect(formatRate(value)).toBe(text));
 });
 
 describe('formatPercent', () => {

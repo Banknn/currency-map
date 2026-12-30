@@ -12,7 +12,7 @@ import { AppState } from '../../core/app-state';
 import { I18nService } from '../../core/i18n.service';
 import { displayUnit } from '../../core/rate-math';
 import { HistoryPoint, RatesService } from '../../core/rates.service';
-import { formatNumber } from '../../shared/format';
+import { formatNumber, formatRate } from '../../shared/format';
 import { CHART_HEIGHT, chartShape, nearest } from './chart-geometry';
 
 type Load = { status: 'idle' | 'loading' | 'error' } | { status: 'ready'; points: HistoryPoint[] };
@@ -85,16 +85,16 @@ export class HistoryChart {
     const from = this.i18n.shortDate(points[0].date, true);
     const to = this.i18n.shortDate(points[points.length - 1].date, true);
     const range = this.i18n.t('range', {
-      low: formatNumber(shape.low),
-      high: formatNumber(shape.high),
+      low: formatRate(shape.low),
+      high: formatRate(shape.high),
     });
     const label = this.i18n.t('chartLabel', {
       quote: `${formatNumber(unit)} ${this.state.unitName(this.quote())}`,
       base: this.state.unitName(this.base()),
       from,
       to,
-      first: formatNumber(points[0].value),
-      last: formatNumber(points[points.length - 1].value),
+      first: formatRate(points[0].value),
+      last: formatRate(points[points.length - 1].value),
       range,
     });
     return { ...shape, from, to, range, label };
@@ -108,7 +108,7 @@ export class HistoryChart {
     const date = this.i18n.shortDate(spot.date, true);
     return {
       ...spot,
-      text: `${date}: ${formatNumber(spot.value)} ${this.state.unitName(this.base())}`,
+      text: `${date}: ${formatRate(spot.value)} ${this.state.unitName(this.base())}`,
     };
   });
 

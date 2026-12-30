@@ -6,6 +6,15 @@ export function formatNumber(value: number): string {
   return value.toLocaleString('en-US', { maximumFractionDigits });
 }
 
+/**
+ * เรตต่อหน่วยมีทศนิยม 2 ตำแหน่งเสมอ เช่น 34.00 ให้ตัวเลขในรายการเทียบกันง่าย
+ * ต่ำกว่า 1 ใช้แบบเดิม เพราะ 2 ตำแหน่งทำให้สกุลค่าน้อยมากกลายเป็น 0.00
+ */
+export function formatRate(value: number): string {
+  if (value < 0.99995) return formatNumber(value);
+  return value.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
 /** ตัวเลขในช่องจำนวนเงิน: ใส่ลูกน้ำให้ แต่ไม่ปัดเลขที่ผู้ใช้พิมพ์ */
 export const formatInput = (value: number): string =>
   value.toLocaleString('en-US', { maximumFractionDigits: 8 });

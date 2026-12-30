@@ -4,7 +4,7 @@ import { I18nService } from '../../core/i18n.service';
 import { convert, displayUnit, unitPrice } from '../../core/rate-math';
 import { POPULAR } from '../../core/search';
 import { AmountField } from '../../shared/amount-field';
-import { formatNumber } from '../../shared/format';
+import { formatNumber, formatRate } from '../../shared/format';
 import { RateChange } from '../../shared/rate-change';
 
 @Component({
@@ -83,7 +83,7 @@ export class OverviewPanel {
       return {
         ...row,
         amount: `${formatNumber(convert(amount, rate))} ${unit}`,
-        unit: `${formatNumber(displayUnit(rate))} ${unit} = ${formatNumber(unitPrice(rate))} ${baseName}`,
+        unit: `${formatNumber(displayUnit(rate))} ${unit} = ${formatRate(unitPrice(rate))} ${baseName}`,
       };
     });
   });

@@ -3,7 +3,7 @@ import { AppState } from '../../core/app-state';
 import { I18nService } from '../../core/i18n.service';
 import { convert, displayUnit, invert, unitPrice } from '../../core/rate-math';
 import { AmountField } from '../../shared/amount-field';
-import { formatNumber } from '../../shared/format';
+import { formatNumber, formatRate } from '../../shared/format';
 import { RateChange } from '../../shared/rate-change';
 import { HistoryChart } from '../history-chart/history-chart';
 import { CountryFacts } from './country-facts';
@@ -82,13 +82,13 @@ export class CountryPanel {
     const unit = displayUnit(quote.rate);
     return {
       quote,
-      price: formatNumber(unitPrice(quote.rate)),
+      price: formatRate(unitPrice(quote.rate)),
       per: this.i18n.t(unit === 1 ? 'perOne' : 'per', {
         base,
         unit: formatNumber(unit),
         quote: unitName,
       }),
-      reverse: `${formatNumber(displayUnit(back))} ${base} = ${formatNumber(unitPrice(back))} ${unitName}`,
+      reverse: `${formatNumber(displayUnit(back))} ${base} = ${formatRate(unitPrice(back))} ${unitName}`,
       older:
         quote.date < snapshot.latestDate &&
         this.i18n.t('olderRate', { date: this.i18n.longDate(quote.date) }),

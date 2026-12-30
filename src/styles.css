@@ -12,7 +12,8 @@
   --mute: light-dark(#4b6078, #a4b9cd);
   --rule: light-dark(#d5dee7, #21405f);
   --ctl: light-dark(#fff, #143557);
-  --line: light-dark(#7d93a8, #45678b);
+  /* เข้มกว่า demo เล็กน้อย ให้ขอบช่องกรอกตัดกับพื้นอย่างน้อย 3:1 ทั้งบนพื้นขาวและบน --soft */
+  --line: light-dark(#71879d, #5d82aa);
 
   --sea: light-dark(#cde5f4, #0a2540);
   --land: light-dark(#a5c1d6, #28476a);

@@ -1,4 +1,6 @@
-# รายการข้อมูลที่ต้องตรวจ
+# ผลตรวจข้อมูล
+
+เจ้าของตรวจครบทุกรายการแล้วเมื่อ 30 ธ.ค. 2026
 
 ไฟล์นี้สร้างจาก `npm run data:build` อย่าแก้ตรงนี้ ให้แก้ที่ `scripts/overrides.mjs`
 
@@ -91,11 +93,9 @@
 
 - SHP: Wikidata ให้ Bank of St. Helena ซึ่งเป็นธนาคารพาณิชย์ จึงไม่แน่ใจว่าเป็นผู้ออกเงิน จึงซ่อนแถวนี้
 
-## ชื่อไทยของธนาคารกลาง
+## ชื่อธนาคารกลาง (152)
 
-แก้ชื่อที่ `BANK_THAI` ใน `scripts/overrides.mjs`
-
-**เจ้าของตรวจแล้ว (138)**
+แก้ชื่อที่ `BANK_THAI` และ `BANK_ENGLISH` ใน `scripts/overrides.mjs`
 
 | สกุล | ไทย                                 | อังกฤษ                                                     |
 | --- | ----------------------------------- | --------------------------------------------------------- |
@@ -126,6 +126,7 @@
 | CDF | ธนาคารกลางคองโก                     | Central Bank of Congo                                     |
 | CHF | ธนาคารกลางสวิตเซอร์แลนด์ (SNB)         | Swiss National Bank                                       |
 | CLP | ธนาคารกลางชิลี                        | Central Bank of Chile                                     |
+| CNY | ธนาคารกลางจีน (PBOC)                 | People's Bank of China                                    |
 | COP | ธนาคารกลางโคลอมเบีย                  | Banco de la República                                     |
 | CRC | ธนาคารกลางคอสตาริกา                  | Central Bank of Costa Rica                                |
 | CUP | ธนาคารกลางคิวบา                      | Central Bank of Cuba                                      |
@@ -138,8 +139,10 @@
 | EGP | ธนาคารกลางอียิปต์                      | Central Bank of Egypt                                     |
 | ERN | ธนาคารกลางเอริเทรีย                   | Bank of Eritrea                                           |
 | ETB | ธนาคารกลางเอธิโอเปีย                  | National Bank of Ethiopia                                 |
+| EUR | ธนาคารกลางยุโรป (ECB)                | European Central Bank                                     |
 | FJD | ธนาคารกลางฟิจิ                        | Reserve Bank of Fiji                                      |
-| FKP | คณะกรรมาธิการเงินตราหมู่เกาะฟอล์กแลนด์    | Falkland Island Commissioners of Currency                 |
+| FKP | คณะกรรมาธิการเงินตราหมู่เกาะฟอล์กแลนด์    | Falkland Islands Commissioners of Currency                |
+| GBP | ธนาคารกลางอังกฤษ (BoE)               | Bank of England                                           |
 | GEL | ธนาคารกลางจอร์เจีย                    | National Bank of Georgia                                  |
 | GHS | ธนาคารกลางกานา                      | Bank of Ghana                                             |
 | GIP | รัฐบาลยิบรอลตาร์                       | Government of Gibraltar                                   |
@@ -147,6 +150,7 @@
 | GNF | ธนาคารกลางกินี                        | Central Bank of the Republic of Guinea                    |
 | GTQ | ธนาคารกลางกัวเตมาลา                  | Bank of Guatemala                                         |
 | GYD | ธนาคารกลางกายอานา                   | Bank of Guyana                                            |
+| HKD | องค์การเงินตราฮ่องกง (HKMA)            | Hong Kong Monetary Authority                              |
 | HNL | ธนาคารกลางฮอนดูรัส                    | Central Bank of Honduras                                  |
 | HTG | ธนาคารกลางเฮติ                       | Bank of the Republic of Haiti                             |
 | HUF | ธนาคารกลางฮังการี                     | Hungarian National Bank                                   |
@@ -158,13 +162,17 @@
 | ISK | ธนาคารกลางไอซ์แลนด์                   | Central Bank of Iceland                                   |
 | JMD | ธนาคารกลางจาเมกา                    | Bank of Jamaica                                           |
 | JOD | ธนาคารกลางจอร์แดน                    | Central Bank of Jordan                                    |
+| JPY | ธนาคารกลางญี่ปุ่น (BOJ)                 | Bank of Japan                                             |
 | KES | ธนาคารกลางเคนยา                     | Central Bank of Kenya                                     |
 | KGS | ธนาคารกลางคีร์กีซสถาน                  | National Bank of the Kyrgyz Republic                      |
+| KHR | ธนาคารกลางกัมพูชา                     | National Bank of Cambodia                                 |
 | KMF | ธนาคารกลางคอโมโรส                   | Central Bank of the Comoros                               |
 | KPW | ธนาคารกลางเกาหลีเหนือ                 | Central Bank of the Democratic People's Republic of Korea |
+| KRW | ธนาคารกลางเกาหลี (BOK)               | Bank of Korea                                             |
 | KWD | ธนาคารกลางคูเวต                      | Central Bank of Kuwait                                    |
 | KYD | องค์การเงินตราหมู่เกาะเคย์แมน            | Cayman Islands Monetary Authority                         |
 | KZT | ธนาคารกลางคาซัคสถาน                  | National Bank of Kazakhstan                               |
+| LAK | ธนาคารแห่ง สปป.ลาว                   | Bank of the Lao P.D.R.                                    |
 | LBP | ธนาคารกลางเลบานอน                   | Banque du Liban                                           |
 | LKR | ธนาคารกลางศรีลังกา                    | Central Bank of Sri Lanka                                 |
 | LRD | ธนาคารกลางไลบีเรีย                    | Central Bank of Liberia                                   |
@@ -176,6 +184,7 @@
 | MKD | ธนาคารกลางมาซิโดเนียเหนือ              | National Bank of North Macedonia                          |
 | MMK | ธนาคารกลางเมียนมา                    | Central Bank of Myanmar                                   |
 | MNT | ธนาคารกลางมองโกเลีย                  | Bank of Mongolia                                          |
+| MOP | องค์การเงินตรามาเก๊า                   | Monetary Authority of Macao                               |
 | MRU | ธนาคารกลางมอริเตเนีย                  | Central Bank of Mauritania                                |
 | MUR | ธนาคารกลางมอริเชียส                   | Bank of Mauritius                                         |
 | MVR | องค์การเงินตรามัลดีฟส์                   | Maldives Monetary Authority                               |
@@ -185,6 +194,7 @@
 | MZN | ธนาคารกลางโมซัมบิก                    | Bank of Mozambique                                        |
 | NAD | ธนาคารกลางนามิเบีย                    | Bank of Namibia                                           |
 | NGN | ธนาคารกลางไนจีเรีย                    | Central Bank of Nigeria                                   |
+| NIO | ธนาคารกลางนิการากัว                   | Central Bank of Nicaragua                                 |
 | NOK | ธนาคารกลางนอร์เวย์                    | Norges Bank                                               |
 | NPR | ธนาคารกลางเนปาล                     | Nepal Rastra Bank                                         |
 | NZD | ธนาคารกลางนิวซีแลนด์ (RBNZ)            | Reserve Bank of New Zealand                               |
@@ -204,8 +214,9 @@
 | SAR | ธนาคารกลางซาอุดีอาระเบีย (SAMA)        | Saudi Central Bank                                        |
 | SBD | ธนาคารกลางหมู่เกาะโซโลมอน             | Central Bank of Solomon Islands                           |
 | SCR | ธนาคารกลางเซเชลส์                    | Central Bank of Seychelles                                |
-| SDG | ธนาคารกลางซูดาน                      | Bank of Sudan                                             |
+| SDG | ธนาคารกลางซูดาน                      | Central Bank of Sudan                                     |
 | SEK | ธนาคารกลางสวีเดน                     | Sveriges Riksbank                                         |
+| SGD | องค์การเงินตราสิงคโปร์ (MAS)            | Monetary Authority of Singapore                           |
 | SLE | ธนาคารกลางเซียร์ราลีโอน                | Bank of Sierra Leone                                      |
 | SOS | ธนาคารกลางโซมาเลีย                   | Central Bank of Somalia                                   |
 | SRD | ธนาคารกลางซูรินาเม                    | Centrale Bank van Suriname                                |
@@ -213,19 +224,22 @@
 | STN | ธนาคารกลางเซาตูเมและปรินซิปี            | Central Bank of São Tomé and Príncipe                     |
 | SYP | ธนาคารกลางซีเรีย                      | Central Bank of Syria                                     |
 | SZL | ธนาคารกลางเอสวาตีนี                   | Central Bank of Eswatini                                  |
+| THB | ธนาคารแห่งประเทศไทย                  | Bank of Thailand                                          |
 | TJS | ธนาคารกลางทาจิกิสถาน                  | National Bank of Tajikistan                               |
 | TMT | ธนาคารกลางเติร์กเมนิสถาน               | Central Bank of Turkmenistan                              |
 | TND | ธนาคารกลางตูนิเซีย                     | Central Bank of Tunisia                                   |
 | TOP | ธนาคารกลางตองกา                     | National Reserve Bank of Tonga                            |
-| TRY | ธนาคารกลางตุรกี                       | Central Bank of the Republic of Turkey                    |
+| TRY | ธนาคารกลางตุรกี                       | Central Bank of the Republic of Türkiye                   |
 | TTD | ธนาคารกลางตรินิแดดและโตเบโก           | Central Bank of Trinidad and Tobago                       |
 | TWD | ธนาคารกลางไต้หวัน                     | Central Bank of the Republic of China (Taiwan)            |
 | TZS | ธนาคารกลางแทนซาเนีย                  | Bank of Tanzania                                          |
 | UAH | ธนาคารกลางยูเครน                     | National Bank of Ukraine                                  |
 | UGX | ธนาคารกลางยูกันดา                     | Bank of Uganda                                            |
+| USD | ธนาคารกลางสหรัฐ (Fed)                | Federal Reserve                                           |
 | UYU | ธนาคารกลางอุรุกวัย                     | Central Bank of Uruguay                                   |
 | UZS | ธนาคารกลางอุซเบกิสถาน                 | Central Bank of Uzbekistan                                |
 | VES | ธนาคารกลางเวเนซุเอลา                 | Central Bank of Venezuela                                 |
+| VND | ธนาคารกลางเวียดนาม                   | State Bank of Vietnam                                     |
 | VUV | ธนาคารกลางวานูอาตู                    | Reserve Bank of Vanuatu                                   |
 | WST | ธนาคารกลางซามัว                      | Central Bank of Samoa                                     |
 | XAF | ธนาคารแห่งรัฐแอฟริกากลาง (BEAC)        | Bank of Central African States                            |
@@ -238,26 +252,7 @@
 | ZMW | ธนาคารกลางแซมเบีย                    | Bank of Zambia                                            |
 | ZWG | ธนาคารกลางซิมบับเว                    | Reserve Bank of Zimbabwe                                  |
 
-**ไม่เคยอยู่ในรายการตรวจ (14)** ชื่อมาจาก demo หรือ Wikidata โดยตรง
-
-| สกุล | ไทย                         | อังกฤษ                           | ที่มา      |
-| --- | --------------------------- | ------------------------------- | -------- |
-| CNY | ธนาคารประชาชนจีน             | People's Bank of China          | Wikidata |
-| EUR | ธนาคารกลางยุโรป (ECB)        | European Central Bank           | demo     |
-| GBP | ธนาคารกลางอังกฤษ (BoE)       | Bank of England                 | demo     |
-| HKD | องค์การเงินตราฮ่องกง           | Hong Kong Monetary Authority    | Wikidata |
-| JPY | ธนาคารกลางญี่ปุ่น (BOJ)         | Bank of Japan                   | demo     |
-| KHR | ธนาคารแห่งชาติกัมพูชา           | National Bank of Cambodia       | Wikidata |
-| KRW | ธนาคารกลางเกาหลี (BOK)       | Bank of Korea                   | demo     |
-| LAK | ธนาคารแห่ง สปป.ลาว           | Bank of the Lao P.D.R.          | Wikidata |
-| MOP | องค์การเงินตรามาเก๊า           | Monetary Authority of Macao     | Wikidata |
-| NIO | ธนาคารกลางนิการากัว           | Central Bank of Nicaragua       | Wikidata |
-| SGD | องค์การเงินตราแห่งประเทศสิงคโปร์ | Monetary Authority of Singapore | Wikidata |
-| THB | ธนาคารแห่งประเทศไทย          | Bank of Thailand                | demo     |
-| USD | ธนาคารกลางสหรัฐ (Fed)        | Federal Reserve                 | demo     |
-| VND | ธนาคารกลางเวียดนาม           | State Bank of Vietnam           | Wikidata |
-
-## น่าสงสัย ควรดูอีกที
+## ควรดูอีกครั้งเมื่ออัปเดตข้อมูล
 
 **ข้อมูลที่อาจเปลี่ยน**
 

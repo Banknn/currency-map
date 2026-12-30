@@ -157,9 +157,7 @@ const symbolOf = (code) =>
     .find((p) => p.type === 'currency').value;
 
 const currencies = {};
-const drafts = [];
-/** ชื่อธนาคารที่ไม่ได้ผ่านรายการร่างให้เจ้าของตรวจ */
-const otherBanks = [];
+const bankNames = [];
 for (const code of matched) {
   const users = usersOf(code);
   const home = O.HOME[code] ?? (users.length === 1 ? users[0] : alsoUsersOf(code)[0]);
@@ -173,24 +171,21 @@ for (const code of matched) {
   if (banks.length > 1) problems.push(`${code} มีผู้ออกหลายราย: ${banks.map((b) => b.bank_en)}`);
   const bank = banks[0] ?? homeBanks[0];
   if (O.HIDE_BANK[code]) review.bank.push(`${code}: ${O.HIDE_BANK[code]} จึงซ่อนแถวนี้`);
-  else if (O.BANKS[code]) {
-    cur.bank = O.BANKS[code];
-    otherBanks.push([code, ...cur.bank, 'demo']);
-  } else if (bank) {
+  else if (O.BANKS[code]) cur.bank = O.BANKS[code];
+  else if (bank) {
     const found = O.SKIP_WIKIDATA_THAI.includes(code) ? undefined : bank.bank_th;
     const draft = O.BANK_THAI[code] ?? `ธนาคารกลาง${countries[home].name[0]}`;
     if (!found && !/^[ก-๙ ]+( \([A-Za-z]+\))?$/.test(draft))
       problems.push(`${code} ชื่อธนาคารแปลก: ${draft}`);
     if (found && O.BANK_THAI[code]) problems.push(`${code} มีชื่อไทยใน Wikidata แล้ว`);
     cur.bank = [found ?? draft, O.BANK_ENGLISH[code] ?? bank.bank_en];
-    if (found) otherBanks.push([code, ...cur.bank, 'Wikidata']);
-    else drafts.push([code, ...cur.bank]);
   } else review.bank.push(`${name[0]} (${code}): ไม่มีข้อมูล จึงซ่อนแถวนี้`);
   if (banks[0] && homeBanks[0] && banks[0].bank !== homeBanks[0].bank && !O.BANKS[code])
     review.bank.push(
       `${code}: ผู้ออก "${banks[0].bank_en}" แต่ธนาคารกลางของ ${home} คือ "${homeBanks[0].bank_en}"`,
     );
 
+  if (cur.bank) bankNames.push([code, ...cur.bank]);
   if (O.NOT_CENTRAL_BANK.includes(code)) cur.notCentralBank = true;
   if (O.GROUPS[code]) cur.groups = O.GROUPS[code].groups;
   currencies[code] = cur;
@@ -247,7 +242,9 @@ const table = (head, rows) =>
   ].join('\n');
 writeFileSync(
   new URL('docs/data-review.md', root),
-  `# รายการข้อมูลที่ต้องตรวจ
+  `# ผลตรวจข้อมูล
+
+เจ้าของตรวจครบทุกรายการแล้วเมื่อ 30 ธ.ค. 2026
 
 ไฟล์นี้สร้างจาก \`npm run data:build\` อย่าแก้ตรงนี้ ให้แก้ที่ \`scripts/overrides.mjs\`
 
@@ -303,19 +300,13 @@ ${list(review.currency)}
 
 ${list(review.bank)}
 
-## ชื่อไทยของธนาคารกลาง
+## ชื่อธนาคารกลาง (${bankNames.length})
 
-แก้ชื่อที่ \`BANK_THAI\` ใน \`scripts/overrides.mjs\`
+แก้ชื่อที่ \`BANK_THAI\` และ \`BANK_ENGLISH\` ใน \`scripts/overrides.mjs\`
 
-**เจ้าของตรวจแล้ว (${drafts.length})**
+${table(['สกุล', 'ไทย', 'อังกฤษ'], bankNames)}
 
-${table(['สกุล', 'ไทย', 'อังกฤษ'], drafts)}
-
-**ไม่เคยอยู่ในรายการตรวจ (${otherBanks.length})** ชื่อมาจาก demo หรือ Wikidata โดยตรง
-
-${table(['สกุล', 'ไทย', 'อังกฤษ', 'ที่มา'], otherBanks)}
-
-## น่าสงสัย ควรดูอีกที
+## ควรดูอีกครั้งเมื่ออัปเดตข้อมูล
 
 **ข้อมูลที่อาจเปลี่ยน**
 

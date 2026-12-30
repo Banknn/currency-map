@@ -59,10 +59,24 @@ describe('ข้อมูลที่เจ้าของยืนยันแ�
   it('ธนาคารทุกแห่งมีชื่อไทย', () => {
     const missing = Object.entries(real.currencies).filter(([, c]) => c.bank && !c.bank[0]);
     expect(missing.map(([code]) => code)).toEqual([]);
-    expect(real.currencies['TWD'].bank).toEqual([
-      'ธนาคารกลางไต้หวัน',
-      'Central Bank of the Republic of China (Taiwan)',
-    ]);
+  });
+
+  it.each([
+    ['CNY', 'ธนาคารกลางจีน (PBOC)', "People's Bank of China"],
+    ['HKD', 'องค์การเงินตราฮ่องกง (HKMA)', 'Hong Kong Monetary Authority'],
+    ['SGD', 'องค์การเงินตราสิงคโปร์ (MAS)', 'Monetary Authority of Singapore'],
+    ['KHR', 'ธนาคารกลางกัมพูชา', 'National Bank of Cambodia'],
+    ['SDG', 'ธนาคารกลางซูดาน', 'Central Bank of Sudan'],
+    ['FKP', 'คณะกรรมาธิการเงินตราหมู่เกาะฟอล์กแลนด์', 'Falkland Islands Commissioners of Currency'],
+    ['TWD', 'ธนาคารกลางไต้หวัน', 'Central Bank of the Republic of China (Taiwan)'],
+  ])('ชื่อธนาคารของ %s', (code, thai, english) => {
+    expect(real.currencies[code].bank).toEqual([thai, english]);
+  });
+
+  it('ชื่อธนาคารกลางตุรกีสะกดตรงกับชื่อประเทศ', () => {
+    expect(real.currencies['TRY'].bank?.[1]).toBe(
+      `Central Bank of the Republic of ${real.countries['TR'].name[1]}`,
+    );
   });
 });
 

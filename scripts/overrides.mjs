@@ -54,19 +54,22 @@ export const BANKS = {
 };
 
 /**
- * ชื่อไทยของธนาคารที่ Wikidata ไม่มี: ปกติคือ "ธนาคารกลาง" + ชื่อประเทศหลักของสกุล
+ * ชื่อไทยของธนาคารที่ Wikidata ไม่มีหรือเจ้าของเลือกเอง: ปกติคือ "ธนาคารกลาง" + ชื่อประเทศหลักของสกุล
  * ตารางนี้มีเฉพาะที่ต่างจากรูปแบบนั้น
  */
 export const BANK_THAI = {
   AUD: 'ธนาคารกลางออสเตรเลีย (RBA)',
   CAD: 'ธนาคารกลางแคนาดา',
   CHF: 'ธนาคารกลางสวิตเซอร์แลนด์ (SNB)',
+  CNY: 'ธนาคารกลางจีน (PBOC)',
+  HKD: 'องค์การเงินตราฮ่องกง (HKMA)',
   INR: 'ธนาคารกลางอินเดีย (RBI)',
   MMK: 'ธนาคารกลางเมียนมา',
   MYR: 'ธนาคารกลางมาเลเซีย (BNM)',
   NZD: 'ธนาคารกลางนิวซีแลนด์ (RBNZ)',
   PHP: 'ธนาคารกลางฟิลิปปินส์ (BSP)',
   SAR: 'ธนาคารกลางซาอุดีอาระเบีย (SAMA)',
+  SGD: 'องค์การเงินตราสิงคโปร์ (MAS)',
   // สกุลที่ใช้ร่วมกันหลายประเทศ แปลตามชื่อองค์กร
   XAF: 'ธนาคารแห่งรัฐแอฟริกากลาง (BEAC)',
   XCD: 'ธนาคารกลางแคริบเบียนตะวันออก (ECCB)',
@@ -86,11 +89,26 @@ export const BANK_THAI = {
 
 /** ชื่ออังกฤษที่เจ้าของเลือกให้ต่างจาก Wikidata */
 export const BANK_ENGLISH = {
+  FKP: 'Falkland Islands Commissioners of Currency',
+  SDG: 'Central Bank of Sudan',
+  TRY: 'Central Bank of the Republic of Türkiye',
   TWD: 'Central Bank of the Republic of China (Taiwan)',
 };
 
 /** ไม่ใช้ชื่อไทยจาก Wikidata: เจ้าของเลือกให้เป็นรูปแบบเดียวกับที่เหลือ */
-export const SKIP_WIKIDATA_THAI = ['AOA', 'CAD', 'CHF', 'IDR', 'INR', 'KPW', 'SAR'];
+export const SKIP_WIKIDATA_THAI = [
+  'AOA',
+  'CAD',
+  'CHF',
+  'CNY',
+  'HKD',
+  'IDR',
+  'INR',
+  'KHR',
+  'KPW',
+  'SAR',
+  'SGD',
+];
 
 /** ผู้ออกเงินใน Wikidata ที่ไม่น่าถูก: ซ่อนแถวนี้ */
 export const HIDE_BANK = {

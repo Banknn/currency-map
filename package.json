@@ -11,7 +11,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "data:fetch": "node scripts/fetch-sources.mjs",
-    "data:build": "node scripts/build-countries.mjs"
+    "data:build": "node scripts/build-countries.mjs && prettier --write docs/data-review.md",
+    "licences": "node scripts/build-licences.mjs"
   },
   "private": true,
   "packageManager": "npm@11.16.0",

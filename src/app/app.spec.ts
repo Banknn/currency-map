@@ -224,7 +224,7 @@ describe('App', () => {
       expect(footer).toContain('© 2026 Thanaphon Ruchikanchanarat');
       expect(footer).toContain('อัตราแลกเปลี่ยน: Frankfurter');
       const links = [...el.querySelectorAll<HTMLAnchorElement>('footer a')].map((a) => a.href);
-      expect(links).toContain('https://github.com/banknn');
+      expect(links).toContain('https://github.com/Banknn/currency-map');
       expect(links).toContain('https://www.linkedin.com/in/thanaphon-ruchikanchanarat-157571302/');
     });
 

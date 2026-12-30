@@ -81,7 +81,10 @@ export class CountryFacts {
     const currency = data.currencies[code];
     const capital = country.capital && this.i18n.pick(country.capital);
     // ownBank หมายถึงธนาคารของสกุลหลัก ถ้าดูสกุลอื่นอยู่ ต้องเป็นเจ้าของสกุลนั้นเท่านั้น
-    const own = code === country.currency ? country.ownBank : currency.home === id;
+    const own =
+      code === country.currency
+        ? country.ownBank
+        : currency.home === id && !currency.notCentralBank;
     const users = usersOf(data, code).length;
     return {
       currency: code,

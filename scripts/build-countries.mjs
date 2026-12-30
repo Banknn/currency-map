@@ -158,6 +158,8 @@ const symbolOf = (code) =>
 
 const currencies = {};
 const drafts = [];
+/** ชื่อธนาคารที่ไม่ได้ผ่านรายการร่างให้เจ้าของตรวจ */
+const otherBanks = [];
 for (const code of matched) {
   const users = usersOf(code);
   const home = O.HOME[code] ?? (users.length === 1 ? users[0] : alsoUsersOf(code)[0]);
@@ -171,22 +173,25 @@ for (const code of matched) {
   if (banks.length > 1) problems.push(`${code} มีผู้ออกหลายราย: ${banks.map((b) => b.bank_en)}`);
   const bank = banks[0] ?? homeBanks[0];
   if (O.HIDE_BANK[code]) review.bank.push(`${code}: ${O.HIDE_BANK[code]} จึงซ่อนแถวนี้`);
-  else if (O.BANKS[code]) cur.bank = O.BANKS[code];
-  else if (bank) {
+  else if (O.BANKS[code]) {
+    cur.bank = O.BANKS[code];
+    otherBanks.push([code, ...cur.bank, 'demo']);
+  } else if (bank) {
     const found = O.SKIP_WIKIDATA_THAI.includes(code) ? undefined : bank.bank_th;
     const draft = O.BANK_THAI[code] ?? `ธนาคารกลาง${countries[home].name[0]}`;
     if (!found && !/^[ก-๙ ]+( \([A-Za-z]+\))?$/.test(draft))
       problems.push(`${code} ชื่อธนาคารแปลก: ${draft}`);
     if (found && O.BANK_THAI[code]) problems.push(`${code} มีชื่อไทยใน Wikidata แล้ว`);
-    const unsure = O.BANK_THAI_UNSURE[code];
-    cur.bank = [found ?? (unsure ? null : draft), bank.bank_en];
-    if (!found) drafts.push([code, draft, bank.bank_en, unsure ?? '']);
+    cur.bank = [found ?? draft, O.BANK_ENGLISH[code] ?? bank.bank_en];
+    if (found) otherBanks.push([code, ...cur.bank, 'Wikidata']);
+    else drafts.push([code, ...cur.bank]);
   } else review.bank.push(`${name[0]} (${code}): ไม่มีข้อมูล จึงซ่อนแถวนี้`);
   if (banks[0] && homeBanks[0] && banks[0].bank !== homeBanks[0].bank && !O.BANKS[code])
     review.bank.push(
       `${code}: ผู้ออก "${banks[0].bank_en}" แต่ธนาคารกลางของ ${home} คือ "${homeBanks[0].bank_en}"`,
     );
 
+  if (O.NOT_CENTRAL_BANK.includes(code)) cur.notCentralBank = true;
   if (O.GROUPS[code]) cur.groups = O.GROUPS[code].groups;
   currencies[code] = cur;
 }
@@ -194,7 +199,7 @@ for (const code of matched) {
 // หน้าประเทศใช้คำว่า "ธนาคารกลาง" เฉพาะเจ้าของสกุลหรือสมาชิกสหภาพการเงิน นอกนั้นเป็น "ผู้ออกสกุลเงิน"
 for (const [id, c] of Object.entries(countries)) {
   const code = c.currency;
-  if (!code || O.NOT_CENTRAL_BANK.includes(code)) continue;
+  if (!code || currencies[code]?.notCentralBank) continue;
   if (currencies[code]?.home === id || O.UNION_BANK.includes(code)) c.ownBank = true;
 }
 
@@ -234,13 +239,12 @@ writeFileSync(
 const n = (id) => countries[id].name[0];
 const list = (items) => (items.length ? items.map((x) => `- ${x}`).join('\n') : '- ไม่มี');
 const byType = (t) => api.currencies.filter((c) => c.type === t).map((c) => c.code);
-const table = (rows) =>
+const table = (head, rows) =>
   [
-    '| สกุล | ไทย | อังกฤษ | หมายเหตุ |',
-    '|---|---|---|---|',
+    `| ${head.join(' | ')} |`,
+    `|${'---|'.repeat(head.length)}`,
     ...rows.map((r) => `| ${r.join(' | ')} |`),
   ].join('\n');
-const unsure = drafts.filter((d) => d[3]);
 writeFileSync(
   new URL('docs/data-review.md', root),
   `# รายการข้อมูลที่ต้องตรวจ
@@ -303,13 +307,13 @@ ${list(review.bank)}
 
 แก้ชื่อที่ \`BANK_THAI\` ใน \`scripts/overrides.mjs\`
 
-**⚠️ รอยืนยัน (${unsure.length})** เว็บใช้ชื่ออังกฤษไปก่อน
+**เจ้าของตรวจแล้ว (${drafts.length})**
 
-${table(unsure.map(([c, th, en, why]) => [`⚠️ ${c}`, th, en, why]))}
+${table(['สกุล', 'ไทย', 'อังกฤษ'], drafts)}
 
-**เจ้าของตรวจแล้ว (${drafts.length - unsure.length})** ใช้อยู่ตอนนี้
+**ไม่เคยอยู่ในรายการตรวจ (${otherBanks.length})** ชื่อมาจาก demo หรือ Wikidata โดยตรง
 
-${table(drafts.filter((d) => !d[3]))}
+${table(['สกุล', 'ไทย', 'อังกฤษ', 'ที่มา'], otherBanks)}
 
 ## น่าสงสัย ควรดูอีกที
 

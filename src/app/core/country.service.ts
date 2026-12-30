@@ -28,6 +28,8 @@ export interface Currency {
   /** ประเทศหลักของสกุล */
   home: string;
   bank?: NameText;
+  /** ผู้ออกเงินที่ไม่ใช่ธนาคารกลาง เช่น ปานามา */
+  notCentralBank?: true;
   /** มีเฉพาะสกุลที่ต้องแยกกลุ่มใน dialog คือ EUR และ USD */
   groups?: readonly CurrencyGroup[];
 }

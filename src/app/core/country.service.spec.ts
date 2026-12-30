@@ -1,4 +1,5 @@
 import { TestBed } from '@angular/core/testing';
+import json from '../../../public/data/countries.json';
 import { CountryData, CountryService, relationOf, usersOf } from './country.service';
 
 const data: CountryData = {
@@ -30,6 +31,38 @@ describe('ความสัมพันธ์กับสกุลที่เ�
 
   it('รายชื่อประเทศที่ใช้สกุลเดียวกัน', () => {
     expect(usersOf(data, 'EUR')).toEqual(['DE', 'FR']);
+  });
+});
+
+describe('ข้อมูลที่เจ้าของยืนยันแล้ว', () => {
+  const real = json as unknown as CountryData;
+
+  it.each([
+    ['BI', 'กีเตกา'],
+    ['TZ', 'โดโดมา'],
+    ['CI', 'ยามูซูโกร'],
+    ['BJ', 'ปอร์โต-โนโว'],
+    ['MM', 'เนปยีดอ'],
+    ['KZ', 'อัสตานา'],
+    ['GQ', 'ซิวดัดเดลาปัซ'],
+    ['MP', 'ไซปัน'],
+  ])('เมืองหลวงของ %s คือ %s', (id, capital) => {
+    expect(real.countries[id].capital?.[0]).toBe(capital);
+  });
+
+  it('ชื่อกือราเซาและซินต์มาร์เทินสะกดตรงกันทั้งประเทศและธนาคาร', () => {
+    const [curacao, sintMaarten] = ['CW', 'SX'].map((id) => real.countries[id].name[0]);
+    expect([curacao, sintMaarten]).toEqual(['กือราเซา', 'ซินต์มาร์เทิน']);
+    expect(real.currencies['XCG'].bank?.[0]).toBe(`ธนาคารกลาง${curacao}และ${sintMaarten}`);
+  });
+
+  it('ธนาคารทุกแห่งมีชื่อไทย', () => {
+    const missing = Object.entries(real.currencies).filter(([, c]) => c.bank && !c.bank[0]);
+    expect(missing.map(([code]) => code)).toEqual([]);
+    expect(real.currencies['TWD'].bank).toEqual([
+      'ธนาคารกลางไต้หวัน',
+      'Central Bank of the Republic of China (Taiwan)',
+    ]);
   });
 });
 

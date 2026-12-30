@@ -357,7 +357,7 @@ describe('App', () => {
       await clickText('บัลบัวปานามา (PAB)');
       expect(panel()).toContain('บาท ต่อ 1 บัลบัวปานามา');
       expect(facts()).toMatchObject({
-        ธนาคารกลาง: 'National Bank of Panama',
+        ผู้ออกสกุลเงิน: 'ธนาคารแห่งชาติปานามา',
         สกุลอื่นที่ใช้: 'ดอลลาร์สหรัฐ (USD)',
       });
 

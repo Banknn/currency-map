@@ -85,6 +85,7 @@ describe('App', () => {
   });
   afterEach(() => {
     vi.useRealTimers();
+    vi.restoreAllMocks();
     vi.unstubAllGlobals();
   });
 
@@ -194,6 +195,22 @@ describe('App', () => {
       expect(panel()).toContain('What your money is worth');
       expect(panel()).toContain('100 JPY = 20.91 THB');
       expect(localStorage.getItem('lang')).toBe('en');
+    });
+  });
+
+  describe('ภาษาเริ่มต้น', () => {
+    it('เป็นอังกฤษแม้ browser เป็นภาษาไทย', async () => {
+      localStorage.removeItem('lang');
+      vi.spyOn(navigator, 'language', 'get').mockReturnValue('th-TH');
+      const { panel } = await open();
+      expect(document.documentElement.lang).toBe('en');
+      expect(panel()).toContain('What your money is worth');
+    });
+
+    it('ใช้ภาษาที่ผู้ใช้เคยเลือก', async () => {
+      const { panel } = await open(); // beforeEach จำภาษาไทยไว้
+      expect(document.documentElement.lang).toBe('th');
+      expect(panel()).toContain('ตอนนี้แลกได้เท่าไร');
     });
   });
 

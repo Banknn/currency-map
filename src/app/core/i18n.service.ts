@@ -77,12 +77,13 @@ export class I18nService {
   }
 }
 
+/** เริ่มที่ภาษาอังกฤษเสมอ จนกว่าผู้ใช้จะเลือกเอง */
 function initialLang(): Lang {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (saved === 'th' || saved === 'en') return saved;
   } catch {
-    // ใช้ภาษาของ browser แทน
+    // อ่านค่าที่จำไว้ไม่ได้ ก็เริ่มที่ภาษาอังกฤษ
   }
-  return navigator.language.toLowerCase().startsWith('th') ? 'th' : 'en';
+  return 'en';
 }

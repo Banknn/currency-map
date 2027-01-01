@@ -1,6 +1,6 @@
 # World currency map
 
-Pick a currency and see what it is worth in every other country, on a map you can zoom and tap. The site is in Thai and English, follows the browser's light or dark theme, and works on phones.
+Pick a currency and see what it is worth in every other country, on a map you can zoom and tap. The site is in English (the default) and Thai, follows the browser's light or dark theme, and works on phones.
 
 **Live site:** https://banknn.github.io/currency-map/
 
